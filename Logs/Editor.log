@@ -3478,3 +3478,76 @@ Memory consumption went from 0.76 GB to 0.76 GB.
 Total: 22.165400 ms (FindLiveObjects: 0.702800 ms CreateObjectMapping: 0.151900 ms MarkObjects: 20.464900 ms  DeleteObjects: 0.531700 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=ef1ef5f156633484b93fe647cd98cac3): Total: 0.022 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.965 ms
+	Integration:            18.821 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   19.799 ms
+Unloading 4 unused Assets / (0.8 MB). Loaded Objects now: 10042.
+Memory consumption went from 0.75 GB to 0.75 GB.
+Total: 24.562700 ms (FindLiveObjects: 0.696300 ms CreateObjectMapping: 0.166100 ms MarkObjects: 23.339000 ms  DeleteObjects: 0.044700 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=5e4cf321de41a8a48b2d213dac9e95b1): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'aedee1259e3241611261a968498eea0f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=2b1ecbd24c061fab62969c327463d72e StaticDependenciesID=250acba496d65d62b39c59e1bd88dd72 
+Asset Pipeline Refresh (id=dffdc89d786bfdd488df655af354e2d4): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.171 ms
+	Integration:            18.404 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.028 ms
+	Total Operation Time:   19.608 ms
+Unloading 170 unused Assets / (1.4 MB). Loaded Objects now: 10042.
+Memory consumption went from 0.76 GB to 0.76 GB.
+Total: 20.279400 ms (FindLiveObjects: 0.792100 ms CreateObjectMapping: 0.154900 ms MarkObjects: 18.721000 ms  DeleteObjects: 0.255700 ms)
+
+Asset Pipeline Refresh (id=388cacee79ff39649b5c1251f7c8ee57): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.998 ms
+	Integration:            18.589 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   19.599 ms
+Unloading 4 unused Assets / (0.9 MB). Loaded Objects now: 10042.
+Memory consumption went from 0.76 GB to 0.75 GB.
+Total: 20.823400 ms (FindLiveObjects: 0.785000 ms CreateObjectMapping: 0.168600 ms MarkObjects: 19.313700 ms  DeleteObjects: 0.051200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=036d0a76ad5330048a8098be05c9375f): Total: 0.012 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker2] Imported GUID: f2281beeb3763e54b8075dfe0c0cb2c4 - Path: Assets/Scripts/EnemyMovement.cs - Importer: PreviewImporter -> (ImportResultId: 'fe017697e6258fee9ede19efdd0bb336') in 0.0368584 seconds
+[main 2026-12-01T04:19:23.574Z] Extension host with pid 19564 exited with code: 0, signal: unknown.
+Asset Pipeline Refresh (id=b3e5f7e57d3d17a46b073b4eeab0a42c): Total: 0.025 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "GYZECCBc"... (expires: 2026-12-01T06:32:48Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '893f0fdb-5d07-4aa9-99a7-210eb76c72e0'.
+Asset Pipeline Refresh (id=a3ffe1c54ba7a294095fc6a1dda2b21c): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=0076b32133061ef4584d023df1133f23): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)

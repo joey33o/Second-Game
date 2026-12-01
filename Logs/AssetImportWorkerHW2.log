@@ -1483,3 +1483,15 @@ Importing 'GUID: f2281beeb3763e54b8075dfe0c0cb2c4 - Path: Assets/Scripts/EnemyMo
 Imported 'GUID: f2281beeb3763e54b8075dfe0c0cb2c4' -> (Import Result ID: 'fe017697e6258fee9ede19efdd0bb336') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d26600ca3135dda199e4966b358f5209 DependenciesID=8cef65af0067eb4c2e6b87b860508133 StaticDependenciesID=12efb12c6672f8eff48d3b0ee2d8bdc2 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.47 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7580.
+Memory consumption went from 372.8 MB to 369.8 MB.
+Total: 42.364600 ms (FindLiveObjects: 2.475500 ms CreateObjectMapping: 0.493500 ms MarkObjects: 38.284100 ms  DeleteObjects: 0.507200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
