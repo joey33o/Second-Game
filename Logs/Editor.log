@@ -3551,3 +3551,13 @@ Asset Pipeline Refresh (id=a3ffe1c54ba7a294095fc6a1dda2b21c): Total: 0.007 secon
 Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
 Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
 Asset Pipeline Refresh (id=0076b32133061ef4584d023df1133f23): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8a37f3bba8c33e34694e1295dd43d720): Total: 0.009 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Scanning for USB devices : 7.394ms
+Scanning for USB devices : 3.495ms
+Scanning for USB devices : 3.430ms
+Scanning for USB devices : 3.132ms
+Scanning for USB devices : 3.565ms
+Scanning for USB devices : 5.300ms
+Scanning for USB devices : 4.740ms
+Scanning for USB devices : 3.436ms
+[Licensing::Client] Successfully resolved entitlement details
