@@ -52,11 +52,17 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ScrollingUVs.cs" />
+    <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\VerticalProgressBar.cs" />
     <Compile Include="Assets\Scripts\EnemyMovement.cs" />
+    <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\HorizontalProgressBar.cs" />
+    <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ProgressBar.cs" />
     <Compile Include="Assets\TutorialInfo\Readme.cs" />
+    <Compile Include="Assets\Scripts\BarsFunctionality.cs" />
     <Compile Include="Assets\Scripts\CreateObj.cs" />
     <Compile Include="Assets\Forst\CTI Runtime Components\CTI Runtime Components URP 14plus\Scripts\CTI_URP_CustomWind.cs" />
     <Compile Include="Assets\Scripts\FPSController.cs" />
+    <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ProgressBarInspectorTest.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Forst\CTI Runtime Components\CTI Runtime Components URP 14plus\Shaders\Includes\CTI URP SG Lighting.hlsl" />

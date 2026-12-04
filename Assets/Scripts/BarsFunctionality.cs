@@ -1,0 +1,41 @@
+using UnityEngine;
+using MagicPigGames;
+using UnityEngine.SceneManagement;
+
+
+public class BarsFunctionality : MonoBehaviour
+{
+
+public ProgressBar healthBar;
+public ProgressBar bloodBar;
+int health = 100;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        bloodBar.SetProgress(0f);
+    }
+
+
+
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+
+void OnTriggerEnter(Collider other){ // 
+            if(other.gameObject.CompareTag("Weapon")){ //when weapon touches player lose health and update health bar
+                health = Mathf.Max(0, health - 20); //prevent it from going negative
+                healthBar.SetProgress(health /100f);
+                if (health==0){
+                    Destroy(gameObject); //destroy player when health is 0
+                    SceneManager.LoadScene(SceneManager.GetActiveScene().name); //reload scene when player dies
+                }
+            }
+        }
+
+
+}

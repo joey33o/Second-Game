@@ -762,3 +762,296 @@ Total: 9.029400 ms (FindLiveObjects: 1.271000 ms CreateObjectMapping: 0.401200 m
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.25 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.723 seconds
+Domain Reload Profiling: 2273ms
+	BeginReloadAssembly (500ms)
+		DisableScriptedObjects (80ms)
+		CreateAndSetChildDomain (113ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (99ms)
+	LoadAllAssembliesAndSetupDomain (926ms)
+		LoadAssemblies (643ms)
+		TypeCache.Refresh (20ms)
+		AnalyzeDomain (228ms)
+			BuildScriptInfoCaches (218ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (724ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (110ms)
+			ProcessInitializeOnLoadAttributes (272ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (42ms)
+Refreshing native plugins compatible for Editor in 2.24 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6582 unused Assets / (6.0 MB). Loaded Objects now: 7577.
+Memory consumption went from 382.6 MB to 376.6 MB.
+Total: 9.310700 ms (FindLiveObjects: 0.648600 ms CreateObjectMapping: 0.375400 ms MarkObjects: 6.211700 ms  DeleteObjects: 1.690100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:38:10.0219186Z
+  Time since last request: 303968.26896479999414 seconds.
+  importAddress: GUID: f2281beeb3763e54b8075dfe0c0cb2c4 - Path: Assets/Scripts/EnemyMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f2281beeb3763e54b8075dfe0c0cb2c4 - Path: Assets/Scripts/EnemyMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f2281beeb3763e54b8075dfe0c0cb2c4' -> (Import Result ID: 'b11d3948d6357816fdc27d204ea1b7d6') in 0.205 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae9f17692c2d5b9ca9b27802aa2738d6 DependenciesID=3cb343e127c1020716a6711337f5fd3a StaticDependenciesID=c14ca9c50eaba9cf8cc007b9b680f41d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.21 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (2.9 MB). Loaded Objects now: 7579.
+Memory consumption went from 384.4 MB to 381.5 MB.
+Total: 20.460700 ms (FindLiveObjects: 1.297200 ms CreateObjectMapping: 0.390800 ms MarkObjects: 17.899600 ms  DeleteObjects: 0.465300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.12 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.746 seconds
+Domain Reload Profiling: 2300ms
+	BeginReloadAssembly (452ms)
+		DisableScriptedObjects (50ms)
+		CreateAndSetChildDomain (117ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (131ms)
+	LoadAllAssembliesAndSetupDomain (937ms)
+		LoadAssemblies (665ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (236ms)
+			BuildScriptInfoCaches (225ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (747ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (107ms)
+			ProcessInitializeOnLoadAttributes (256ms)
+			ProcessInitializeOnLoadMethodAttributes (51ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (39ms)
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6587 unused Assets / (5.8 MB). Loaded Objects now: 7587.
+Memory consumption went from 395.4 MB to 389.7 MB.
+Total: 7.289700 ms (FindLiveObjects: 1.105400 ms CreateObjectMapping: 0.390300 ms MarkObjects: 4.272000 ms  DeleteObjects: 1.269900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:39:15.6121808Z
+  Time since last request: 65.3631565 seconds.
+  importAddress: GUID: 35e9d0a40b5aa49728676e02574cbe2a - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar - Importer: PreviewImporter
+Importing 'GUID: 35e9d0a40b5aa49728676e02574cbe2a - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 35e9d0a40b5aa49728676e02574cbe2a' -> (Import Result ID: '949bc2adbe63c50a352f8008a7fccd41') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c59f12bd5e2cdd0fda1185582ddff801 DependenciesID=87d2bdab487418e21888c4e4116eb1ba StaticDependenciesID=b0af3b71aec961d7ff3e85b2cb1b6978 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:39:18.3697943Z
+  Time since last request: 2.6860348 seconds.
+  importAddress: GUID: 9e0016a6938fc4dbd8d9af5a17db420a - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Demo - Importer: PreviewImporter
+Importing 'GUID: 9e0016a6938fc4dbd8d9af5a17db420a - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Demo - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9e0016a6938fc4dbd8d9af5a17db420a' -> (Import Result ID: '90be5a1ef7ae9cc0c0b3e1314cfe8812') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a05d10bfc3868a4fc65295eaa1f5a2c0 DependenciesID=87107545179d2baaf4fea00f672e3370 StaticDependenciesID=717e06cc5bd735d089559bf70c32e26d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:39:19.0389514Z
+  Time since last request: 0.6486378 seconds.
+  importAddress: GUID: 616ff38cb5ebe40f09f898ba058eda8b - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Demo/Progress bar Demo Scene.unity - Importer: PreviewImporter
+Importing 'GUID: 616ff38cb5ebe40f09f898ba058eda8b - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Demo/Progress bar Demo Scene.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 616ff38cb5ebe40f09f898ba058eda8b' -> (Import Result ID: '35b71254b9aa32c64b0fe9277449ff9a') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22e70404a8f255ed053eee4b19d63752 DependenciesID=462d4aebf6283b3b1f3c86147f217c58 StaticDependenciesID=f32a799c0fe85cea50601bac84c0139d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:40:58.1649317Z
+  Time since last request: 99.1141516 seconds.
+  importAddress: GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter
+Importing 'GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bd6b16ebae3e748678b90a25cb354102' -> (Import Result ID: 'a6849f0a9fd31adc69763667fb435151') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab62572ed341723f2e3a181865e06835 DependenciesID=778a11109540b587bc1d5d033cbaa7dc StaticDependenciesID=6f5924fd4f6dc61db853f7bbe32b071e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.20 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7588.
+Memory consumption went from 359.2 MB to 356.3 MB.
+Total: 8.365900 ms (FindLiveObjects: 0.498100 ms CreateObjectMapping: 0.174900 ms MarkObjects: 6.877800 ms  DeleteObjects: 0.482000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:44:21.0083574Z
+  Time since last request: 202.7713962 seconds.
+  importAddress: GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter
+Importing 'GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bd6b16ebae3e748678b90a25cb354102' -> (Import Result ID: '8f5e272e009a3ef3683651fea22517a5') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab62572ed341723f2e3a181865e06835 DependenciesID=8db0e44b5c05bdf73ddac7148da2eb1f StaticDependenciesID=a4bab67ed7270f7c20f8a09607a68d17 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:44:26.4530474Z
+  Time since last request: 5.4193098 seconds.
+  importAddress: GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter
+Importing 'GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bd6b16ebae3e748678b90a25cb354102' -> (Import Result ID: 'b4b0e1680916e84696e3736184af605f') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab62572ed341723f2e3a181865e06835 DependenciesID=ae459c0e1ec11300e3bbcd804aebe74e StaticDependenciesID=3f3b1886c138eeee2759d02ac2a020a1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:44:30.9359673Z
+  Time since last request: 4.4639575 seconds.
+  importAddress: GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter
+Importing 'GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bd6b16ebae3e748678b90a25cb354102' -> (Import Result ID: 'e928abb358a517e1cfd811378d75fc51') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab62572ed341723f2e3a181865e06835 DependenciesID=4837ed19f56004ff5a9367588b1ec83b StaticDependenciesID=43c836473a1b3bd3d0e5d731c50859a3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:44:44.2803586Z
+  Time since last request: 13.3281323 seconds.
+  importAddress: GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter
+Importing 'GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bd6b16ebae3e748678b90a25cb354102' -> (Import Result ID: 'b5794a242db81204dd9f160bee53650d') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab62572ed341723f2e3a181865e06835 DependenciesID=c63d85cedde8005f2f8236c2db639714 StaticDependenciesID=648f36c36d523a672607954d94fe4763 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:11.8485326Z
+  Time since last request: 87.54939709999999 seconds.
+  importAddress: GUID: eb5adec7d8cab420f9179485418fcfce - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: eb5adec7d8cab420f9179485418fcfce - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: eb5adec7d8cab420f9179485418fcfce' -> (Import Result ID: 'c44570318eb9287aaa3a53683315009a') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c640cefa9c90744d3f95f5d2e15eced DependenciesID=e3a8a8b9a84a0d2e1680baff4b47d489 StaticDependenciesID=db5ef4f42479268133d4e4c640d07fa3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:11.9296463Z
+  Time since last request: 0.0093324 seconds.
+  importAddress: GUID: e2a6177f0286d4618b4a1ab93bb8c958 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Sprites/BorderMask.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e2a6177f0286d4618b4a1ab93bb8c958 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Sprites/BorderMask.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e2a6177f0286d4618b4a1ab93bb8c958' -> (Import Result ID: '2c42e91d5689c92c4dcfe541e81b6906') in 0.114 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=375915a657be837b3b0dcbfe6f256f0c DependenciesID=7de66407e1cd283795534de70d535916 StaticDependenciesID=e5fe20484acba7fc2d015efc4dc54dad 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:12.0611501Z
+  Time since last request: 0.0018972 seconds.
+  importAddress: GUID: c04f10ba73bec438c893017820bc06f8 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Scripts/ProgressBarInspectorTest.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c04f10ba73bec438c893017820bc06f8 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Scripts/ProgressBarInspectorTest.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c04f10ba73bec438c893017820bc06f8' -> (Import Result ID: '4152f85aac2b4af2a86872967bfb9fc4') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96dcd722bcbe79c5da8532365e5da62e DependenciesID=54709045f856dce169d65e1484886de2 StaticDependenciesID=0a159cdd5fe9e4aee1d55d3d8aa743ec 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:12.0803514Z
+  Time since last request: 0.0016037 seconds.
+  importAddress: GUID: 616ff38cb5ebe40f09f898ba058eda8b - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Demo/Progress bar Demo Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 616ff38cb5ebe40f09f898ba058eda8b - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Demo/Progress bar Demo Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 616ff38cb5ebe40f09f898ba058eda8b' -> (Import Result ID: 'fa44bf70678c7d9e5d37eb2df11e12ac') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=443ef7ef6511eb8ca735c2f4346bf90f DependenciesID=bdace0ca9a380095e71696acd2787e34 StaticDependenciesID=517e9f027924ab040c7210017281f92a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:12.0962856Z
+  Time since last request: 0.0009758 seconds.
+  importAddress: GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bd6b16ebae3e748678b90a25cb354102 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Horizontal Progress Bar.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bd6b16ebae3e748678b90a25cb354102' -> (Import Result ID: '652a06600fd7c410fc1796cfb4cf16b7') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b03d32edbf70b593aab9a03764a65f25 DependenciesID=834add650453138e2ed695e7f6600fed StaticDependenciesID=8705f81533eede39831b6c66e373c8ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:12.1533727Z
+  Time since last request: 0.0007425 seconds.
+  importAddress: GUID: 0653e2613aa314ef181736eea4565f16 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Sprites/LiquidMask.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0653e2613aa314ef181736eea4565f16 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Sprites/LiquidMask.psd - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0653e2613aa314ef181736eea4565f16' -> (Import Result ID: 'ba4d6503c488410f5758a33b7e5618aa') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c3f314cacacb0ca2dbf4f5336b55b27 DependenciesID=35fd4889cd2b68e689aa08a21172490b StaticDependenciesID=270d995d04ab8109dbe0ece245bc6afa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:12.1714292Z
+  Time since last request: 0.0007964 seconds.
+  importAddress: GUID: a7773e989d44c4c70b8c1d2d9df3d693 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Scripts/ProgressBar.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a7773e989d44c4c70b8c1d2d9df3d693 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Scripts/ProgressBar.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a7773e989d44c4c70b8c1d2d9df3d693' -> (Import Result ID: '80da8d6b1a7cd638a7e6e6a04bce6db6') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c55c9373bced70403372dcce965002f0 DependenciesID=06ecb1a8a2b3bb68cb693c2f49088ae7 StaticDependenciesID=a9d851565df0156aaec4ac3e12591b76 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-04T07:46:12.1865248Z
+  Time since last request: 0.0013227 seconds.
+  importAddress: GUID: 8e4767412e3c44cc4a17f20cbec34281 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Vertical Progress Bar.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8e4767412e3c44cc4a17f20cbec34281 - Path: Assets/InfinityPBR - Magic Pig Games/Progress Bar/Prefabs/Vertical Progress Bar.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8e4767412e3c44cc4a17f20cbec34281' -> (Import Result ID: 'bdf1c39df5810ae7c1adaf1f2d98ef6c') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=396869842ea2d9022fa248b175b79115 DependenciesID=1dc7c67ee2c8b7aa449194ff85c596bb StaticDependenciesID=1af658dd17a7a72456eb46e188823c42 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.32 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 27 unused Assets / (2.9 MB). Loaded Objects now: 7588.
+Memory consumption went from 362.1 MB to 359.2 MB.
+Total: 18.972500 ms (FindLiveObjects: 1.462300 ms CreateObjectMapping: 0.583800 ms MarkObjects: 15.890200 ms  DeleteObjects: 0.622200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
