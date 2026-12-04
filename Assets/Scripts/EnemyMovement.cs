@@ -1,3 +1,4 @@
+using System.Collections; // for the random timig for attack 
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -8,13 +9,16 @@ public class EnemyMovement : MonoBehaviour
     public float sightRange = 30f;
     public float chaseRange = 20f;
     public float attackRange = 3f; // ~10 feet
-    public float attackCooldown = 3f; // Matched to your 2.73s combo animation
-
+    public float attackCooldown = 5f; // Matched to your 2.73s combo animation
+    public int choiceWeight = 1; // Weight for the random attack choice
+    public int dodgeDirection; // used to decide which direction to dodge in the dodge function L/R
     private NavMeshAgent navMeshAgent;
     private Animator animator;
     private GameObject weaponObject;
     private float nextAttackTime = 0f;
     private float nextPathUpdateTime = 0f;
+    private bool dodgeDestinationChosen;
+    private Vector3 dodgeDestination;
 
     void Start()
     {
@@ -22,7 +26,7 @@ public class EnemyMovement : MonoBehaviour
         navMeshAgent.stoppingDistance = attackRange * 0.8f; // Stops cleanly inside attackRange
         // navMeshAgent.updateRotation = false; //without it the enemy looks opposite direction of the player when moving
 
-        animator = GetComponentInChildren<Animator>();
+        animator = GetComponentInChildren<Animator>(); // used to make the enemny have animations
 
         foreach (Transform child in GetComponentsInChildren<Transform>(true)) //Finds weapon and diables it until needed
         {
@@ -33,7 +37,24 @@ public class EnemyMovement : MonoBehaviour
                 break;
             }
         }
+
+       StartCoroutine(GenerateRandomRoutine()); 
+
+
     }
+       
+       IEnumerator GenerateRandomRoutine(){
+
+        while (true) {
+            choiceWeight = Random.Range(1, 4); // Generates a random number between 1 and 3
+            dodgeDestinationChosen = false; // Choose a fresh side for each behavior interval.
+            yield return new WaitForSeconds(3f); // Wait for 3 second before generating the next random number
+        }
+
+       }
+
+
+
 
     void Update()
     {
@@ -42,10 +63,28 @@ public class EnemyMovement : MonoBehaviour
         //check distance to player
         float distance = Vector3.Distance(transform.position, Player.position);
 
+        // Choose a new dodge direction the next time dodging is selected.
+        if (distance > sightRange || (choiceWeight != 3 && choiceWeight != 1)) // If player is out of sight range or not chasing/dodging
+        {
+            dodgeDestinationChosen = false;
+        }
+
         if (distance <= sightRange) // If player is within sight range
         {
             LookAtPlayer();
             AttackStrat(distance);
+            switch (choiceWeight)
+            {
+                case 1:
+                    Dodge();
+                    break;
+                case 2:
+                    ChasePlayer();
+                    break;
+                case 3:
+                    Dodge();
+                    break;
+            }
         }
         else
         {
@@ -59,6 +98,20 @@ public class EnemyMovement : MonoBehaviour
             animator.SetBool("IsWalking", isMoving);
         }
     }
+
+
+
+/////////////////////////
+/// Helper Functions/////
+/////////////////////////
+
+
+
+
+
+
+
+
 
     void LookAtPlayer()
     {
@@ -91,20 +144,15 @@ public class EnemyMovement : MonoBehaviour
         }
         else if (distance <= chaseRange) // Chasing the player
         {
-            navMeshAgent.isStopped = false;
-
-            // Update NavMesh path 5 times per second instead of every single frame
-            if (Time.time >= nextPathUpdateTime)
-            {
-                navMeshAgent.SetDestination(Player.position);
-                nextPathUpdateTime = Time.time + 0.2f;
+            ChasePlayer();
             }
-        }
+        
         else
         {
             StopMoving();
         }
     }
+    
 
     void StopMoving()
     {
@@ -118,4 +166,44 @@ public class EnemyMovement : MonoBehaviour
             animator.SetBool("IsWalking", false);
         }
     }
+
+    void ChasePlayer()
+    {
+
+        navMeshAgent.isStopped = false;
+        if (Time.time >= nextPathUpdateTime)// Update NavMesh path 5 times per second instead of every single frame
+            {
+                navMeshAgent.SetDestination(Player.position);
+                nextPathUpdateTime = Time.time + 0.2f;
+            }
+    }  
+
+    void Dodge()
+    {
+        navMeshAgent.isStopped = false;
+
+        if (!dodgeDestinationChosen)
+        {
+            // Random.Range's integer maximum is exclusive: this selects -1 or 1.
+            dodgeDirection = Random.Range(0, 2) == 0 ? -1 : 1;
+
+            Vector3 toPlayer = Player.position - transform.position;
+            toPlayer.y = 0f;
+
+            // Cross with world up to get a horizontal direction perpendicular to the player.
+            Vector3 right = toPlayer.sqrMagnitude > 0.001f
+                ? Vector3.Cross(Vector3.up, toPlayer.normalized).normalized
+                : transform.right;
+
+            dodgeDestination = transform.position + right * dodgeDirection * 5f;
+            dodgeDestinationChosen = true;
+        }
+
+        if (Time.time >= nextPathUpdateTime)
+        {
+            navMeshAgent.SetDestination(dodgeDestination);
+            nextPathUpdateTime = Time.time + 0.2f;
+        }
+    } 
+
 }
