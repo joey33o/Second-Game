@@ -157,7 +157,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 705561775665358165, guid: 930b7a19d446f4b4c9c810e37e84e625, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.06602255
+      value: -0.066021346
       objectReference: {fileID: 0}
     - target: {fileID: 705561775665358165, guid: 930b7a19d446f4b4c9c810e37e84e625, type: 3}
       propertyPath: m_LocalRotation.x
@@ -165,11 +165,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 705561775665358165, guid: 930b7a19d446f4b4c9c810e37e84e625, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.9978182
+      value: -0.9978183
       objectReference: {fileID: 0}
     - target: {fileID: 705561775665358165, guid: 930b7a19d446f4b4c9c810e37e84e625, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 705561775665358165, guid: 930b7a19d446f4b4c9c810e37e84e625, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -366,6 +366,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Shield
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 1936cb69ddb2ed94b80717b88483f8a2, type: 3}
+      propertyPath: m_TagString
+      value: Spell
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -389,7 +393,7 @@ GameObject:
   - component: {fileID: 318444034}
   m_Layer: 0
   m_Name: SpearGuard
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1188,6 +1192,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Axe1h
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 439a532aec13bc04e85ea9ffb8759869, type: 3}
+      propertyPath: m_TagString
+      value: Spell
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1337,6 +1345,7 @@ GameObject:
   - component: {fileID: 1633138114}
   - component: {fileID: 1633138113}
   - component: {fileID: 1633138115}
+  - component: {fileID: 1633138116}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1423,6 +1432,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   healthBar: {fileID: 2061736549}
   bloodBar: {fileID: 1679479178}
+--- !u!114 &1633138116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1633138111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 152f607844f5c85448d61b704ae48189, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  rightHand: {fileID: 2135987075}
+  spellholder: {fileID: 2136539675}
+  bloodMaterial: {fileID: 2100000, guid: 0f0c9be07bf2b0341be379c9fd2db8be, type: 2}
+  scaleMultiplier: 2
 --- !u!114 &1679479178 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 672752558859913028, guid: bd6b16ebae3e748678b90a25cb354102, type: 3}
