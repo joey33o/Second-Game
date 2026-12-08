@@ -20,16 +20,25 @@ public class SpellFunctionality : MonoBehaviour
         Array.Sort(spells, (left, right) => //give some order to spells to not be random
             string.CompareOrdinal(left.name, right.name));
 
-        if (rightHand != null) // gets the resting position of hand 
+        if (rightHand != null)
         {
-            Vector3 angles = rightHand.localEulerAngles;
-            handRestRotation = Quaternion.Euler(angles.x, angles.y, 0f);
+            handRestRotation = rightHand.localRotation;
         }
     }
 
     // Update is called once per frame
     void Update()
     {
+        if (Input.GetKeyDown(KeyCode.C)) //C key to dispel the spell
+        {
+            DispelSpell();
+        }
+
+        if (spells == null || spells.Length == 0)
+        {
+            return;
+        }
+
         if (Input.GetKeyDown(KeyCode.Q))
         {
             selectedSpellIndex = (selectedSpellIndex + 1) % spells.Length;
@@ -39,20 +48,16 @@ public class SpellFunctionality : MonoBehaviour
         {
             CastSelectedSpell();
         }
-
-        if (Input.GetKeyDown(KeyCode.C)) //C key to dispel the spell
-        {
-            DispelSpell();
-        }
-
-        if (spells == null || spells.Length == 0)
-        {
-            return;
-}
     }
 
       void CastSelectedSpell()
     {
+        if (rightHand == null)
+        {
+            Debug.LogError("Assign the right-hand Transform in the Inspector.", this);
+            return;
+        }
+
         if (heldSpell != null){ //Prevents having mutiple spells in hand
             Destroy(heldSpell);
         }
@@ -64,18 +69,19 @@ public class SpellFunctionality : MonoBehaviour
           
             foreach (Renderer spellRenderer in spell.GetComponentsInChildren<Renderer>())
                 {
-                    spellRenderer.sharedMaterial = bloodMaterial;   //give made weaposn the red shine 
+                    spellRenderer.sharedMaterial = bloodMaterial;   //give made weapons the red shine 
                 }
          //Set the heldSpell, and changes hand positon 
          heldSpell = spell;
-        Vector3 angles = rightHand.localEulerAngles;
-        rightHand.localRotation = Quaternion.Euler(angles.x, angles.y, 270f);
         //basicallly have th eobect be where the empty spell holder is and insherit the same postion and roation minus size
         spell.transform.localPosition = Vector3.zero;
-        // spell.transform.localRotation = Quaternion.identity;
+        spell.transform.localRotation = Quaternion.Euler(0f, 0f, 90f);  // to keep the weapons striaght up
         spell.transform.localScale =
             spells[selectedSpellIndex].transform.localScale * scaleMultiplier;
 
+        Vector3 handAngles = rightHand.localEulerAngles;
+        handAngles.z = 270f;
+        rightHand.localEulerAngles = handAngles;
 
     }
   
@@ -84,14 +90,10 @@ public class SpellFunctionality : MonoBehaviour
     {
         return;
     }
-
+    //Removes the spell from hand and goes back to z 0 rotation 
     Destroy(heldSpell);
     heldSpell = null;
-
-    if (rightHand != null)
-    {
-        rightHand.localRotation = handRestRotation;
-    }
+    rightHand.localRotation = handRestRotation;
   }
 
 

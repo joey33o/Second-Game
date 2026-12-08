@@ -3816,3 +3816,960 @@ Scanning for USB devices : 4.392ms
 Scanning for USB devices : 4.357ms
 Scanning for USB devices : 5.383ms
 Scanning for USB devices : 3.564ms
+Asset Pipeline Refresh (id=1743d1f9fd55c17409bf3cda88df980b): Total: 0.069 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=f6b7c8a5c273524448540cc5c8e91f67): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.019 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 5.53 ms, found 4 plugins.
+Asset Pipeline Refresh (id=8c03e4493601cc84493c5dc822ccb882): Total: 0.113 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+[main 2026-12-07T08:28:58.026Z] update#setState checking for updates
+[main 2026-12-07T08:28:58.277Z] #4: https://update.code.visualstudio.com/api/update/win32-x64-user/stable/fd90a6deb021003d28f232fd2199a70348aa3d28?bg=true&u=none - error undefined net::ERR_NAME_NOT_RESOLVED
+[main 2026-12-07T08:28:58.279Z] Error: net::ERR_NAME_NOT_RESOLVED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[main 2026-12-07T08:28:58.281Z] update#setState idle
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 19.468ms
+[Licensing::Client] Successfully resolved entitlement details
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[main 2026-12-07T16:59:30.563Z] update#setState checking for updates
+[main 2026-12-07T16:59:30.632Z] #5: https://update.code.visualstudio.com/api/update/win32-x64-user/stable/fd90a6deb021003d28f232fd2199a70348aa3d28?bg=true&u=none - error undefined net::ERR_NETWORK_IO_SUSPENDED
+[main 2026-12-07T16:59:30.632Z] Error: net::ERR_NETWORK_IO_SUSPENDED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[main 2026-12-07T16:59:30.633Z] update#setState idle
+Scanning for USB devices : 9.323ms
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 6: Could not resolve host: services.unity.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Curl error 6: Could not resolve host: engine-data.unity3d.com
+Scanning for USB devices : 18.828ms
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "qg7Md_wK"... (expires: 2026-12-07T10:28:38Z)
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Project ID request failed, Reason: Could not resolve host: services.unity.com (0).
+Unknown Unity Connect error (408). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 0
+.Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 7.785ms
+Scanning for USB devices : 7.066ms
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "rIeHbnEd"... (expires: 2026-12-07T18:59:29Z)
+Curl error 6: Could not resolve host: services.unity.com
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Project ID request failed, Reason: Could not resolve host: services.unity.com (0).
+Unknown Unity Connect error (408). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 0
+.[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 4.442ms
+Scanning for USB devices : 4.105ms
+Scanning for USB devices : 3.889ms
+Scanning for USB devices : 3.936ms
+Scanning for USB devices : 3.937ms
+Scanning for USB devices : 20.641ms
+Scanning for USB devices : 4.400ms
+Scanning for USB devices : 4.594ms
+Scanning for USB devices : 3.935ms
+Scanning for USB devices : 6.172ms
+Scanning for USB devices : 4.934ms
+Scanning for USB devices : 68.673ms
+Scanning for USB devices : 10.211ms
+Scanning for USB devices : 7.211ms
+[main 2026-12-07T18:03:23.487Z] update#setState checking for updates
+[main 2026-12-07T18:03:23.833Z] #6: https://update.code.visualstudio.com/api/update/win32-x64-user/stable/fd90a6deb021003d28f232fd2199a70348aa3d28?bg=true&u=none - error undefined net::ERR_NAME_NOT_RESOLVED
+[main 2026-12-07T18:03:23.834Z] Error: net::ERR_NAME_NOT_RESOLVED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[main 2026-12-07T18:03:23.836Z] update#setState idle
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+[main 2026-12-07T20:41:24.318Z] update#setState checking for updates
+[Licensing::Client] Successfully resolved entitlement details
+[main 2026-12-07T20:41:26.336Z] #7: https://update.code.visualstudio.com/api/update/win32-x64-user/stable/fd90a6deb021003d28f232fd2199a70348aa3d28?bg=true&u=none - error undefined net::ERR_NAME_NOT_RESOLVED
+[main 2026-12-07T20:41:26.336Z] Error: net::ERR_NAME_NOT_RESOLVED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[main 2026-12-07T20:41:26.337Z] update#setState idle
+Curl error 6: Could not resolve host: services.unity.com
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: Could not resolve host: services.unity.com (0).
+Unknown Unity Connect error (408). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 0
+.Curl error 6: Could not resolve host: services.unity.com
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Project ID request failed, Reason: Could not resolve host: services.unity.com (0).
+Unknown Unity Connect error (408). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 0
+.[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "7l3xfqaX"... (expires: 2026-12-07T22:41:23Z)
+Curl error 6: Could not resolve host: services.unity.com
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: Could not resolve host: services.unity.com (0).
+Unknown Unity Connect error (408). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 0
+.[main 2026-12-07T22:08:25.965Z] update#setState checking for updates
+[Licensing::Client] Successfully resolved entitlement details
+[main 2026-12-07T22:08:28.944Z] update#setState idle
+Scanning for USB devices : 7.259ms
+[main 2026-12-08T00:02:45.506Z] update#setState checking for updates
+[main 2026-12-08T00:02:45.575Z] #9: https://update.code.visualstudio.com/api/update/win32-x64-user/stable/fd90a6deb021003d28f232fd2199a70348aa3d28?bg=true&u=none - error undefined net::ERR_NETWORK_IO_SUSPENDED
+[main 2026-12-08T00:02:45.576Z] Error: net::ERR_NETWORK_IO_SUSPENDED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[main 2026-12-08T00:02:45.576Z] update#setState idle
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 8.595ms
+[Licensing::Client] Successfully resolved entitlement details
+UnityConnectWebRequestException: Token Exchange failed due a failure with the web request.
+  at UnityEditor.Connect.TokenExchange.VerifyTokenExchangeResponse (UnityEngine.Networking.UnityWebRequest exchangeRequest) [0x00014] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.TokenExchangeRequestAsync (UnityEditor.Connect.TokenExchangeRequest tokenExchangeRequest, System.Threading.CancellationToken cancellationToken) [0x00195] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.TokenExchange.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x0007b] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.ServiceToken.GetServiceTokenAsync (System.String genesisToken, System.Threading.CancellationToken cancellationToken) [0x000f3] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at UnityEditor.Connect.UnityConnect.RequestNewServiceToken () [0x00080] in <8cdd7d0792c04bfebb8b85be0af13f89>:0 
+  at System.Runtime.CompilerServices.AsyncMethodBuilderCore+<>c.<ThrowAsync>b__7_0 (System.Object state) [0x00000] in <c5ae8a4eeb824526b5df2932bc2395e0>:0 
+  at UnityEngine.UnitySynchronizationContext+WorkRequest.Invoke () [0x00000] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.Exec () [0x00052] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+  at UnityEngine.UnitySynchronizationContext.ExecuteTasks () [0x0000e] in <0e80f59860fa45278948cc6ebb8e9196>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "R-Lga0rH"... (expires: 2026-12-08T02:02:37Z)
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '893f0fdb-5d07-4aa9-99a7-210eb76c72e0'.
+[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 7.160ms
+Scanning for USB devices : 5.606ms
+Scanning for USB devices : 5.003ms
+Scanning for USB devices : 6.841ms
+[Licensing::Client] Successfully resolved entitlement details
+[main 2026-12-08T01:02:45.538Z] update#setState checking for updates
+[main 2026-12-08T01:02:45.697Z] update#setState idle
+Scanning for USB devices : 112.550ms
+Scanning for USB devices : 15.030ms
+Scanning for USB devices : 9.513ms
+Scanning for USB devices : 11.912ms
+Scanning for USB devices : 6.096ms
+Scanning for USB devices : 7.625ms
+Scanning for USB devices : 6.998ms
+Scanning for USB devices : 7.526ms
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "reCp89EQ"... (expires: 2026-12-08T04:02:21Z)
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '893f0fdb-5d07-4aa9-99a7-210eb76c72e0'.
+[Licensing::Client] Successfully resolved entitlement details
+[main 2026-12-08T02:02:45.580Z] update#setState checking for updates
+[main 2026-12-08T02:02:45.704Z] update#setState idle
+Scanning for USB devices : 9.564ms
+Scanning for USB devices : 7.530ms
+Scanning for USB devices : 7.365ms
+Scanning for USB devices : 5.569ms
+Scanning for USB devices : 5.276ms
+Scanning for USB devices : 5.318ms
+Scanning for USB devices : 6.487ms
+Scanning for USB devices : 5.233ms
+Scanning for USB devices : 6.083ms
+Scanning for USB devices : 5.224ms
+Scanning for USB devices : 18.310ms
+Scanning for USB devices : 5.426ms
+Scanning for USB devices : 4.431ms
+Scanning for USB devices : 7.889ms
+Scanning for USB devices : 4.333ms
+Scanning for USB devices : 3.659ms
+Scanning for USB devices : 4.314ms
+Scanning for USB devices : 3.997ms
+Scanning for USB devices : 4.337ms
+Scanning for USB devices : 4.505ms
+Asset Pipeline Refresh (id=fa186e5123eb0f04d9ea0dd6952b62de): Total: 0.051 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=4015a6102d7002848ad3938c5b594b0a): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=327a2bd170a624d4eb84501a7f1360de): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.644 ms
+	Integration:            41.192 ms
+	Integration of assets:  0.123 ms
+	Thread Wait Time:       -0.110 ms
+	Total Operation Time:   48.848 ms
+Unloading 16 unused Assets / (Unknown). Loaded Objects now: 9907.
+Memory consumption went from 0.81 GB to 0.81 GB.
+Total: 57.849900 ms (FindLiveObjects: 1.013000 ms CreateObjectMapping: 0.164700 ms MarkObjects: 55.808400 ms  DeleteObjects: 0.351900 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 152f607844f5c85448d61b704ae48189 - Path: Assets/Scripts/SpellFunctionality.cs - Importer: PreviewImporter -> (ImportResultId: 'fe8696ad65cae0e6c1c41ed12845350f') in 0.5987989 seconds
+
+[main 2026-12-08T02:37:57.428Z] [AgentHost:stderr] Telemetry property: tool_names has been trimmed to 8192, the original length is 10669
+Telemetry property: tool_names has been trimmed to 8192, the original length is 10669
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 38s
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       6s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+[BUSY      16s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+[BUSY      26s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+[963/971   27s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[BUSY       6s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[967/971    9s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (38.60 seconds), 9 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.8105676
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 64.66 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.653 seconds
+Domain Reload Profiling: 6147ms
+	BeginReloadAssembly (1599ms)
+		DisableScriptedObjects (321ms)
+		CreateAndSetChildDomain (745ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (401ms)
+	LoadAllAssembliesAndSetupDomain (1453ms)
+		LoadAssemblies (871ms)
+		TypeCache.Refresh (19ms)
+		AnalyzeDomain (503ms)
+			BuildScriptInfoCaches (462ms)
+			ResolveRequiredComponents (34ms)
+	FinalizeReload (2655ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (8ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (375ms)
+			ProcessInitializeOnLoadAttributes (451ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (930ms)
+Refreshing native plugins compatible for Editor in 2.91 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=7e29a6ea6e8550a4bac944d5206b5d2f): Total: 60.053 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3371 ms
+		Asset DB Callback time: managed=101 ms, native=69 ms
+		Scripting: domain reloads=1, domain reload time=12714 ms, compile time=43796 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 4.287ms
+	ApplyChangesToAssetFolders: 0.787ms
+	Scan: 186.993ms
+	Collect global state as custom dependencies: 16.645ms
+	OnSourceAssetsModified: 6.410ms
+	CategorizeScriptCompilationAssets: 0.557ms
+	ProcessAssetsWithTransientArtifactChanges: 8.654ms
+	CategorizeAssets: 283.814ms
+	CompileScripts: 43796.154ms
+	ImportOutOfDateAssets: 2734.233ms (2730.099ms without children)
+		CollectScriptTypesHashes: 6.476ms
+		ReloadNativeAssets: 1.264ms
+		UnloadImportedAssets: 0.168ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.736ms
+		ImportSchedulerStart: 1.915ms
+	PostProcessAllAssets: 100.347ms
+		PostProcessCallbackCreateDeferredMaterials 1.170ms
+		XRBuildSystem.XRAssetImported 0.634ms
+		ShaderAssetModifiedCallback 0.204ms
+		WindowTitlePostprocess 0.128ms
+		VCAutoAddAssetPostprocess 0.117ms
+		RaytracingShaderImportPostprocess 0.102ms
+		MonoPostProcessAllAssets: 95.961ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 25.540ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 11.731ms
+			SyncVS.PostprocessSyncProject 11.380ms
+			AssetChangedListener.OnPostprocessAllAssets 6.956ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.657ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 2.689ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.667ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.626ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.566ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.392ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.182ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.073ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.049ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.960ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.768ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.657ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.622ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.616ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.523ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.442ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.421ms
+			PostProcessor.OnPostprocessAllAssets 0.362ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.335ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.307ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.275ms
+			AssetEvents.OnPostprocessAllAssets 0.269ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.248ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.242ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.183ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.172ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.171ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.135ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.128ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.103ms
+	PostAssetChangesProfiler: 63.184ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.482ms
+	UnloadStreamsBegin: 0.218ms
+	PersistCurrentRevisions: 0.138ms
+	GenerateScriptTypeHashes: 2.945ms
+	GenerateScriptTypeSerializationHashes: 5.067ms
+	Untracked: 12812.468ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            10.389 ms
+	Integration:            48.658 ms
+	Integration of assets:  0.008 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   59.067 ms
+Unloading 19 unused Assets / (82.4 KB). Loaded Objects now: 9910.
+Memory consumption went from 0.81 GB to 0.81 GB.
+Total: 27.164500 ms (FindLiveObjects: 0.780900 ms CreateObjectMapping: 0.221400 ms MarkObjects: 25.374000 ms  DeleteObjects: 0.462900 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=8c159903feda447468667bb69613c6e4): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 1s399ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[967/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.34 seconds), 9 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after forced synchronous recompile.
+Total cache size 268411597
+Begin MonoManager ReloadAssembly
+Total cache size after purge 268411597, took 00:00:00.8179026
+Refreshing native plugins compatible for Editor in 4.68 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.160 seconds
+Domain Reload Profiling: 3927ms
+	BeginReloadAssembly (858ms)
+		DisableScriptedObjects (159ms)
+		CreateAndSetChildDomain (292ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (284ms)
+	LoadAllAssembliesAndSetupDomain (591ms)
+		LoadAssemblies (441ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (224ms)
+			BuildScriptInfoCaches (190ms)
+			ResolveRequiredComponents (32ms)
+	FinalizeReload (2161ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (253ms)
+			ProcessInitializeOnLoadAttributes (380ms)
+			ProcessInitializeOnLoadMethodAttributes (95ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (778ms)
+Refreshing native plugins compatible for Editor in 3.08 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=ae4f63157d06e3841a7b9cc04276f76d): Total: 6.650 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2335 ms
+		Asset DB Callback time: managed=76 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=2207 ms, compile time=2023 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.881ms
+	ApplyChangesToAssetFolders: 0.428ms
+	Scan: 29.434ms
+	Collect global state as custom dependencies: 9.191ms
+	OnSourceAssetsModified: 1.458ms
+	ProcessAssetsWithTransientArtifactChanges: 4.015ms
+	CategorizeAssets: 57.869ms
+	CompileScripts: 2023.199ms
+	ImportOutOfDateAssets: 2176.294ms (2172.729ms without children)
+		CollectScriptTypesHashes: 1.699ms
+		ReloadNativeAssets: 1.733ms
+		UnloadImportedAssets: 0.221ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.614ms
+		ImportSchedulerStart: 0.978ms
+	PostProcessAllAssets: 76.772ms
+		XRBuildSystem.XRAssetImported 0.634ms
+		PostProcessCallbackCreateDeferredMaterials 0.228ms
+		MonoPostProcessAllAssets: 75.363ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 17.819ms
+			SyncVS.PostprocessSyncProject 9.751ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.227ms
+			AssetChangedListener.OnPostprocessAllAssets 6.342ms
+			AssetPostprocessor.OnPostprocessAllAssets 4.439ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.083ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.083ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.626ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.372ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 1.252ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.019ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.002ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.879ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.855ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.640ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.611ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.594ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.478ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.468ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.463ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.354ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.318ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.269ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.265ms
+			PostProcessor.OnPostprocessAllAssets 0.242ms
+			AssetEvents.OnPostprocessAllAssets 0.232ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.181ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.178ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.174ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.157ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.151ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.149ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.119ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.084ms
+	PostAssetChangesProfiler: 4.679ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.282ms
+	PersistCurrentRevisions: 0.122ms
+	GenerateScriptTypeHashes: 3.101ms
+	GenerateScriptTypeSerializationHashes: 5.902ms
+	Untracked: 2244.930ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            8.906 ms
+	Integration:            29.864 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.029 ms
+	Total Operation Time:   38.808 ms
+Unloading 19 unused Assets / (58.3 KB). Loaded Objects now: 9913.
+Memory consumption went from 0.82 GB to 0.82 GB.
+Total: 24.181600 ms (FindLiveObjects: 0.648700 ms CreateObjectMapping: 0.213700 ms MarkObjects: 22.885600 ms  DeleteObjects: 0.065600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 1s30ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+[965/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[967/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[968/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (0.99 seconds), 6 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.7760300
+Refreshing native plugins compatible for Editor in 5.11 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.182 seconds
+Domain Reload Profiling: 3751ms
+	BeginReloadAssembly (756ms)
+		DisableScriptedObjects (147ms)
+		CreateAndSetChildDomain (253ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (232ms)
+	LoadAllAssembliesAndSetupDomain (551ms)
+		LoadAssemblies (366ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (215ms)
+			BuildScriptInfoCaches (185ms)
+			ResolveRequiredComponents (28ms)
+	FinalizeReload (2183ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (251ms)
+			ProcessInitializeOnLoadAttributes (402ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (776ms)
+Refreshing native plugins compatible for Editor in 3.38 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=eb7d729ada39e42448c6d9a8d12c4487): Total: 5.912 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2363 ms
+		Asset DB Callback time: managed=75 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=1936 ms, compile time=1529 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 4.028ms
+	ApplyChangesToAssetFolders: 0.499ms
+	Scan: 25.549ms
+	Collect global state as custom dependencies: 7.717ms
+	OnSourceAssetsModified: 0.967ms
+	ProcessAssetsWithTransientArtifactChanges: 4.192ms
+	CategorizeAssets: 55.558ms
+	CompileScripts: 1528.872ms
+	ImportOutOfDateAssets: 2197.908ms (2194.473ms without children)
+		CollectScriptTypesHashes: 1.355ms
+		ReloadNativeAssets: 1.187ms
+		UnloadImportedAssets: 0.199ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.706ms
+		ImportSchedulerStart: 1.325ms
+	PostProcessAllAssets: 75.712ms
+		XRBuildSystem.XRAssetImported 0.579ms
+		PostProcessCallbackCreateDeferredMaterials 0.254ms
+		MonoPostProcessAllAssets: 74.306ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 17.480ms
+			SyncVS.PostprocessSyncProject 11.000ms
+			AssetChangedListener.OnPostprocessAllAssets 6.584ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.427ms
+			AssetPostprocessor.OnPostprocessAllAssets 4.445ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.271ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.268ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.680ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.450ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 1.285ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.943ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.847ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.804ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.785ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.690ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.632ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.549ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.507ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.410ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.410ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.358ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.291ms
+			AssetEvents.OnPostprocessAllAssets 0.284ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.265ms
+			PostProcessor.OnPostprocessAllAssets 0.247ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.237ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.221ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.215ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.180ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.163ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.158ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.146ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.116ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.087ms
+	PostAssetChangesProfiler: 5.016ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.324ms
+	UnloadStreamsBegin: 0.168ms
+	PersistCurrentRevisions: 0.122ms
+	GenerateScriptTypeHashes: 2.498ms
+	GenerateScriptTypeSerializationHashes: 4.665ms
+	Untracked: 1977.116ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.672 ms
+	Integration:            29.187 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.006 ms
+	Total Operation Time:   36.873 ms
+Unloading 19 unused Assets / (46.5 KB). Loaded Objects now: 9916.
+Memory consumption went from 0.83 GB to 0.83 GB.
+Total: 22.692800 ms (FindLiveObjects: 0.792600 ms CreateObjectMapping: 0.162500 ms MarkObjects: 21.330800 ms  DeleteObjects: 0.073200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 0s891ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[965/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[967/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[968/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (0.85 seconds), 6 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.5469084
+Refreshing native plugins compatible for Editor in 2.88 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.201 seconds
+Domain Reload Profiling: 3752ms
+	BeginReloadAssembly (761ms)
+		DisableScriptedObjects (146ms)
+		CreateAndSetChildDomain (260ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (240ms)
+	LoadAllAssembliesAndSetupDomain (515ms)
+		LoadAssemblies (337ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (207ms)
+			BuildScriptInfoCaches (179ms)
+			ResolveRequiredComponents (26ms)
+	FinalizeReload (2203ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (240ms)
+			ProcessInitializeOnLoadAttributes (397ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (795ms)
+Refreshing native plugins compatible for Editor in 3.30 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=95b9d211e9c24fc43a1de743ce62d55c): Total: 5.631 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2379 ms
+		Asset DB Callback time: managed=81 ms, native=6 ms
+		Scripting: domain reloads=1, domain reload time=1845 ms, compile time=1316 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.170ms
+	ApplyChangesToAssetFolders: 0.407ms
+	Scan: 21.060ms
+	Collect global state as custom dependencies: 7.348ms
+	OnSourceAssetsModified: 1.031ms
+	ProcessAssetsWithTransientArtifactChanges: 4.989ms
+	CategorizeAssets: 58.549ms
+	CompileScripts: 1316.265ms
+	ImportOutOfDateAssets: 2216.400ms (2212.854ms without children)
+		CollectScriptTypesHashes: 1.120ms
+		ReloadNativeAssets: 1.207ms
+		UnloadImportedAssets: 0.210ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.721ms
+		ImportSchedulerStart: 1.390ms
+	PostProcessAllAssets: 82.398ms
+		XRBuildSystem.XRAssetImported 0.671ms
+		PostProcessCallbackCreateDeferredMaterials 0.239ms
+		MonoPostProcessAllAssets: 80.945ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.563ms
+			SyncVS.PostprocessSyncProject 10.105ms
+			AssetChangedListener.OnPostprocessAllAssets 7.900ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.403ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.246ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.170ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.530ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.721ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.442ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.056ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.036ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.874ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.871ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.859ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.812ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.767ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.695ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.608ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.401ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.398ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.363ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.349ms
+			AssetEvents.OnPostprocessAllAssets 0.348ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.318ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.273ms
+			PostProcessor.OnPostprocessAllAssets 0.270ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.267ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.232ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.203ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.198ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.176ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.169ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.153ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.087ms
+	PostAssetChangesProfiler: 4.751ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.202ms
+	UnloadStreamsBegin: 2.864ms
+	PersistCurrentRevisions: 0.123ms
+	GenerateScriptTypeHashes: 2.622ms
+	GenerateScriptTypeSerializationHashes: 4.813ms
+	Untracked: 1882.491ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            8.108 ms
+	Integration:            30.671 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.025 ms
+	Total Operation Time:   38.813 ms
+Unloading 19 unused Assets / (90.5 KB). Loaded Objects now: 9977.
+Memory consumption went from 0.84 GB to 0.84 GB.
+Total: 23.069100 ms (FindLiveObjects: 0.783200 ms CreateObjectMapping: 0.167700 ms MarkObjects: 21.742300 ms  DeleteObjects: 0.062400 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
