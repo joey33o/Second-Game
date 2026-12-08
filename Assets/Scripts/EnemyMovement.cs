@@ -19,6 +19,7 @@ public class EnemyMovement : MonoBehaviour
     private float nextPathUpdateTime = 0f;
     private bool dodgeDestinationChosen;
     private Vector3 dodgeDestination;
+    private float stunnedUntilTime;
 
     void Start()
     {
@@ -58,6 +59,12 @@ public class EnemyMovement : MonoBehaviour
 
     void Update()
     {
+        if (Time.time < stunnedUntilTime)
+        {
+            StopMoving();
+            return;
+        }
+
         if (Player == null) return;
 
         //check distance to player
@@ -99,6 +106,16 @@ public class EnemyMovement : MonoBehaviour
         }
     }
 
+    public void StunFor(float duration)
+    {
+        if (duration <= 0f)
+        {
+            return;
+        }
+
+        stunnedUntilTime = Mathf.Max(stunnedUntilTime, Time.time + duration);
+        StopMoving();
+    }
 
 
 /////////////////////////

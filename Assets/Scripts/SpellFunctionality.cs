@@ -81,8 +81,10 @@ public class SpellFunctionality : MonoBehaviour
         //basicallly have th eobect be where the empty spell holder is and insherit the same postion and roation minus size
         spell.transform.localPosition = Vector3.zero;
         spell.transform.localRotation = Quaternion.Euler(0f, 0f, 90f);  // to keep the weapons striaght up
-        spell.transform.localScale =
-            spells[selectedSpellIndex].transform.localScale * scaleMultiplier;
+        MarkSpellBehavior markSpell = spell.GetComponent<MarkSpellBehavior>();
+        spell.transform.localScale = markSpell != null
+            ? Vector3.one * markSpell.HeldScale
+            : spells[selectedSpellIndex].transform.localScale * scaleMultiplier;
 
         Vector3 handAngles = rightHand.localEulerAngles;
         handAngles.z = 270f;
@@ -103,6 +105,18 @@ public class SpellFunctionality : MonoBehaviour
 
   void UseSpell(GameObject spell)
   {
+    MarkSpellBehavior markSpell = spell.GetComponent<MarkSpellBehavior>();
+    if (markSpell != null)
+    {
+        BatMovement bat = FindObjectOfType<BatMovement>();
+        if (markSpell.Launch(rightHand, Camera.main, bat))
+        {
+            heldSpell = null;
+            rightHand.localRotation = handRestRotation;
+        }
+        return;
+    }
+
     //If the spell is the axe then it will call the swing function from the axe behavior script
     AxeBehavior axe = spell.GetComponentInChildren<AxeBehavior>();
     if (axe != null)

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class BatMovement : MonoBehaviour
@@ -8,8 +9,25 @@ public class BatMovement : MonoBehaviour
     [SerializeField] private float hoverHeight = 0.2f;
     [SerializeField] private float hoverSpeed = 2f;
     [SerializeField] private float turnSpeed = 6f;
+    [SerializeField, Min(0.1f)] private float attackSpeed = 12f;
+    [SerializeField, Min(0.1f)] private float returnSpeed = 10f;
+    [SerializeField, Min(0.1f)] private float attackDistance = 1.2f;
+    [SerializeField, Min(0f)] private float attackHeight = 1f;
 
+    private MovementState movementState;
     private Vector3 followVelocity;
+    private EnemyMovement attackTarget;
+    private float attackStunDuration;
+    private Action stunAppliedCallback;
+
+    private enum MovementState
+    {
+        Following,
+        FlyingToTarget,
+        Returning
+    }
+
+    public bool CanAcceptMark => movementState == MovementState.Following;
 
     private void Update()
     {
@@ -18,15 +36,98 @@ public class BatMovement : MonoBehaviour
             return;
         }
 
-        Vector3 targetPosition = player.TransformPoint(followOffset);
-        targetPosition += Vector3.up * (Mathf.Sin(Time.time * hoverSpeed) * hoverHeight);
+        switch (movementState)
+        {
+            case MovementState.Following:
+                FollowPlayer();
+                break;
+            case MovementState.FlyingToTarget:
+                FlyToTarget();
+                break;
+            case MovementState.Returning:
+                ReturnToPlayer();
+                break;
+        }
+    }
 
+    public bool TryAttack(EnemyMovement target, float stunDuration, Action onStunApplied)
+    {
+        if (!CanAcceptMark || target == null)
+        {
+            return false;
+        }
+
+        attackTarget = target;
+        attackStunDuration = stunDuration;
+        stunAppliedCallback = onStunApplied;
+        followVelocity = Vector3.zero;
+        movementState = MovementState.FlyingToTarget;
+        return true;
+    }
+
+    private void FollowPlayer()
+    {
+        Vector3 targetPosition = GetFollowPosition();
         transform.position = Vector3.SmoothDamp(
             transform.position,
             targetPosition,
             ref followVelocity,
             smoothTime);
+        FacePosition(targetPosition);
+    }
 
+    private void FlyToTarget()
+    {
+        if (attackTarget == null)
+        {
+            BeginReturning();
+            return;
+        }
+
+        Vector3 targetPosition = attackTarget.transform.position + Vector3.up * attackHeight;
+        MoveTowards(targetPosition, attackSpeed);
+
+        if (Vector3.Distance(transform.position, targetPosition) <= attackDistance)
+        {
+            attackTarget.StunFor(attackStunDuration);
+            if (stunAppliedCallback != null)
+            {
+                stunAppliedCallback.Invoke();
+            }
+            BeginReturning();
+        }
+    }
+
+    private void ReturnToPlayer()
+    {
+        Vector3 targetPosition = GetFollowPosition();
+        MoveTowards(targetPosition, returnSpeed);
+
+        if (Vector3.Distance(transform.position, targetPosition) <= 0.1f)
+        {
+            movementState = MovementState.Following;
+            followVelocity = Vector3.zero;
+        }
+    }
+
+    private Vector3 GetFollowPosition()
+    {
+        Vector3 targetPosition = player.TransformPoint(followOffset);
+        targetPosition += Vector3.up * (Mathf.Sin(Time.time * hoverSpeed) * hoverHeight);
+        return targetPosition;
+    }
+
+    private void MoveTowards(Vector3 targetPosition, float speed)
+    {
+        transform.position = Vector3.MoveTowards(
+            transform.position,
+            targetPosition,
+            speed * Time.deltaTime);
+        FacePosition(targetPosition);
+    }
+
+    private void FacePosition(Vector3 targetPosition)
+    {
         Vector3 direction = targetPosition - transform.position;
         if (direction.sqrMagnitude > 0.001f)
         {
@@ -37,5 +138,11 @@ public class BatMovement : MonoBehaviour
                 turnSpeed * Time.deltaTime);
         }
     }
-    
+
+    private void BeginReturning()
+    {
+        attackTarget = null;
+        stunAppliedCallback = null;
+        movementState = MovementState.Returning;
+    }
 }

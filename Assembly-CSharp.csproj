@@ -67,6 +67,7 @@
     <Compile Include="Assets\Scripts\FPSController.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ProgressBarInspectorTest.cs" />
     <Compile Include="Assets\Scripts\SpellSpinner.cs" />
+    <Compile Include="Assets\Scripts\MarkSpellBehavior.cs" />
     <Compile Include="Assets\Scripts\EnemyHealth.cs" />
   </ItemGroup>
   <ItemGroup>
