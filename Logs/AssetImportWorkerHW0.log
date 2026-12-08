@@ -1636,3 +1636,1857 @@ Total: 8.168500 ms (FindLiveObjects: 0.609300 ms CreateObjectMapping: 0.379700 m
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.08 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.772 seconds
+Domain Reload Profiling: 2601ms
+	BeginReloadAssembly (469ms)
+		DisableScriptedObjects (43ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (317ms)
+	LoadAllAssembliesAndSetupDomain (1010ms)
+		LoadAssemblies (827ms)
+		TypeCache.Refresh (11ms)
+		AnalyzeDomain (237ms)
+			BuildScriptInfoCaches (229ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (773ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (8ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (276ms)
+			ProcessInitializeOnLoadMethodAttributes (57ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (41ms)
+Refreshing native plugins compatible for Editor in 3.78 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6590 unused Assets / (7.3 MB). Loaded Objects now: 7705.
+Memory consumption went from 453.5 MB to 446.2 MB.
+Total: 8.077100 ms (FindLiveObjects: 0.650100 ms CreateObjectMapping: 0.561400 ms MarkObjects: 4.793200 ms  DeleteObjects: 1.817000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T02:59:49.1409408Z
+  Time since last request: 1376.12877239999989 seconds.
+  importAddress: GUID: 0f0c9be07bf2b0341be379c9fd2db8be - Path: Assets/Materials 1/Blood.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0f0c9be07bf2b0341be379c9fd2db8be - Path: Assets/Materials 1/Blood.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0f0c9be07bf2b0341be379c9fd2db8be' -> (Import Result ID: 'f5362b73e6d24a9aecd82604259b85cb') in 0.298 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a680203e72e3825a44d93d81f89af878 DependenciesID=5905b7dc1bb6e715a46cd949235b21fe StaticDependenciesID=518c3d3ff4ec0e3340d923708acd43c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T02:59:49.4609382Z
+  Time since last request: 0.0010631 seconds.
+  importAddress: GUID: c54bde414fbdea9479878c39742d2716 - Path: Assets/Scripts/BarsFunctionality.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c54bde414fbdea9479878c39742d2716 - Path: Assets/Scripts/BarsFunctionality.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c54bde414fbdea9479878c39742d2716' -> (Import Result ID: '93bdd7afdb8377f00e9430273bc717a4') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13768294fa33e54d52991d2dbf615a62 DependenciesID=a64e88851bbae635c06295b283f153e4 StaticDependenciesID=a4b17171d419a13f08a4f593c7077d4d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T02:59:49.5284086Z
+  Time since last request: 0.0014124 seconds.
+  importAddress: GUID: 90e60455c19a57441b7f301904ec7e93 - Path: Assets/Prefabs/BloodDrop.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 90e60455c19a57441b7f301904ec7e93 - Path: Assets/Prefabs/BloodDrop.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 90e60455c19a57441b7f301904ec7e93' -> (Import Result ID: '29ef65e760fb9b5a318a0caf62f4b557') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b0cea735f5650a7b5ba2027ce1d225b DependenciesID=f5573c747912505fbe8199c6a580e2ff StaticDependenciesID=92bf64f8caaf07fdb949223b970bd382 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.81 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6579 unused Assets / (7.6 MB). Loaded Objects now: 7706.
+Memory consumption went from 414.6 MB to 407.0 MB.
+Total: 12.705900 ms (FindLiveObjects: 1.039800 ms CreateObjectMapping: 0.597000 ms MarkObjects: 7.945400 ms  DeleteObjects: 2.805600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:00:00.9181624Z
+  Time since last request: 11.3182591 seconds.
+  importAddress: GUID: e1f59e05e695ff246b57e1024b1a29c2 - Path: Assets/Scripts/NewMonoBehaviourScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e1f59e05e695ff246b57e1024b1a29c2 - Path: Assets/Scripts/NewMonoBehaviourScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e1f59e05e695ff246b57e1024b1a29c2' -> (Import Result ID: '9dfddaef647dd04f58f6304010b9d351') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=50d5f6ba373371b8b8133e422597ebfa DependenciesID=b2b12086e24e18a7fd540ec23cdcae3e StaticDependenciesID=df87293c1db322e993bb1606a71df029 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 5.85 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6578 unused Assets / (5.7 MB). Loaded Objects now: 7705.
+Memory consumption went from 418.8 MB to 413.1 MB.
+Total: 13.756300 ms (FindLiveObjects: 1.738400 ms CreateObjectMapping: 0.929100 ms MarkObjects: 7.957300 ms  DeleteObjects: 2.799000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.75 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.064 seconds
+Domain Reload Profiling: 3184ms
+	BeginReloadAssembly (628ms)
+		DisableScriptedObjects (47ms)
+		CreateAndSetChildDomain (91ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (377ms)
+	LoadAllAssembliesAndSetupDomain (1063ms)
+		LoadAssemblies (1133ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (14ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1065ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (173ms)
+			ProcessInitializeOnLoadAttributes (377ms)
+			ProcessInitializeOnLoadMethodAttributes (87ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (51ms)
+Refreshing native plugins compatible for Editor in 3.45 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6590 unused Assets / (7.1 MB). Loaded Objects now: 7708.
+Memory consumption went from 424.3 MB to 417.1 MB.
+Total: 10.755900 ms (FindLiveObjects: 0.735700 ms CreateObjectMapping: 0.922600 ms MarkObjects: 6.425900 ms  DeleteObjects: 2.304100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 5.47 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6579 unused Assets / (7.6 MB). Loaded Objects now: 7709.
+Memory consumption went from 428.5 MB to 420.9 MB.
+Total: 9.658800 ms (FindLiveObjects: 0.745300 ms CreateObjectMapping: 0.466800 ms MarkObjects: 6.129500 ms  DeleteObjects: 2.021700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:03:47.9054046Z
+  Time since last request: 226.96892990000001 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: 'eb9c8171d0e1ffb6165a1a70f2057610') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=c8231234762e2cc0289d5c46cfcf157b StaticDependenciesID=b73e6ead6d0df63f5c99e86b37b13f09 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:03:48.0943104Z
+  Time since last request: 0.170593 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: 'c2bf548e4d533a6902fe6abebd305b9a') in 0.107 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e81a4151be1b28f75d0c0eb28b50abc9 DependenciesID=9440d17f12669c6c1a4856733d170810 StaticDependenciesID=ce179b9d31a2f1fc87b266a5b5695e27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.65 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.973 seconds
+Domain Reload Profiling: 3201ms
+	BeginReloadAssembly (533ms)
+		DisableScriptedObjects (46ms)
+		CreateAndSetChildDomain (84ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (389ms)
+	LoadAllAssembliesAndSetupDomain (1268ms)
+		LoadAssemblies (1055ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (267ms)
+			BuildScriptInfoCaches (254ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (975ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (344ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
+			AfterProcessingInitializeOnLoad (14ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (69ms)
+Refreshing native plugins compatible for Editor in 6.99 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6591 unused Assets / (5.9 MB). Loaded Objects now: 7712.
+Memory consumption went from 417.8 MB to 411.9 MB.
+Total: 14.439200 ms (FindLiveObjects: 1.877900 ms CreateObjectMapping: 0.815100 ms MarkObjects: 8.208500 ms  DeleteObjects: 3.204900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.43 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.781 seconds
+Domain Reload Profiling: 2597ms
+	BeginReloadAssembly (500ms)
+		DisableScriptedObjects (42ms)
+		CreateAndSetChildDomain (69ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (315ms)
+	LoadAllAssembliesAndSetupDomain (968ms)
+		LoadAssemblies (819ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (218ms)
+			BuildScriptInfoCaches (209ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (782ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (288ms)
+			ProcessInitializeOnLoadMethodAttributes (62ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (46ms)
+Refreshing native plugins compatible for Editor in 3.37 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6591 unused Assets / (6.4 MB). Loaded Objects now: 7715.
+Memory consumption went from 425.1 MB to 418.7 MB.
+Total: 8.638900 ms (FindLiveObjects: 0.637600 ms CreateObjectMapping: 0.399600 ms MarkObjects: 5.533500 ms  DeleteObjects: 1.795600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:22.6548584Z
+  Time since last request: 154.43398680000001 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: 'a4aad57e733f6cf54c70ca7ad964290e') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=e95ef591164ffeaeb2df586c67be0a5f StaticDependenciesID=08ff9235e8029a557e9a6052ee4c6bf0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:22.7018683Z
+  Time since last request: 0.0296373 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '67907eb5e4f075c474fc112a95444714') in 0.083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bba29d546eed2b8a6f71a4874abcd13a DependenciesID=ace4c36a1d8aef2e15aa5918cbf35fb4 StaticDependenciesID=73808d8de0663507d50b596759862948 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.25 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6579 unused Assets / (7.2 MB). Loaded Objects now: 7715.
+Memory consumption went from 422.2 MB to 415.0 MB.
+Total: 8.702400 ms (FindLiveObjects: 0.795200 ms CreateObjectMapping: 0.309600 ms MarkObjects: 5.444500 ms  DeleteObjects: 1.862100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.832744Z
+  Time since last request: 11.0347371 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.847628Z
+  Time since last request: 0.0013626 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.8662102Z
+  Time since last request: 0.0047407 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.8810008Z
+  Time since last request: 0.0016274 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.896466Z
+  Time since last request: 0.0026503 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.9117435Z
+  Time since last request: 0.0012206 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.9275573Z
+  Time since last request: 0.0028823 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:33.9413404Z
+  Time since last request: 0.0004641 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.3941706Z
+  Time since last request: 0.4404369 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.4166557Z
+  Time since last request: 0.0102148 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.4333364Z
+  Time since last request: 0.0021874 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.4600136Z
+  Time since last request: 0.0116522 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.483879Z
+  Time since last request: 0.0014154 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.5040539Z
+  Time since last request: 0.0040375 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.5216137Z
+  Time since last request: 0.0027088 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: 'a14aa63caec3c6feacbe7090dcc05913') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16df45154500187686b5e14135e274f2 DependenciesID=c57020d9eef56cd59370b1d0c07a3238 StaticDependenciesID=34737f8774255b7d4a5295f1f84a231a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.5596636Z
+  Time since last request: 0.0210912 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.576479Z
+  Time since last request: 0.0035231 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.6019213Z
+  Time since last request: 0.001598 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.6290552Z
+  Time since last request: 0.0091323 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.6463139Z
+  Time since last request: 0.0006225 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.6707422Z
+  Time since last request: 0.0080533 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.692626Z
+  Time since last request: 0.0022675 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.7140072Z
+  Time since last request: 0.0058641 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.7388314Z
+  Time since last request: 0.0039102 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.7568229Z
+  Time since last request: 0.003834 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.772185Z
+  Time since last request: 0.000554 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.7907494Z
+  Time since last request: 0.0043044 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.8056575Z
+  Time since last request: 0.0015552 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.8263998Z
+  Time since last request: 0.0070654 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.8420894Z
+  Time since last request: 0.0019126 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.8617659Z
+  Time since last request: 0.0007435 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.8835383Z
+  Time since last request: 0.0078396 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.9014371Z
+  Time since last request: 0.0039382 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.9199413Z
+  Time since last request: 0.00418 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.9407381Z
+  Time since last request: 0.0058303 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.9560741Z
+  Time since last request: 0.000713 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.977176Z
+  Time since last request: 0.0065239 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:34.9957743Z
+  Time since last request: 0.0037155 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.0156789Z
+  Time since last request: 0.0037581 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.0312324Z
+  Time since last request: 0.0014784 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.0518064Z
+  Time since last request: 0.0071888 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.0718058Z
+  Time since last request: 0.0032957 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.092606Z
+  Time since last request: 0.0057156 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.1115696Z
+  Time since last request: 0.0028257 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.1310021Z
+  Time since last request: 0.0029796 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.1474106Z
+  Time since last request: 0.0013141 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.1673414Z
+  Time since last request: 0.0020077 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.1893649Z
+  Time since last request: 0.0038295 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.2108666Z
+  Time since last request: 0.0062805 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.2305043Z
+  Time since last request: 0.0038948 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.2466928Z
+  Time since last request: 0.0012002 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.2677645Z
+  Time since last request: 0.0062646 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.2862863Z
+  Time since last request: 0.0032821 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.3064962Z
+  Time since last request: 0.0013606 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.3259411Z
+  Time since last request: 0.0056466 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.3407767Z
+  Time since last request: 0.0012162 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.3565009Z
+  Time since last request: 0.0007329 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.3761191Z
+  Time since last request: 0.0051865 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.3932282Z
+  Time since last request: 0.0024997 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.4117942Z
+  Time since last request: 0.0037421 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.4329981Z
+  Time since last request: 0.0025671 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.453376Z
+  Time since last request: 0.0032561 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.4728709Z
+  Time since last request: 0.0061276 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.4945728Z
+  Time since last request: 0.0043743 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.5140033Z
+  Time since last request: 0.003337 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.5412901Z
+  Time since last request: 0.0130492 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.5622163Z
+  Time since last request: 0.0037138 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.5816558Z
+  Time since last request: 0.0058324 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.6002777Z
+  Time since last request: 0.0030395 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.614321Z
+  Time since last request: 0.0004665 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.6331694Z
+  Time since last request: 0.006683 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.6480298Z
+  Time since last request: 0.000663 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.6661713Z
+  Time since last request: 0.0054615 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.6816729Z
+  Time since last request: 0.0014756 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.7017391Z
+  Time since last request: 0.0071121 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.7200843Z
+  Time since last request: 0.0037701 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.7389908Z
+  Time since last request: 0.0038962 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.7553129Z
+  Time since last request: 0.0013652 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.777449Z
+  Time since last request: 0.0054509 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.7965302Z
+  Time since last request: 0.0031264 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.8121657Z
+  Time since last request: 0.0005068 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.840518Z
+  Time since last request: 0.0084459 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.8588023Z
+  Time since last request: 0.0006154 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.8800715Z
+  Time since last request: 0.0042386 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.8989186Z
+  Time since last request: 0.0030926 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.9180673Z
+  Time since last request: 0.0053677 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.9345078Z
+  Time since last request: 0.0009738 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.9581877Z
+  Time since last request: 0.0052102 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.9788868Z
+  Time since last request: 0.0039857 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:35.9972344Z
+  Time since last request: 0.0021871 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.0193021Z
+  Time since last request: 0.0066388 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.038498Z
+  Time since last request: 0.0045542 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.0591841Z
+  Time since last request: 0.0031007 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.0759143Z
+  Time since last request: 0.0015832 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.0974642Z
+  Time since last request: 0.006216 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.1181072Z
+  Time since last request: 0.0026109 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.1400718Z
+  Time since last request: 0.0064415 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.1594523Z
+  Time since last request: 0.0018538 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.1833086Z
+  Time since last request: 0.0042263 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.2225921Z
+  Time since last request: 0.0067268 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.2483918Z
+  Time since last request: 0.0023006 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.2774679Z
+  Time since last request: 0.0057041 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.3045639Z
+  Time since last request: 0.0053239 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.3248266Z
+  Time since last request: 0.0057325 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.346248Z
+  Time since last request: 0.0035143 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.373674Z
+  Time since last request: 0.0064248 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.3906926Z
+  Time since last request: 0.0037824 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.4117352Z
+  Time since last request: 0.0058244 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.4300235Z
+  Time since last request: 0.0031951 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.4482645Z
+  Time since last request: 0.0006727 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.4709864Z
+  Time since last request: 0.0090292 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.5101538Z
+  Time since last request: 0.005008 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.5321856Z
+  Time since last request: 0.0036575 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.5514101Z
+  Time since last request: 0.0023061 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.5659163Z
+  Time since last request: 0.0014017 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.5913189Z
+  Time since last request: 0.0115085 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.6122859Z
+  Time since last request: 0.00456 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.6311666Z
+  Time since last request: 0.004972 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.6479499Z
+  Time since last request: 0.0024327 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.6707052Z
+  Time since last request: 0.009358 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.6906039Z
+  Time since last request: 0.0043195 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.7104283Z
+  Time since last request: 0.0065258 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.7308719Z
+  Time since last request: 0.0030508 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.7562258Z
+  Time since last request: 0.0064485 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.7794903Z
+  Time since last request: 0.0042285 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.7990218Z
+  Time since last request: 0.0044935 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.8173649Z
+  Time since last request: 0.00229 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.8371575Z
+  Time since last request: 0.0064524 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.8517354Z
+  Time since last request: 0.000896 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.8754251Z
+  Time since last request: 0.0097738 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.8972269Z
+  Time since last request: 0.0062591 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.9222774Z
+  Time since last request: 0.006947 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.9422851Z
+  Time since last request: 0.0013577 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.9840979Z
+  Time since last request: 0.0232415 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:36.9993083Z
+  Time since last request: 0.0015858 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.0180869Z
+  Time since last request: 0.003438 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.036739Z
+  Time since last request: 0.0048586 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.0546484Z
+  Time since last request: 0.0009531 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.0736454Z
+  Time since last request: 0.0042769 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.0910574Z
+  Time since last request: 0.0025436 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.1101346Z
+  Time since last request: 0.0062802 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.1292128Z
+  Time since last request: 0.0023941 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.14824Z
+  Time since last request: 0.0042533 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.1682118Z
+  Time since last request: 0.002442 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.1900052Z
+  Time since last request: 0.0084992 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.2097662Z
+  Time since last request: 0.0038105 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.2299113Z
+  Time since last request: 0.007455 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.2486094Z
+  Time since last request: 0.0051569 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.2644615Z
+  Time since last request: 0.002069 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.2840741Z
+  Time since last request: 0.0067032 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.3031876Z
+  Time since last request: 0.0020827 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.3225332Z
+  Time since last request: 0.0053371 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.3369305Z
+  Time since last request: 0.0011072 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.3550997Z
+  Time since last request: 0.0068072 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.3688265Z
+  Time since last request: 0.0007377 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.3852619Z
+  Time since last request: 0.0020412 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.4052031Z
+  Time since last request: 0.006646 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.4234471Z
+  Time since last request: 0.003633 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.4411134Z
+  Time since last request: 0.0008423 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.4620792Z
+  Time since last request: 0.0062679 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.4777803Z
+  Time since last request: 0.0020311 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.5136651Z
+  Time since last request: 0.0222807 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:37.5343668Z
+  Time since last request: 0.0012018 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: '059ba6fc6df50fba5492081517234f25') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=961dabb645cc2307db4ccb49e40648a7 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.98 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.170 seconds
+Domain Reload Profiling: 3703ms
+	BeginReloadAssembly (651ms)
+		DisableScriptedObjects (52ms)
+		CreateAndSetChildDomain (80ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (387ms)
+	LoadAllAssembliesAndSetupDomain (1443ms)
+		LoadAssemblies (1210ms)
+		TypeCache.Refresh (16ms)
+		AnalyzeDomain (310ms)
+			BuildScriptInfoCaches (297ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1171ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (181ms)
+			ProcessInitializeOnLoadAttributes (419ms)
+			ProcessInitializeOnLoadMethodAttributes (84ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (58ms)
+Refreshing native plugins compatible for Editor in 4.52 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6591 unused Assets / (6.2 MB). Loaded Objects now: 7718.
+Memory consumption went from 423.8 MB to 417.7 MB.
+Total: 14.335100 ms (FindLiveObjects: 1.678300 ms CreateObjectMapping: 1.078900 ms MarkObjects: 7.895600 ms  DeleteObjects: 3.216200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:06:49.1634268Z
+  Time since last request: 11.60874 seconds.
+  importAddress: GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter
+Importing 'GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c96e8558ca382443aadaf84abe28577' -> (Import Result ID: 'a21337b494b5400eea5fcb9431be500a') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde5c4ce3afffe6ab4a3888c043fcb0 DependenciesID=39575878e3d4498c979e70213b69c391 StaticDependenciesID=69dd8148c1f1b6cc4ac53e0c08b31b92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0

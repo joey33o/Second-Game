@@ -4773,3 +4773,1108 @@ Memory consumption went from 0.84 GB to 0.84 GB.
 Total: 23.069100 ms (FindLiveObjects: 0.783200 ms CreateObjectMapping: 0.167700 ms MarkObjects: 21.742300 ms  DeleteObjects: 0.062400 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=e4b250ee0b6d22a4e9324952a7bc9931): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 3s181ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    2s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[965/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[966/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[968/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (3.13 seconds), 6 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.7763281
+Refreshing native plugins compatible for Editor in 4.89 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.137 seconds
+Domain Reload Profiling: 3818ms
+	BeginReloadAssembly (815ms)
+		DisableScriptedObjects (181ms)
+		CreateAndSetChildDomain (273ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (269ms)
+	LoadAllAssembliesAndSetupDomain (565ms)
+		LoadAssemblies (387ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (215ms)
+			BuildScriptInfoCaches (186ms)
+			ResolveRequiredComponents (27ms)
+	FinalizeReload (2138ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (238ms)
+			ProcessInitializeOnLoadAttributes (385ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (777ms)
+Refreshing native plugins compatible for Editor in 3.10 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=397be5ddb1455474a915ff1a770279c9): Total: 8.026 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2307 ms
+		Asset DB Callback time: managed=76 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=1967 ms, compile time=3666 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.052ms
+	InvokePackagesCallback: 3.643ms
+	ApplyChangesToAssetFolders: 0.459ms
+	Scan: 21.731ms
+	Collect global state as custom dependencies: 12.933ms
+	OnSourceAssetsModified: 1.402ms
+	CategorizeScriptCompilationAssets: 0.052ms
+	ProcessAssetsWithTransientArtifactChanges: 6.736ms
+	CategorizeAssets: 55.739ms
+	CompileScripts: 3666.375ms
+	ImportOutOfDateAssets: 2154.795ms (2151.880ms without children)
+		CollectScriptTypesHashes: 0.967ms
+		ReloadNativeAssets: 1.087ms
+		UnloadImportedAssets: 0.195ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.650ms
+		ImportSchedulerStart: 0.963ms
+	PostProcessAllAssets: 76.851ms
+		XRBuildSystem.XRAssetImported 0.618ms
+		PostProcessCallbackCreateDeferredMaterials 0.572ms
+		MonoPostProcessAllAssets: 75.036ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.276ms
+			SyncVS.PostprocessSyncProject 10.334ms
+			AssetChangedListener.OnPostprocessAllAssets 7.914ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.650ms
+			AssetPostprocessor.OnPostprocessAllAssets 4.819ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.352ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.088ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.471ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.466ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.014ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.973ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.923ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.831ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.789ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.679ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.620ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.480ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.412ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.407ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.402ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.355ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.335ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.279ms
+			AssetEvents.OnPostprocessAllAssets 0.252ms
+			PostProcessor.OnPostprocessAllAssets 0.238ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.191ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.175ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.173ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.165ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.162ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.151ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.131ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.129ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.087ms
+	PostAssetChangesProfiler: 4.691ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.376ms
+	PersistCurrentRevisions: 0.131ms
+	GenerateScriptTypeHashes: 2.338ms
+	GenerateScriptTypeSerializationHashes: 4.314ms
+	Untracked: 2004.002ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Starting new worker id: 2 with log in C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half/Logs/AssetImportWorkerHW2.log
+[Worker1] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '13d7a55e3d20951395378b97bcd9672c') in 0.3095211 seconds
+[Worker0] Imported GUID: 0f0c9be07bf2b0341be379c9fd2db8be - Path: Assets/Materials 1/Blood.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f5362b73e6d24a9aecd82604259b85cb') in 0.3186275 seconds
+[Worker0] Imported GUID: c54bde414fbdea9479878c39742d2716 - Path: Assets/Scripts/BarsFunctionality.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '93bdd7afdb8377f00e9430273bc717a4') in 0.0659229 seconds
+[Worker0] Imported GUID: 90e60455c19a57441b7f301904ec7e93 - Path: Assets/Prefabs/BloodDrop.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '29ef65e760fb9b5a318a0caf62f4b557') in 0.0697825 seconds
+[Worker1] Imported GUID: 152f607844f5c85448d61b704ae48189 - Path: Assets/Scripts/SpellFunctionality.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2b9ab554cb85a236f5adc5a67d696447') in 0.2336563 seconds
+Worker ready: AssetImportWorkerHW2 2
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 3.96 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=15ea16a9037ff3c4d9a3979db63b3420): Total: 0.429 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=113 ms
+		Asset DB Callback time: managed=307 ms, native=6 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.112ms
+	Scan: 28.154ms
+	Collect global state as custom dependencies: 0.433ms
+	OnSourceAssetsModified: 0.938ms
+	ProcessAssetsWithTransientArtifactChanges: 1.924ms
+	CategorizeAssets: 20.324ms
+	CompileScripts: 0.844ms
+	ImportOutOfDateAssets: 2.719ms (0.210ms without children)
+		ReloadNativeAssets: 0.097ms
+		UnloadImportedAssets: 0.258ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.592ms
+		ImportSchedulerStart: 1.557ms
+	PostProcessAllAssets: 294.686ms
+		XRBuildSystem.XRAssetImported 0.630ms
+		PostProcessCallbackCreateDeferredMaterials 0.500ms
+		MonoPostProcessAllAssets: 293.159ms
+			SyncVS.PostprocessSyncProject 288.110ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 3.865ms
+			AssetChangedListener.OnPostprocessAllAssets 0.261ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.259ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.115ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.114ms
+	PostAssetChangesProfiler: 19.343ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.294ms
+	PersistCurrentRevisions: 0.117ms
+	Untracked: 58.947ms
+
+[Worker1] Imported GUID: e1f59e05e695ff246b57e1024b1a29c2 - Path: Assets/Scripts/NewMonoBehaviourScript.cs - Importer: PreviewImporter -> (ImportResultId: '235c0df58a5a014628ecf223a39be474') in 0.0203712 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 4 Duration: 0s429ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/2000b0aE-inputdata.json
+[757/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.37 seconds), 1 items updated, 756 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/2000b0aE.dag.json" "Library/Bee/2000b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+[Worker0] Imported GUID: e1f59e05e695ff246b57e1024b1a29c2 - Path: Assets/Scripts/NewMonoBehaviourScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9dfddaef647dd04f58f6304010b9d351') in 0.0181468 seconds
+ExitCode: 0 Duration: 3s914ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\2000b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 1s665ms
+Finished compiling graph: 975 nodes, 18766 flattened edges (15962 ToBuild, 148 ToUse), maximum node priority 1022
+[539/971    0s] WriteText Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.rsp
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[967/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.63 seconds), 10 items updated, 971 evaluated
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 5.32 ms, found 4 plugins.
+Asset Pipeline Refresh (id=8d95e63a7c31efa4d8b5a1b99a715687): Total: 0.273 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/2000b0aE.dag.json" "Library/Bee/2000b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 4 Duration: 0s368ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/2000b0aE-inputdata.json
+[746/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.33 seconds), 1 items updated, 745 evaluated
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.9951746
+ExitCode: 0 Duration: 1s200ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\2000b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 1s421ms
+Finished compiling graph: 975 nodes, 18766 flattened edges (15962 ToBuild, 148 ToUse), maximum node priority 1022
+[539/971    0s] WriteText Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.rsp
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[967/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.38 seconds), 10 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.6477061
+Refreshing native plugins compatible for Editor in 4.10 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.233 seconds
+Domain Reload Profiling: 5406ms
+	BeginReloadAssembly (1162ms)
+		DisableScriptedObjects (279ms)
+		CreateAndSetChildDomain (361ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (403ms)
+	LoadAllAssembliesAndSetupDomain (552ms)
+		LoadAssemblies (564ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (46ms)
+			ResolveRequiredComponents (40ms)
+	FinalizeReload (3235ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (378ms)
+			ProcessInitializeOnLoadAttributes (581ms)
+			ProcessInitializeOnLoadMethodAttributes (124ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (1086ms)
+
+Asset Pipeline Refresh (id=1a7f734f491be5b4e8e7d42a388cd240): Total: 8.887 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3438 ms
+		Asset DB Callback time: managed=67 ms, native=1 ms
+		Scripting: domain reloads=1, domain reload time=2519 ms, compile time=2860 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.841ms
+	ApplyChangesToAssetFolders: 0.362ms
+	Scan: 12.196ms
+	Collect global state as custom dependencies: 8.505ms
+	ProcessAssetsWithTransientArtifactChanges: 0.447ms
+	CategorizeAssets: 84.142ms
+	CompileScripts: 2860.293ms
+	ImportOutOfDateAssets: 3246.021ms (3242.778ms without children)
+		CollectScriptTypesHashes: 1.400ms
+		ReloadNativeAssets: 1.163ms
+		UnloadImportedAssets: 0.190ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.949ms
+		ImportSchedulerStart: 0.920ms
+	PostProcessAllAssets: 67.083ms
+		MonoPostProcessAllAssets: 67.075ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 21.670ms
+			SyncVS.PostprocessSyncProject 16.019ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.178ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.382ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.933ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.836ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.696ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.323ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.868ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.725ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.381ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.292ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.207ms
+			AssetChangedListener.OnPostprocessAllAssets 0.190ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.187ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.151ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.122ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.085ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.402ms
+	PersistCurrentRevisions: 0.212ms
+	GenerateScriptTypeHashes: 3.620ms
+	GenerateScriptTypeSerializationHashes: 6.580ms
+	Untracked: 2566.726ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=f302bcded56239846b8398211d2c79d9): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[main 2026-12-08T03:02:45.599Z] update#setState checking for updates
+[main 2026-12-08T03:02:45.720Z] update#setState idle
+Asset Pipeline Refresh (id=ee2e97079eec7dc43935aff248c4dea6): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Refreshing native plugins compatible for Editor in 4.34 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=18db5ffc377aae045b5b090be4b54f19): Total: 0.394 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=113 ms
+		Asset DB Callback time: managed=270 ms, native=8 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.086ms
+	Scan: 26.683ms
+	Collect global state as custom dependencies: 0.439ms
+	OnSourceAssetsModified: 0.748ms
+	ProcessAssetsWithTransientArtifactChanges: 0.718ms
+	CategorizeAssets: 18.525ms
+	CompileScripts: 1.015ms
+	ImportOutOfDateAssets: 1.379ms (0.196ms without children)
+		ReloadNativeAssets: 0.088ms
+		UnloadImportedAssets: 0.207ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.467ms
+		ImportSchedulerStart: 0.418ms
+	PostProcessAllAssets: 266.622ms
+		PostProcessCallbackCreateDeferredMaterials 0.939ms
+		XRBuildSystem.XRAssetImported 0.655ms
+		VersionControlSettings.HiddenFilePostprocess 0.064ms
+		MonoPostProcessAllAssets: 264.219ms
+			SyncVS.PostprocessSyncProject 235.144ms
+			AssetPostprocessor.OnPostprocessAllAssets 10.763ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.596ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.065ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.184ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.951ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.818ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.711ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.700ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.558ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.401ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.398ms
+			AssetChangedListener.OnPostprocessAllAssets 0.350ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.336ms
+			AssetEvents.OnPostprocessAllAssets 0.289ms
+			PostProcessor.OnPostprocessAllAssets 0.232ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.228ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.199ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.185ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.185ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.174ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.153ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.130ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.114ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.088ms
+	PostAssetChangesProfiler: 11.982ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.162ms
+	PersistCurrentRevisions: 0.132ms
+	Untracked: 65.282ms
+
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 4 Duration: 0s348ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/2000b0aE-inputdata.json
+[757/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.30 seconds), 1 items updated, 756 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/2000b0aE.dag.json" "Library/Bee/2000b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: PreviewImporter -> (ImportResultId: 'eb9c8171d0e1ffb6165a1a70f2057610') in 0.0181301 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c2bf548e4d533a6902fe6abebd305b9a') in 0.1264013 seconds
+ExitCode: 0 Duration: 1s208ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\2000b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+
+ExitCode: 0 Duration: 1s435ms
+Finished compiling graph: 975 nodes, 18766 flattened edges (15962 ToBuild, 148 ToUse), maximum node priority 1022
+[539/971    0s] WriteText Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.rsp
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[967/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.41 seconds), 10 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after finishing script compilation.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:01.2209284
+Refreshing native plugins compatible for Editor in 6.36 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.852 seconds
+Domain Reload Profiling: 5456ms
+	BeginReloadAssembly (1188ms)
+		DisableScriptedObjects (287ms)
+		CreateAndSetChildDomain (392ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (24ms)
+	initialDomainReloadingComplete (344ms)
+	LoadAllAssembliesAndSetupDomain (1030ms)
+		LoadAssemblies (555ms)
+		TypeCache.Refresh (22ms)
+		AnalyzeDomain (396ms)
+			BuildScriptInfoCaches (340ms)
+			ResolveRequiredComponents (52ms)
+	FinalizeReload (2854ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (290ms)
+			ProcessInitializeOnLoadAttributes (514ms)
+			ProcessInitializeOnLoadMethodAttributes (108ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (1038ms)
+Refreshing native plugins compatible for Editor in 7.09 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=5dbe041c88953c343aafdb6a718d4b60): Total: 6.361 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3064 ms
+		Asset DB Callback time: managed=101 ms, native=78 ms
+		Scripting: domain reloads=1, domain reload time=3112 ms, compile time=4 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.879ms
+	ApplyChangesToAssetFolders: 0.454ms
+	Collect global state as custom dependencies: 8.465ms
+	ProcessAssetsWithTransientArtifactChanges: 15.115ms
+	CategorizeAssets: 77.017ms
+	CompileScripts: 4.269ms
+	ImportOutOfDateAssets: 2871.983ms (2869.405ms without children)
+		CollectScriptTypesHashes: 1.224ms
+		ReloadNativeAssets: 1.206ms
+		UnloadImportedAssets: 0.261ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.649ms
+		ImportSchedulerStart: 0.428ms
+	PostProcessAllAssets: 103.341ms
+		XRBuildSystem.XRAssetImported 0.576ms
+		PostProcessCallbackCreateDeferredMaterials 0.325ms
+		MonoPostProcessAllAssets: 101.615ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.797ms
+			SyncVS.PostprocessSyncProject 14.742ms
+			AssetChangedListener.OnPostprocessAllAssets 10.274ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.005ms
+			AssetPostprocessor.OnPostprocessAllAssets 6.168ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.695ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.481ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.235ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.908ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.774ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.759ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.223ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.075ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.851ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.662ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.613ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.611ms
+			PostProcessor.OnPostprocessAllAssets 0.544ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.414ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.386ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.367ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.361ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.295ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.286ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.270ms
+			AssetEvents.OnPostprocessAllAssets 0.261ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.260ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.258ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.183ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.174ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.170ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.169ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.133ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.092ms
+	PostAssetChangesProfiler: 75.565ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.267ms
+	PersistCurrentRevisions: 0.348ms
+	GenerateScriptTypeHashes: 3.750ms
+	GenerateScriptTypeSerializationHashes: 7.186ms
+	Untracked: 3167.241ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 1s199ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[964/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[965/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[967/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.16 seconds), 9 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after forced synchronous recompile.
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.5361724
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 3.01 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.134 seconds
+Domain Reload Profiling: 3656ms
+	BeginReloadAssembly (747ms)
+		DisableScriptedObjects (153ms)
+		CreateAndSetChildDomain (266ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (225ms)
+	LoadAllAssembliesAndSetupDomain (519ms)
+		LoadAssemblies (333ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (213ms)
+			BuildScriptInfoCaches (185ms)
+			ResolveRequiredComponents (26ms)
+	FinalizeReload (2135ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (238ms)
+			ProcessInitializeOnLoadAttributes (371ms)
+			ProcessInitializeOnLoadMethodAttributes (96ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (780ms)
+Refreshing native plugins compatible for Editor in 2.72 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=5895e43d3f6915340b6943682b2a484a): Total: 5.883 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2285 ms
+		Asset DB Callback time: managed=88 ms, native=6 ms
+		Scripting: domain reloads=1, domain reload time=1769 ms, compile time=1733 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.014ms
+	ApplyChangesToAssetFolders: 4.612ms
+	Scan: 11.730ms
+	Collect global state as custom dependencies: 7.553ms
+	OnSourceAssetsModified: 0.965ms
+	ProcessAssetsWithTransientArtifactChanges: 4.479ms
+	CategorizeAssets: 55.619ms
+	CompileScripts: 1733.379ms
+	ImportOutOfDateAssets: 2145.149ms (2142.445ms without children)
+		CollectScriptTypesHashes: 1.102ms
+		ReloadNativeAssets: 1.029ms
+		UnloadImportedAssets: 0.123ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.621ms
+		ImportSchedulerStart: 0.914ms
+	PostProcessAllAssets: 89.042ms
+		XRBuildSystem.XRAssetImported 0.607ms
+		PostProcessCallbackCreateDeferredMaterials 0.281ms
+		MonoPostProcessAllAssets: 87.561ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.856ms
+			SyncVS.PostprocessSyncProject 9.545ms
+			AssetChangedListener.OnPostprocessAllAssets 9.346ms
+			AssetPostprocessor.OnPostprocessAllAssets 7.852ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.119ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.172ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.122ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.966ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.629ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.098ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.088ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.065ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.944ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.798ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.744ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.630ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.606ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.585ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.539ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.487ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.474ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.469ms
+			AssetEvents.OnPostprocessAllAssets 0.453ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.340ms
+			PostProcessor.OnPostprocessAllAssets 0.242ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.176ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.174ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.159ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.158ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.155ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.154ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.137ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.133ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.125ms
+	PostAssetChangesProfiler: 4.050ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.280ms
+	PersistCurrentRevisions: 0.120ms
+	GenerateScriptTypeHashes: 2.378ms
+	GenerateScriptTypeSerializationHashes: 4.428ms
+	Untracked: 1806.958ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: PreviewImporter -> (ImportResultId: 'a4aad57e733f6cf54c70ca7ad964290e') in 0.0171594 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnemnyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '67907eb5e4f075c474fc112a95444714') in 0.0959735 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 3.96 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=7de2d58ec573b4549afccf75b273aa53): Total: 0.337 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=86 ms
+		Asset DB Callback time: managed=233 ms, native=16 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=0, moved=1, deleted=0
+		Scan Filter Count: 4
+	ApplyChangesToAssetFolders: 0.090ms
+	Scan: 15.944ms
+	Collect global state as custom dependencies: 0.396ms
+	OnSourceAssetsModified: 0.750ms
+	ProcessAssetsWithTransientArtifactChanges: 1.085ms
+	CategorizeAssets: 17.392ms
+	CompileScripts: 0.779ms
+	ImportOutOfDateAssets: 1.361ms (0.213ms without children)
+		ReloadNativeAssets: 0.069ms
+		UnloadImportedAssets: 0.202ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.463ms
+		ImportSchedulerStart: 0.411ms
+	PostProcessAllAssets: 229.554ms
+		XRBuildSystem.XRAssetImported 0.672ms
+		MonoPostProcessAllAssets: 226.361ms
+			SyncVS.PostprocessSyncProject 225.131ms
+			AssetChangedListener.OnPostprocessAllAssets 0.348ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.321ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.105ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.104ms
+	PostAssetChangesProfiler: 18.922ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.203ms
+	PersistCurrentRevisions: 0.171ms
+	Untracked: 50.195ms
+
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0133874 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0137387 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0130355 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0126533 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0138777 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0128119 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0131966 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0122783 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0121004 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.014341 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0148207 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/2000b0aE.dag.json" "Library/Bee/2000b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 4 Duration: 0s355ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/2000b0aE-inputdata.json
+[753/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.31 seconds), 1 items updated, 752 evaluated
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0223182 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0160314 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0147173 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a14aa63caec3c6feacbe7090dcc05913') in 0.0167995 seconds
+[Worker1] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0233524 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0131348 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0237023 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0178517 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0164724 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0161872 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0194536 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0153227 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0207549 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0139161 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0146873 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0140493 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0132204 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0134663 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0136144 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0187385 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0138191 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0138115 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0141963 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0148245 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0144318 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.014453 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0147541 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0160109 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.013959 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.013276 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0165758 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.014955 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0160107 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0163285 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0149555 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.017804 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0180429 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0150786 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0155792 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.014863 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0147058 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0150937 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0186403 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0136298 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0134832 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0148754 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0143016 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0144857 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0146659 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.01846 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0169465 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0132343 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0171492 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0159708 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0140727 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0170668 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.013479 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0154568 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0134631 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0120567 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0140726 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0125525 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0139074 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0127914 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0144301 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0148687 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.014832 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0165512 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0157853 seconds
+ExitCode: 0 Duration: 1s349ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\2000b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0149964 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0197161 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0175077 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0168817 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0155654 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0136585 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.015342 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0183651 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0165201 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0160266 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0152979 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.014449 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0173414 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0149925 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0151723 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0179106 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0153689 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0173178 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0194591 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0320236 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.023303 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0230666 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0216291 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0143631 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0177677 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.020684 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.013083 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0150866 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0149112 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.017406 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0134909 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0305802 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0181933 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0167507 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0129752 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0131037 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0162507 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.013781 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.014223 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0132671 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0154555 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.01317 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0172352 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0187688 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.018864 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0149036 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0159259 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0131923 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0135601 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0137976 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0154094 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0179603 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0184512 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0184245 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.013476 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0152122 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0136543 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0168085 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0145922 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0146881 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0126726 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0165527 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0146414 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0173483 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0131858 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0157642 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0125586 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0134067 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0136514 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0127939 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0169106 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.013824 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0131586 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0112594 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0128632 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0142745 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0131154 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0144335 seconds
+ExitCode: 0 Duration: 1s617ms
+Finished compiling graph: 975 nodes, 18766 flattened edges (15962 ToBuild, 148 ToUse), maximum node priority 1022
+[510/971    0s] WriteText Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.rsp
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[967/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.57 seconds), 10 items updated, 971 evaluated
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0166898 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0145923 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0134439 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0133165 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0193295 seconds
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: '059ba6fc6df50fba5492081517234f25') in 0.0201877 seconds
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after finishing script compilation.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.9154374
+Refreshing native plugins compatible for Editor in 4.96 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.188 seconds
+Domain Reload Profiling: 5361ms
+	BeginReloadAssembly (1117ms)
+		DisableScriptedObjects (276ms)
+		CreateAndSetChildDomain (323ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (303ms)
+	LoadAllAssembliesAndSetupDomain (714ms)
+		LoadAssemblies (464ms)
+		TypeCache.Refresh (12ms)
+		AnalyzeDomain (332ms)
+			BuildScriptInfoCaches (286ms)
+			ResolveRequiredComponents (42ms)
+	FinalizeReload (3189ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (307ms)
+			ProcessInitializeOnLoadAttributes (605ms)
+			ProcessInitializeOnLoadMethodAttributes (137ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (1249ms)
+Refreshing native plugins compatible for Editor in 5.63 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=1234be5e5c2979e4da767c7f34593bb4): Total: 6.116 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3363 ms
+		Asset DB Callback time: managed=102 ms, native=66 ms
+		Scripting: domain reloads=1, domain reload time=2578 ms, compile time=5 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.125ms
+	ApplyChangesToAssetFolders: 0.394ms
+	Collect global state as custom dependencies: 6.947ms
+	ProcessAssetsWithTransientArtifactChanges: 5.005ms
+	CategorizeAssets: 73.763ms
+	CompileScripts: 4.725ms
+	ImportOutOfDateAssets: 3200.882ms (3198.303ms without children)
+		CollectScriptTypesHashes: 1.242ms
+		ReloadNativeAssets: 1.068ms
+		UnloadImportedAssets: 0.240ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.851ms
+		ImportSchedulerStart: 0.395ms
+	PostProcessAllAssets: 103.664ms
+		XRBuildSystem.XRAssetImported 0.637ms
+		MonoPostProcessAllAssets: 102.456ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 28.654ms
+			SyncVS.PostprocessSyncProject 14.331ms
+			AssetChangedListener.OnPostprocessAllAssets 10.855ms
+			AssetPostprocessor.OnPostprocessAllAssets 7.748ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.933ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.296ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.643ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.140ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.648ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.412ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.012ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.996ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.857ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.842ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.790ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.616ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.608ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.601ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.586ms
+			PostProcessor.OnPostprocessAllAssets 0.534ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.497ms
+			AssetEvents.OnPostprocessAllAssets 0.485ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.418ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.388ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.360ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.313ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.303ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.282ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.191ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.174ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.169ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.151ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.127ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.124ms
+	PostAssetChangesProfiler: 64.251ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.200ms
+	PersistCurrentRevisions: 0.114ms
+	GenerateScriptTypeHashes: 3.390ms
+	GenerateScriptTypeSerializationHashes: 6.165ms
+	Untracked: 2623.607ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 8c96e8558ca382443aadaf84abe28577 - Path: Assets/Scripts/EnenyHealth.cs - Importer: PreviewImporter -> (ImportResultId: 'a21337b494b5400eea5fcb9431be500a') in 0.0332775 seconds

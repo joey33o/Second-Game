@@ -58,6 +58,7 @@
     <Compile Include="Assets\Scripts\SpellFunctionality.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\HorizontalProgressBar.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ProgressBar.cs" />
+    <Compile Include="Assets\Scripts\EnenyHealth.cs" />
     <Compile Include="Assets\TutorialInfo\Readme.cs" />
     <Compile Include="Assets\Scripts\BarsFunctionality.cs" />
     <Compile Include="Assets\Scripts\CreateObj.cs" />

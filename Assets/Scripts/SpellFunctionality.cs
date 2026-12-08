@@ -46,7 +46,12 @@ public class SpellFunctionality : MonoBehaviour
 
         if (Input.GetMouseButtonDown(0))
         {
+            if(heldSpell !=null){
+                UseSpell(heldSpell);
+            }
+            else{
             CastSelectedSpell();
+            }
         }
     }
 
@@ -96,7 +101,11 @@ public class SpellFunctionality : MonoBehaviour
     rightHand.localRotation = handRestRotation;
   }
 
-
+  void UseSpell(GameObject spell)
+  {
+    //This is where the spell will be used,
+    
+  }
 
 
 }
