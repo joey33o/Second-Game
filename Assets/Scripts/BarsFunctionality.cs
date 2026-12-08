@@ -9,6 +9,7 @@ public class BarsFunctionality : MonoBehaviour
 public ProgressBar healthBar;
 public ProgressBar bloodBar;
 int health = 100;
+int blood = 0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -31,7 +32,14 @@ void OnTriggerEnter(Collider other){ //
                     SceneManager.LoadScene(SceneManager.GetActiveScene().name); //reload scene when player dies
                 }
             }
-        }
+            if(other.gameObject.CompareTag("Blood")){ //when in contact with blood increase blood bar
+                blood = Mathf.Min(100, blood + 20);
+                bloodBar.SetProgress(blood/100f);
+                Destroy(other.gameObject); //destroy blood when touched
+            }
 
+
+            
+        }
 
 }

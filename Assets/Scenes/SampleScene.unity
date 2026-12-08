@@ -429,8 +429,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   Player: {fileID: 1633138112}
   turnSpeed: 5
-  sightRange: 40
-  chaseRange: 20
+  sightRange: 25
+  chaseRange: 10
   attackRange: 3
   attackCooldown: 3
   choiceWeight: 1
