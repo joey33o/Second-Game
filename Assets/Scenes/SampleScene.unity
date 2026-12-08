@@ -391,6 +391,7 @@ GameObject:
   - component: {fileID: 318444033}
   - component: {fileID: 318444035}
   - component: {fileID: 318444034}
+  - component: {fileID: 318444036}
   m_Layer: 0
   m_Name: SpearGuard
   m_TagString: Enemy
@@ -456,6 +457,19 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &318444036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 318444032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 687eef2afe919234cb876851176975eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
+  maxHealth: 100
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -899,6 +913,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7148740942760643798, guid: 3863428e1a9a8449794dca7cb1a26f28, type: 3}
       insertIndex: -1
       addedObject: {fileID: 439470437}
+    - targetCorrespondingSourceObject: {fileID: 7148740942760643798, guid: 3863428e1a9a8449794dca7cb1a26f28, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 439470439}
     - targetCorrespondingSourceObject: {fileID: 3866358276533106947, guid: 3863428e1a9a8449794dca7cb1a26f28, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2046448042}
@@ -934,6 +951,33 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!54 &439470439
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439470436}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!4 &580073138 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 705561775665358165, guid: 930b7a19d446f4b4c9c810e37e84e625, type: 3}
@@ -987,6 +1031,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1633138112}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &761776057 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 439a532aec13bc04e85ea9ffb8759869, type: 3}
+  m_PrefabInstance: {fileID: 1484101332}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &810373172
 GameObject:
   m_ObjectHideFlags: 0
@@ -1199,13 +1248,53 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 439a532aec13bc04e85ea9ffb8759869, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1484101337}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 439a532aec13bc04e85ea9ffb8759869, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1484101336}
   m_SourcePrefab: {fileID: 100100000, guid: 439a532aec13bc04e85ea9ffb8759869, type: 3}
 --- !u!4 &1484101333 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 439a532aec13bc04e85ea9ffb8759869, type: 3}
   m_PrefabInstance: {fileID: 1484101332}
   m_PrefabAsset: {fileID: 0}
+--- !u!65 &1484101336
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 761776057}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.3739276, y: 0.728488, z: 0.06049151}
+  m_Center: {x: -0.003167893, y: 0.19418249, z: -0.00076283765}
+--- !u!114 &1484101337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 761776057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b7d96a278ab0df4a889814199ff24a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpellBehavior
+  damage: 20
 --- !u!1 &1492249962
 GameObject:
   m_ObjectHideFlags: 0
@@ -1362,7 +1451,7 @@ Transform:
   m_GameObject: {fileID: 1633138111}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.99986476, z: -0, w: 0.016450057}
-  m_LocalPosition: {x: 107.16328, y: 1.03, z: 193.30011}
+  m_LocalPosition: {x: 110.661385, y: 1.03, z: 193.41524}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

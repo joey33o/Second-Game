@@ -54,11 +54,11 @@
   <ItemGroup>
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ScrollingUVs.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\VerticalProgressBar.cs" />
+    <Compile Include="Assets\Scripts\AxeBehavior.cs" />
     <Compile Include="Assets\Scripts\EnemyMovement.cs" />
     <Compile Include="Assets\Scripts\SpellFunctionality.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\HorizontalProgressBar.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ProgressBar.cs" />
-    <Compile Include="Assets\Scripts\EnenyHealth.cs" />
     <Compile Include="Assets\TutorialInfo\Readme.cs" />
     <Compile Include="Assets\Scripts\BarsFunctionality.cs" />
     <Compile Include="Assets\Scripts\CreateObj.cs" />
@@ -66,6 +66,7 @@
     <Compile Include="Assets\Scripts\FPSController.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ProgressBarInspectorTest.cs" />
     <Compile Include="Assets\Scripts\SpellSpinner.cs" />
+    <Compile Include="Assets\Scripts\EnemyHealth.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\Forst\CTI Runtime Components\CTI Runtime Components URP 14plus\Shaders\Includes\CTI URP SG Lighting.hlsl" />
