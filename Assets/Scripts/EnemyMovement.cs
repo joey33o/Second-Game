@@ -105,7 +105,7 @@ public class EnemyMovement : MonoBehaviour
             animator.SetBool("IsWalking", isMoving);
         }
     }
-
+    //Stun for certain tiem, when bat hits
     public void StunFor(float duration)
     {
         if (duration <= 0f)
@@ -121,12 +121,6 @@ public class EnemyMovement : MonoBehaviour
 /////////////////////////
 /// Helper Functions/////
 /////////////////////////
-
-
-
-
-
-
 
 
 

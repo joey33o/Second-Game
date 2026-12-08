@@ -24,35 +24,12 @@ public class MarkSpellBehavior : MonoBehaviour
 
     public bool Launch(Transform launchPoint, Camera aimingCamera, BatMovement bat)
     {
-        if (launched)
-        {
-            return false;
-        }
-
-        if (launchPoint == null)
-        {
-            Debug.LogError("Mark Spell needs a launch point.", this);
-            return false;
-        }
-
-        if (aimingCamera == null)
-        {
-            Debug.LogError("Mark Spell needs a camera tagged MainCamera.", this);
-            return false;
-        }
-
-        if (bat == null)
-        {
-            Debug.LogError("Mark Spell needs an active BatMovement in the scene.", this);
-            return false;
-        }
-
         if (!bat.CanAcceptMark)
         {
             Debug.LogWarning("The bat is busy and cannot accept another Mark target yet.", this);
             return false;
         }
-
+        //Uses Ray casting to find target 
         Transform owner = launchPoint.root;
         Ray aimRay = aimingCamera.ScreenPointToRay(Input.mousePosition);
         Vector3 aimPoint = aimRay.GetPoint(maxRange);
@@ -81,13 +58,14 @@ public class MarkSpellBehavior : MonoBehaviour
         StartCoroutine(ProjectileRoutine(direction, owner, bat));
         return true;
     }
-
+    //run activey to when projectile is launched 
     private IEnumerator ProjectileRoutine(Vector3 direction, Transform owner, BatMovement bat)
     {
         float distanceTravelled = 0f;
-
+        
         while (distanceTravelled < maxRange)
-        {
+        {    
+            //moves it bit by bit and checks if it hits anything
             float stepDistance = Mathf.Min(projectileSpeed * Time.deltaTime, maxRange - distanceTravelled);
             Ray projectileRay = new Ray(transform.position, direction);
             if (Physics.Raycast(
@@ -96,23 +74,23 @@ public class MarkSpellBehavior : MonoBehaviour
                 stepDistance,
                 Physics.DefaultRaycastLayers,
                 QueryTriggerInteraction.Collide))
-            {
+            {   //whatever the mark hits,check if it is an enemny
                 if (!IsOwnedCollider(hit.collider, owner))
                 {
                     EnemyMovement enemy = hit.collider.GetComponentInParent<EnemyMovement>();
                     if (enemy != null)
-                    {
+                    {  //set bat to attack enemny
                         if (!bat.TryAttack(enemy, stunDuration, DestroyAfterStun))
-                        {
+                        {  
                             Destroy(gameObject);
                             yield break;
                         }
-
+                        //this causes the mark to stick to the enemny 
                         transform.SetParent(hit.collider.transform, true);
                         transform.position = hit.point + hit.normal * (projectileScale * 0.25f);
                         yield break;
                     }
-
+                    //if it hit naything else it'll just disspear
                     if (!hit.collider.isTrigger)
                     {
                         Destroy(gameObject);
@@ -120,12 +98,12 @@ public class MarkSpellBehavior : MonoBehaviour
                     }
                 }
             }
-
+            //Keep distanace, and once max distance stop
             transform.position += direction * stepDistance;
             distanceTravelled += stepDistance;
             yield return null;
         }
-
+        // Once distance travelled exceeds max range, destroy the projectile
         Destroy(gameObject);
     }
 

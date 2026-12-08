@@ -44,7 +44,7 @@ public class BatMovement : MonoBehaviour
         {
             return;
         }
-
+        //depending on the movement state, call the fucntion/action for bat the take
         switch (movementState)
         {
             case MovementState.Following:
@@ -64,6 +64,7 @@ public class BatMovement : MonoBehaviour
 
     public bool TryAttack(EnemyMovement target, float stunDuration, Action onStunApplied)
     {
+        //Check is can perfom the stun attack 
         if (!CanAcceptMark || target == null)
         {
             return false;
@@ -79,24 +80,13 @@ public class BatMovement : MonoBehaviour
 
     private void TryDropBlood()
     {
-        if (player == null)
-        {
-            Debug.LogError("Assign the player Transform to BatMovement.", this);
-            return;
-        }
-
-        if (bloodDropPrefab == null)
-        {
-            Debug.LogError("Assign a blood drop prefab to BatMovement.", this);
-            return;
-        }
-
+        //When player press 0, goes in front of player and drops blood
         if (movementState != MovementState.Following)
         {
             Debug.LogWarning("The bat is busy and cannot drop blood yet.", this);
             return;
         }
-
+        //Checks that there is ground to drop it on
         Vector3 pointInFrontOfPlayer = player.position + player.forward * bloodDropDistance;
         Ray groundRay = new Ray(pointInFrontOfPlayer + Vector3.up * 5f, Vector3.down);
         if (!Physics.Raycast(
@@ -117,6 +107,7 @@ public class BatMovement : MonoBehaviour
 
     private void FollowPlayer()
     {
+        //Go to playeradd some motiob variation to make it look like it's flying
         Vector3 targetPosition = GetFollowPosition();
         transform.position = Vector3.SmoothDamp(
             transform.position,
@@ -127,7 +118,7 @@ public class BatMovement : MonoBehaviour
     }
 
     private void FlyToTarget()
-    {
+    { //Flies to enemeny amrked 
         if (attackTarget == null)
         {
             BeginReturning();
@@ -161,7 +152,7 @@ public class BatMovement : MonoBehaviour
     }
 
     private void ReturnToPlayer()
-    {
+    {//Return back to player after attack or blood drop
         Vector3 targetPosition = GetFollowPosition();
         MoveTowards(targetPosition, returnSpeed);
 
@@ -173,14 +164,14 @@ public class BatMovement : MonoBehaviour
     }
 
     private Vector3 GetFollowPosition()
-    {
+    {//Get the position in front of the player and add some hover motion
         Vector3 targetPosition = player.TransformPoint(followOffset);
         targetPosition += Vector3.up * (Mathf.Sin(Time.time * hoverSpeed) * hoverHeight);
         return targetPosition;
     }
 
     private void MoveTowards(Vector3 targetPosition, float speed)
-    {
+    {// Just move towards the target position at a given speed and face that direction
         transform.position = Vector3.MoveTowards(
             transform.position,
             targetPosition,
@@ -189,7 +180,7 @@ public class BatMovement : MonoBehaviour
     }
 
     private void FacePosition(Vector3 targetPosition)
-    {
+    { //keeps the bat looking foward 
         Vector3 direction = targetPosition - transform.position;
         if (direction.sqrMagnitude > 0.001f)
         {
@@ -202,7 +193,7 @@ public class BatMovement : MonoBehaviour
     }
 
     private void BeginReturning()
-    {
+    {//Return back to player after attack or blood drop
         attackTarget = null;
         stunAppliedCallback = null;
         movementState = MovementState.Returning;

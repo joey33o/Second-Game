@@ -110,9 +110,11 @@ public class SpellFunctionality : MonoBehaviour
 
   void UseSpell(GameObject spell)
   {   
+    //check each spell 
     MarkSpellBehavior markSpell = spell.GetComponent<MarkSpellBehavior>();
     if (markSpell != null)
     {
+        //Find the bat in the scene and launch the mark spell
         BatMovement bat = FindObjectOfType<BatMovement>();
         if (markSpell.Launch(rightHand, Camera.main, bat))
         {

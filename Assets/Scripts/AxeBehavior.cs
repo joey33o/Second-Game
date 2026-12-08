@@ -17,14 +17,6 @@ public class AxeBehavior : MonoBehaviour
     private void Start()
     {
         hitbox = GetComponent<Collider>();
-
-        if (hitbox == null)
-        {
-            Debug.LogError("AxeBehavior needs a Collider on the same object.", this);
-            enabled = false;
-            return;
-        }
-
         hitbox.enabled = false;
     }
 

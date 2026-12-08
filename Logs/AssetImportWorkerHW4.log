@@ -1324,3 +1324,53 @@ Total: 19.191100 ms (FindLiveObjects: 1.321500 ms CreateObjectMapping: 1.077300 
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.74 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7676.
+Memory consumption went from 472.0 MB to 469.0 MB.
+Total: 14.431200 ms (FindLiveObjects: 1.071300 ms CreateObjectMapping: 0.279400 ms MarkObjects: 12.090500 ms  DeleteObjects: 0.533000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 10.35 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7676.
+Memory consumption went from 476.3 MB to 473.3 MB.
+Total: 83.368200 ms (FindLiveObjects: 6.790900 ms CreateObjectMapping: 1.247600 ms MarkObjects: 73.230200 ms  DeleteObjects: 0.918300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T06:19:51.6876665Z
+  Time since last request: 6132.93395489999966 seconds.
+  importAddress: GUID: ab91238bb5d62be469a5e02270cb302c - Path: Assets/Scripts/CreateObj.cs - Importer: PreviewImporter
+Importing 'GUID: ab91238bb5d62be469a5e02270cb302c - Path: Assets/Scripts/CreateObj.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ab91238bb5d62be469a5e02270cb302c' -> (Import Result ID: '630df8f5e88cd6ea405806eadbb93f5e') in 0.179 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8612c11f5227ad83488026c4642b5b5f DependenciesID=b30c1b139d1831b0c1d769859763b34d StaticDependenciesID=7e7625c3465c0d9f459e179ae5362509 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.57 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7676.
+Memory consumption went from 480.5 MB to 477.6 MB.
+Total: 92.742000 ms (FindLiveObjects: 7.115200 ms CreateObjectMapping: 2.964300 ms MarkObjects: 81.197400 ms  DeleteObjects: 0.674200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
