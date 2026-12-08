@@ -675,3 +675,12 @@ params: {}
 params: {}
 [2026-12-08T05:02:06.830Z][INFO] config:project:get-registries --> 200 (6 ms)
 [2026-12-08T05:02:06.846Z][INFO] project:list-packages --> 200 (127 ms)
+[2026-12-08T05:12:26.998Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T05:12:27.098Z][INFO] project:list-packages --> 200 (100 ms)
+[2026-12-08T05:12:27.335Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T05:12:27.431Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-08T05:12:27.445Z][INFO] config:project:get-registries --> 200 (14 ms)
+[2026-12-08T05:12:27.446Z][INFO] project:list-packages --> 200 (111 ms)

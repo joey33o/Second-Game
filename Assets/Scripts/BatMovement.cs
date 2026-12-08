@@ -4,11 +4,13 @@ using UnityEngine;
 public class BatMovement : MonoBehaviour
 {
     [SerializeField] private Transform player;
+    [SerializeField] private GameObject bloodDropPrefab;
     [SerializeField] private Vector3 followOffset = new Vector3(1.5f, 1.8f, -1.5f);
     [SerializeField, Min(0.01f)] private float smoothTime = 0.25f;
     [SerializeField] private float hoverHeight = 0.2f;
     [SerializeField] private float hoverSpeed = 2f;
     [SerializeField] private float turnSpeed = 6f;
+    [SerializeField, Min(0.1f)] private float bloodDropDistance = 2f;
     [SerializeField, Min(0.1f)] private float attackSpeed = 12f;
     [SerializeField, Min(0.1f)] private float returnSpeed = 10f;
     [SerializeField, Min(0.1f)] private float attackDistance = 1.2f;
@@ -16,6 +18,7 @@ public class BatMovement : MonoBehaviour
 
     private MovementState movementState;
     private Vector3 followVelocity;
+    private Vector3 bloodDropPosition;
     private EnemyMovement attackTarget;
     private float attackStunDuration;
     private Action stunAppliedCallback;
@@ -24,6 +27,7 @@ public class BatMovement : MonoBehaviour
     {
         Following,
         FlyingToTarget,
+        FlyingToBloodDrop,
         Returning
     }
 
@@ -31,6 +35,11 @@ public class BatMovement : MonoBehaviour
 
     private void Update()
     {
+        if (Input.GetKeyDown(KeyCode.O))
+        {
+            TryDropBlood();
+        }
+
         if (player == null)
         {
             return;
@@ -43,6 +52,9 @@ public class BatMovement : MonoBehaviour
                 break;
             case MovementState.FlyingToTarget:
                 FlyToTarget();
+                break;
+            case MovementState.FlyingToBloodDrop:
+                FlyToBloodDrop();
                 break;
             case MovementState.Returning:
                 ReturnToPlayer();
@@ -63,6 +75,44 @@ public class BatMovement : MonoBehaviour
         followVelocity = Vector3.zero;
         movementState = MovementState.FlyingToTarget;
         return true;
+    }
+
+    private void TryDropBlood()
+    {
+        if (player == null)
+        {
+            Debug.LogError("Assign the player Transform to BatMovement.", this);
+            return;
+        }
+
+        if (bloodDropPrefab == null)
+        {
+            Debug.LogError("Assign a blood drop prefab to BatMovement.", this);
+            return;
+        }
+
+        if (movementState != MovementState.Following)
+        {
+            Debug.LogWarning("The bat is busy and cannot drop blood yet.", this);
+            return;
+        }
+
+        Vector3 pointInFrontOfPlayer = player.position + player.forward * bloodDropDistance;
+        Ray groundRay = new Ray(pointInFrontOfPlayer + Vector3.up * 5f, Vector3.down);
+        if (!Physics.Raycast(
+            groundRay,
+            out RaycastHit groundHit,
+            10f,
+            Physics.DefaultRaycastLayers,
+            QueryTriggerInteraction.Ignore))
+        {
+            Debug.LogWarning("The bat could not find ground for the blood drop.", this);
+            return;
+        }
+
+        bloodDropPosition = groundHit.point;
+        followVelocity = Vector3.zero;
+        movementState = MovementState.FlyingToBloodDrop;
     }
 
     private void FollowPlayer()
@@ -95,6 +145,18 @@ public class BatMovement : MonoBehaviour
                 stunAppliedCallback.Invoke();
             }
             BeginReturning();
+        }
+    }
+
+    private void FlyToBloodDrop()
+    {
+        MoveTowards(bloodDropPosition, attackSpeed);
+
+        if (Vector3.Distance(transform.position, bloodDropPosition) <= 0.1f)
+        {
+            Instantiate(bloodDropPrefab, bloodDropPosition, Quaternion.identity);
+            movementState = MovementState.Returning;
+            followVelocity = Vector3.zero;
         }
     }
 

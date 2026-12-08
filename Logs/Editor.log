@@ -10177,3 +10177,177 @@ Unloading 6 unused Assets / (497.3 KB). Loaded Objects now: 10600.
 Memory consumption went from 1.05 GB to 1.05 GB.
 Total: 24.994500 ms (FindLiveObjects: 1.649500 ms CreateObjectMapping: 0.138800 ms MarkObjects: 22.412500 ms  DeleteObjects: 0.058600 ms)
 
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 3s946ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    2s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\SpellFunctionality.cs(111,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[967/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (3.90 seconds), 9 items updated, 971 evaluated
+Assets\Scripts\SpellFunctionality.cs(111,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after forced synchronous recompile.
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.8164587
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 4.79 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.426 seconds
+Domain Reload Profiling: 4440ms
+	BeginReloadAssembly (1045ms)
+		DisableScriptedObjects (194ms)
+		CreateAndSetChildDomain (393ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (260ms)
+	LoadAllAssembliesAndSetupDomain (675ms)
+		LoadAssemblies (508ms)
+		TypeCache.Refresh (18ms)
+		AnalyzeDomain (259ms)
+			BuildScriptInfoCaches (223ms)
+			ResolveRequiredComponents (32ms)
+	FinalizeReload (2427ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (264ms)
+			ProcessInitializeOnLoadAttributes (432ms)
+			ProcessInitializeOnLoadMethodAttributes (99ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (906ms)
+Refreshing native plugins compatible for Editor in 2.95 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=070126be234c14d4faaa609985cea32e): Total: 9.800 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2625 ms
+		Asset DB Callback time: managed=83 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=2457 ms, compile time=4626 ms, other=0 ms
+		Project Asset Count: scripts=1461, non-scripts=2647
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.435ms
+	ApplyChangesToAssetFolders: 0.405ms
+	Scan: 15.914ms
+	Collect global state as custom dependencies: 12.680ms
+	OnSourceAssetsModified: 0.094ms
+	CategorizeScriptCompilationAssets: 0.063ms
+	ProcessAssetsWithTransientArtifactChanges: 4.281ms
+	CategorizeAssets: 63.447ms
+	CompileScripts: 4625.998ms
+	ImportOutOfDateAssets: 2442.633ms (2439.643ms without children)
+		CollectScriptTypesHashes: 1.230ms
+		ReloadNativeAssets: 1.105ms
+		UnloadImportedAssets: 0.201ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.773ms
+		ImportSchedulerStart: 0.881ms
+	PostProcessAllAssets: 85.766ms
+		XRBuildSystem.XRAssetImported 0.711ms
+		PostProcessCallbackCreateDeferredMaterials 0.650ms
+		MonoPostProcessAllAssets: 83.824ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 22.206ms
+			SyncVS.PostprocessSyncProject 10.338ms
+			AssetPostprocessor.OnPostprocessAllAssets 7.300ms
+			AssetChangedListener.OnPostprocessAllAssets 7.186ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.136ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.828ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.086ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.609ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.465ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.963ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.880ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.854ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.807ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.628ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.600ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.559ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.512ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.466ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.463ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.459ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.423ms
+			AssetEvents.OnPostprocessAllAssets 0.381ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.373ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.300ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.272ms
+			PostProcessor.OnPostprocessAllAssets 0.242ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.183ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.163ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.161ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.158ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.148ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.146ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.116ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.084ms
+	PostAssetChangesProfiler: 4.545ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.298ms
+	UnloadStreamsBegin: 0.162ms
+	PersistCurrentRevisions: 0.122ms
+	GenerateScriptTypeHashes: 2.876ms
+	GenerateScriptTypeSerializationHashes: 5.289ms
+	Untracked: 2507.353ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 2.77 ms, found 4 plugins.
+Asset Pipeline Refresh (id=526ec0652f627a248adcf35fc34969bf): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'da7eb72ec42d0a65f638d434d22b7bfa') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=706a00bf4537319959cbbf903fd9789e StaticDependenciesID=e31ab9df7eabc825a62ec7c3cace283a 
+Refreshing native plugins compatible for Editor in 2.55 ms, found 4 plugins.
+Asset Pipeline Refresh (id=114dfdc26fec356459b2d0f6f1464f12): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            9.133 ms
+	Integration:            32.036 ms
+	Integration of assets:  0.011 ms
+	Thread Wait Time:       0.003 ms
+	Total Operation Time:   41.183 ms
+Unloading 176 unused Assets / (2.6 MB). Loaded Objects now: 10610.
+Memory consumption went from 1.07 GB to 1.07 GB.
+Total: 24.223500 ms (FindLiveObjects: 0.884000 ms CreateObjectMapping: 0.234100 ms MarkObjects: 21.951100 ms  DeleteObjects: 0.705000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details

@@ -1676,11 +1676,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BatMovement
   player: {fileID: 1633138112}
+  bloodDropPrefab: {fileID: 7023099204702974906, guid: 90e60455c19a57441b7f301904ec7e93, type: 3}
   followOffset: {x: 1.5, y: 1.8, z: 2}
   smoothTime: 0.25
   hoverHeight: 0.2
   hoverSpeed: 2
   turnSpeed: 6
+  bloodDropDistance: 2
   attackSpeed: 12
   returnSpeed: 10
   attackDistance: 1.2
