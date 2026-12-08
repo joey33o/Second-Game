@@ -7,6 +7,8 @@ public class SpellFunctionality : MonoBehaviour
     [SerializeField] private Transform rightHand;
     [SerializeField] private GameObject spellholder;
     [SerializeField] private Material bloodMaterial;
+    [SerializeField] private int spellBloodCost = 10;
+    private BarsFunctionality Bloodbar;
     [SerializeField, Min(0.01f)] private float scaleMultiplier = 2f;
     private GameObject heldSpell; //holds the spell that is currently in the hand
     private Quaternion handRestRotation;
@@ -16,6 +18,7 @@ public class SpellFunctionality : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Bloodbar = FindObjectOfType<BarsFunctionality>();
         spells = GameObject.FindGameObjectsWithTag("Spell");
         Array.Sort(spells, (left, right) => //give some order to spells to not be random
             string.CompareOrdinal(left.name, right.name));
@@ -57,15 +60,17 @@ public class SpellFunctionality : MonoBehaviour
 
       void CastSelectedSpell()
     {
-        if (rightHand == null)
+       
+          if (!Bloodbar.TrySpendBlood(spellBloodCost))
         {
-            Debug.LogError("Assign the right-hand Transform in the Inspector.", this);
+            Debug.LogWarning("Not enough blood to cast the spell.");
             return;
-        }
+        }   
 
         if (heldSpell != null){ //Prevents having mutiple spells in hand
             Destroy(heldSpell);
         }
+        
 
         GameObject spell = Instantiate( //makes a copy of the obj on the left on right hand
             spells[selectedSpellIndex],
@@ -104,7 +109,7 @@ public class SpellFunctionality : MonoBehaviour
   }
 
   void UseSpell(GameObject spell)
-  {
+  {   
     MarkSpellBehavior markSpell = spell.GetComponent<MarkSpellBehavior>();
     if (markSpell != null)
     {

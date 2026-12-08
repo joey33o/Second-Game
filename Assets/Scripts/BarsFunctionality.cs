@@ -21,8 +21,19 @@ int blood = 0;
     {
         
     }
+//to use when spell is being cast 
+public bool TrySpendBlood(int cost)
+{
+    if (blood < cost)
+    {
+        Debug.LogWarning("Not enough blood to cast the spell.");
+        return false;
+    }
 
-
+    blood -= cost;
+    bloodBar.SetProgress(blood / 100f);
+    return true;
+}
 void OnTriggerEnter(Collider other){ // 
             if(other.gameObject.CompareTag("Weapon")){ //when weapon touches player lose health and update health bar
                 health = Mathf.Max(0, health - 20); //prevent it from going negative
