@@ -4018,3 +4018,182 @@ Total: 7.770300 ms (FindLiveObjects: 0.514000 ms CreateObjectMapping: 0.152600 m
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.85 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7746.
+Memory consumption went from 474.6 MB to 471.6 MB.
+Total: 10.400100 ms (FindLiveObjects: 1.577800 ms CreateObjectMapping: 0.327800 ms MarkObjects: 7.286800 ms  DeleteObjects: 0.851800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.07 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7746.
+Memory consumption went from 478.7 MB to 475.7 MB.
+Total: 6.316300 ms (FindLiveObjects: 0.559000 ms CreateObjectMapping: 0.184300 ms MarkObjects: 4.823600 ms  DeleteObjects: 0.456000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:15:57.6560593Z
+  Time since last request: 3438.05962460000001 seconds.
+  importAddress: GUID: 22bb293acc3e55340905720371e10cc0 - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE - Importer: PreviewImporter
+Importing 'GUID: 22bb293acc3e55340905720371e10cc0 - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 22bb293acc3e55340905720371e10cc0' -> (Import Result ID: 'abe933f9382e49c97578be656f2026d2') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd88098e8080babad149db391d1540f0 DependenciesID=55f608fe708fbf518c69c81410fb0816 StaticDependenciesID=e91eaa95c1990d5d83776b9529eb4b0b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:16:01.1182937Z
+  Time since last request: 3.4133607 seconds.
+  importAddress: GUID: 56e19d48c9d257543b93d5399351e5ab - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Model - Importer: PreviewImporter
+Importing 'GUID: 56e19d48c9d257543b93d5399351e5ab - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Model - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 56e19d48c9d257543b93d5399351e5ab' -> (Import Result ID: '742e904a3bce093350eac27d4ba69015') in 0.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=86ccef31a5b2df744fc25c7d7481eba6 DependenciesID=0e59f7cd9ff25fca138dc67763203f1a StaticDependenciesID=417c594d6b5792a4117d1862744c5152 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:19:12.1799351Z
+  Time since last request: 190.94104949999999 seconds.
+  importAddress: GUID: 3477e99803d8691449b27377bcb69ef2 - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Model/SK_Monster_Bat.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3477e99803d8691449b27377bcb69ef2 - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Model/SK_Monster_Bat.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3477e99803d8691449b27377bcb69ef2' -> (Import Result ID: 'e4f8a7f47ec20da061b8660e4fdf7549') in 0.392 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69b053324ce5c2f37e2b304f8e0392b8 DependenciesID=f4aebcd3553a4e55626a07df3dbe26f3 StaticDependenciesID=62e68f6f230cf899dc747b090497acf9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:19:12.5928376Z
+  Time since last request: 0.0012069 seconds.
+  importAddress: GUID: 33e7510f04715a1468c1a4623f7dee5c - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Texture/T_monster_bat_001A.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 33e7510f04715a1468c1a4623f7dee5c - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Texture/T_monster_bat_001A.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 33e7510f04715a1468c1a4623f7dee5c' -> (Import Result ID: '04444eca275ba97fe33c42f164491719') in 0.067 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=320de151995fb4fc830fa5d229256523 DependenciesID=7d6ae5ceef007cdab777892335e87bdb StaticDependenciesID=5d62d7c3673cbfb176b398b6f446109c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:19:12.6742733Z
+  Time since last request: 0.0009514 seconds.
+  importAddress: GUID: fa9d4362334d3a84999a729f1cb7b60e - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Animation/Monster_Bat Animator Controller.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fa9d4362334d3a84999a729f1cb7b60e - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Animation/Monster_Bat Animator Controller.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fa9d4362334d3a84999a729f1cb7b60e' -> (Import Result ID: '3f6e316b8c5028443d5c1838d3b8613e') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90b4b5de50b98b697d031a654b5aa407 DependenciesID=fc2e0d17730873cf0cb6847715f57399 StaticDependenciesID=ed51d8df33d6d7b3f7724cc2988d842e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:19:12.7000691Z
+  Time since last request: 0.0010688 seconds.
+  importAddress: GUID: 56e19d48c9d257543b93d5399351e5ab - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Model - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 56e19d48c9d257543b93d5399351e5ab - Path: Assets/SEMA Game Studio/Cute Fantasy Monster - Bat FREE/Model - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 56e19d48c9d257543b93d5399351e5ab' -> (Import Result ID: '0713f37cea98cfe8541390b9d793ecf9') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=083c2c24014d44b340b83a5586918406 DependenciesID=caeb56d810be8b79e6c84a5f004eb07a StaticDependenciesID=56742cadc26b116d93abf35a54e04ebe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.81 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6581 unused Assets / (9.5 MB). Loaded Objects now: 7747.
+Memory consumption went from 448.8 MB to 439.3 MB.
+Total: 12.835700 ms (FindLiveObjects: 1.352400 ms CreateObjectMapping: 1.042500 ms MarkObjects: 5.968800 ms  DeleteObjects: 4.022200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:19:19.0167564Z
+  Time since last request: 6.2954557 seconds.
+  importAddress: GUID: 6404d4d5d96285e49a82d10a14c12c29 - Path: Assets/Scripts/BatMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6404d4d5d96285e49a82d10a14c12c29 - Path: Assets/Scripts/BatMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6404d4d5d96285e49a82d10a14c12c29' -> (Import Result ID: '43c0abdd5f78fa05d3725704662f7b09') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8969c11340fa155285168e76664d484 DependenciesID=875323d00c398adf0992ee3a7dec0eec StaticDependenciesID=e024b7e4d0264bfbb87094caeef216ed 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T04:19:19.1148262Z
+  Time since last request: 0.0764591 seconds.
+  importAddress: GUID: 6404d4d5d96285e49a82d10a14c12c29 - Path: Assets/Scripts/BatMovement.cs - Importer: PreviewImporter
+Importing 'GUID: 6404d4d5d96285e49a82d10a14c12c29 - Path: Assets/Scripts/BatMovement.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6404d4d5d96285e49a82d10a14c12c29' -> (Import Result ID: '568ba568a60eda90fce94d47de9a05f7') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5562ab234f01e0a47509f0e0bf270353 DependenciesID=fd479b22c3641f1fbce532a15fde3ae4 StaticDependenciesID=b600ef13c039267ecbfb5ac16532980a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.83 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.897 seconds
+Domain Reload Profiling: 4754ms
+	BeginReloadAssembly (1707ms)
+		DisableScriptedObjects (270ms)
+		CreateAndSetChildDomain (529ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (426ms)
+	LoadAllAssembliesAndSetupDomain (1684ms)
+		LoadAssemblies (1460ms)
+		TypeCache.Refresh (30ms)
+		AnalyzeDomain (377ms)
+			BuildScriptInfoCaches (361ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (898ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (304ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (53ms)
+Refreshing native plugins compatible for Editor in 2.99 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6593 unused Assets / (4.6 MB). Loaded Objects now: 7750.
+Memory consumption went from 450.4 MB to 445.8 MB.
+Total: 10.870400 ms (FindLiveObjects: 0.874400 ms CreateObjectMapping: 0.531800 ms MarkObjects: 7.062600 ms  DeleteObjects: 2.139400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.77 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6581 unused Assets / (4.4 MB). Loaded Objects now: 7750.
+Memory consumption went from 454.6 MB to 450.2 MB.
+Total: 16.359800 ms (FindLiveObjects: 2.121700 ms CreateObjectMapping: 1.132000 ms MarkObjects: 11.118700 ms  DeleteObjects: 1.655600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

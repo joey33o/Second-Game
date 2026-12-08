@@ -618,3 +618,24 @@ params: {}
 params: {}
 [2026-12-08T04:09:14.211Z][INFO] project:list-packages --> 200 (97 ms)
 [2026-12-08T04:09:14.214Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-12-08T04:15:32.792Z][INFO] tarball:extract <-- Request received
+params: {}
+[2026-12-08T04:15:33.213Z][INFO] tarball:extract --> 200 (421 ms)
+[2026-12-08T04:19:33.382Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T04:19:33.646Z][INFO] project:list-packages --> 200 (264 ms)
+[2026-12-08T04:19:33.735Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T04:19:33.842Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-08T04:19:33.854Z][INFO] config:project:get-registries --> 200 (12 ms)
+[2026-12-08T04:19:33.890Z][INFO] project:list-packages --> 200 (155 ms)
+[2026-12-08T04:20:46.415Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T04:20:46.521Z][INFO] project:list-packages --> 200 (106 ms)
+[2026-12-08T04:20:46.696Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T04:20:46.789Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-08T04:20:46.799Z][INFO] project:list-packages --> 200 (103 ms)
+[2026-12-08T04:20:46.800Z][INFO] config:project:get-registries --> 200 (11 ms)

@@ -62,6 +62,7 @@
     <Compile Include="Assets\TutorialInfo\Readme.cs" />
     <Compile Include="Assets\Scripts\BarsFunctionality.cs" />
     <Compile Include="Assets\Scripts\CreateObj.cs" />
+    <Compile Include="Assets\Scripts\BatMovement.cs" />
     <Compile Include="Assets\Forst\CTI Runtime Components\CTI Runtime Components URP 14plus\Scripts\CTI_URP_CustomWind.cs" />
     <Compile Include="Assets\Scripts\FPSController.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ProgressBarInspectorTest.cs" />
