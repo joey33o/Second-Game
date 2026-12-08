@@ -973,7 +973,7 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 1
+  m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 0
   m_Constraints: 0
@@ -1280,8 +1280,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.3739276, y: 0.728488, z: 0.06049151}
-  m_Center: {x: -0.003167893, y: 0.19418249, z: -0.00076283765}
+  m_Size: {x: 0.37381807, y: 0.728488, z: 0.06057068}
+  m_Center: {x: -0.003113149, y: 0.19418249, z: -0.0007232518}
 --- !u!114 &1484101337
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1295,6 +1295,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpellBehavior
   damage: 20
+  swingDuration: 1
+  forwardDistance: 0.35
+  downDistance: 0.25
+  rotationOffset: {x: -45, y: 0, z: 0}
 --- !u!1 &1492249962
 GameObject:
   m_ObjectHideFlags: 0

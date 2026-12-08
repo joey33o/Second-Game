@@ -43,15 +43,15 @@ public class SpellFunctionality : MonoBehaviour
         {
             selectedSpellIndex = (selectedSpellIndex + 1) % spells.Length;
         }
-
-        if (Input.GetMouseButtonDown(0))
+        
+        if (Input.GetMouseButtonDown(0) && heldSpell == null)
         {
-            if(heldSpell !=null){
-                UseSpell(heldSpell);
-            }
-            else{
             CastSelectedSpell();
-            }
+        }
+
+        if (Input.GetMouseButtonDown(1) && heldSpell != null)
+        {
+            UseSpell(heldSpell);
         }
     }
 
@@ -103,8 +103,16 @@ public class SpellFunctionality : MonoBehaviour
 
   void UseSpell(GameObject spell)
   {
-    //This is where the spell will be used,
-    
+    //If the spell is the axe then it will call the swing function from the axe behavior script
+    AxeBehavior axe = spell.GetComponentInChildren<AxeBehavior>();
+    if (axe != null)
+    {
+        axe.Swing();
+    }
+    else
+    {
+        Debug.LogWarning($"No use behavior is set up for {spell.name}.", spell);
+    }
   }
 
 

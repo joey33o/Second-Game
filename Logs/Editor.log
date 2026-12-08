@@ -6822,3 +6822,1222 @@ Memory consumption went from 0.95 GB to 0.95 GB.
 Total: 27.731900 ms (FindLiveObjects: 0.933900 ms CreateObjectMapping: 0.211600 ms MarkObjects: 26.183400 ms  DeleteObjects: 0.059600 ms)
 
 Asset Pipeline Refresh (id=6d7df9b5248d0c34e95e208f585eeab0): Total: 0.024 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=f42689e48f89a6e4987c164cc1957730): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=23f9916631477c648af6d181ca156f15): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 3s719ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    2s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[967/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (3.66 seconds), 9 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.6717241
+Refreshing native plugins compatible for Editor in 4.12 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.234 seconds
+Domain Reload Profiling: 4291ms
+	BeginReloadAssembly (1205ms)
+		DisableScriptedObjects (206ms)
+		CreateAndSetChildDomain (561ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (236ms)
+	LoadAllAssembliesAndSetupDomain (582ms)
+		LoadAssemblies (392ms)
+		TypeCache.Refresh (15ms)
+		AnalyzeDomain (229ms)
+			BuildScriptInfoCaches (197ms)
+			ResolveRequiredComponents (27ms)
+	FinalizeReload (2241ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (240ms)
+			ProcessInitializeOnLoadAttributes (383ms)
+			ProcessInitializeOnLoadMethodAttributes (88ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (836ms)
+Refreshing native plugins compatible for Editor in 2.91 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=dbe54e9d9cf4ab942b42f1d968d8ec32): Total: 9.357 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2437 ms
+		Asset DB Callback time: managed=87 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=2340 ms, compile time=4483 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.768ms
+	ApplyChangesToAssetFolders: 0.436ms
+	Scan: 20.248ms
+	Collect global state as custom dependencies: 8.389ms
+	OnSourceAssetsModified: 0.172ms
+	CategorizeScriptCompilationAssets: 0.117ms
+	ProcessAssetsWithTransientArtifactChanges: 6.167ms
+	CategorizeAssets: 64.470ms
+	CompileScripts: 4483.248ms
+	ImportOutOfDateAssets: 2254.821ms (2251.083ms without children)
+		CollectScriptTypesHashes: 4.111ms
+		ReloadNativeAssets: 1.093ms
+		UnloadImportedAssets: 0.171ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.737ms
+		ImportSchedulerStart: 1.694ms
+	PostProcessAllAssets: 89.865ms
+		PostProcessCallbackCreateDeferredMaterials 0.698ms
+		XRBuildSystem.XRAssetImported 0.576ms
+		ObjectImages.AssetImported 0.053ms
+		MonoPostProcessAllAssets: 87.862ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 23.147ms
+			SyncVS.PostprocessSyncProject 12.002ms
+			AssetChangedListener.OnPostprocessAllAssets 7.372ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.070ms
+			AssetPostprocessor.OnPostprocessAllAssets 6.616ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.203ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.111ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.935ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.644ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.564ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.130ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.067ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.852ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.719ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.682ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.582ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.542ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.464ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.459ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.421ms
+			PostProcessor.OnPostprocessAllAssets 0.329ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.314ms
+			AssetEvents.OnPostprocessAllAssets 0.277ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.268ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.267ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.199ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.189ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.169ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.168ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.166ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.166ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.139ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.122ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.094ms
+	PostAssetChangesProfiler: 4.991ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.450ms
+	PersistCurrentRevisions: 0.121ms
+	GenerateScriptTypeHashes: 2.766ms
+	GenerateScriptTypeSerializationHashes: 4.926ms
+	Untracked: 2401.194ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5.236 ms
+	Integration:            32.444 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.029 ms
+	Total Operation Time:   37.715 ms
+Unloading 40 unused Assets / (321.1 KB). Loaded Objects now: 10116.
+Memory consumption went from 0.94 GB to 0.94 GB.
+Total: 29.569300 ms (FindLiveObjects: 0.939100 ms CreateObjectMapping: 0.248300 ms MarkObjects: 27.553600 ms  DeleteObjects: 0.487700 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=c3dbfe28941022345ab3320790a04308): Total: 0.038 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:100)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:100)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.242 ms
+	Integration:            34.935 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.010 ms
+	Total Operation Time:   37.191 ms
+Unloading 5 unused Assets / (0.7 MB). Loaded Objects now: 10095.
+Memory consumption went from 0.95 GB to 0.95 GB.
+Total: 24.027200 ms (FindLiveObjects: 0.750100 ms CreateObjectMapping: 0.217000 ms MarkObjects: 22.673600 ms  DeleteObjects: 0.055400 ms)
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 1s297ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[967/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.25 seconds), 9 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.6765109
+Refreshing native plugins compatible for Editor in 4.88 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.209 seconds
+Domain Reload Profiling: 3822ms
+	BeginReloadAssembly (797ms)
+		DisableScriptedObjects (153ms)
+		CreateAndSetChildDomain (287ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (236ms)
+	LoadAllAssembliesAndSetupDomain (547ms)
+		LoadAssemblies (364ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (220ms)
+			BuildScriptInfoCaches (190ms)
+			ResolveRequiredComponents (28ms)
+	FinalizeReload (2210ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (232ms)
+			ProcessInitializeOnLoadAttributes (382ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (836ms)
+Refreshing native plugins compatible for Editor in 2.87 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=34c922b800825b441a41b93d67dadcc7): Total: 6.281 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2376 ms
+		Asset DB Callback time: managed=73 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=1911 ms, compile time=1912 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.534ms
+	ApplyChangesToAssetFolders: 0.417ms
+	Scan: 15.992ms
+	Collect global state as custom dependencies: 8.922ms
+	OnSourceAssetsModified: 1.191ms
+	CategorizeScriptCompilationAssets: 0.059ms
+	ProcessAssetsWithTransientArtifactChanges: 4.263ms
+	CategorizeAssets: 55.731ms
+	CompileScripts: 1911.985ms
+	ImportOutOfDateAssets: 2225.410ms (2222.627ms without children)
+		CollectScriptTypesHashes: 1.207ms
+		ReloadNativeAssets: 1.042ms
+		UnloadImportedAssets: 0.285ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.712ms
+		ImportSchedulerStart: 0.726ms
+	PostProcessAllAssets: 74.246ms
+		XRBuildSystem.XRAssetImported 0.631ms
+		PostProcessCallbackCreateDeferredMaterials 0.386ms
+		MonoPostProcessAllAssets: 72.636ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.144ms
+			SyncVS.PostprocessSyncProject 10.267ms
+			AssetChangedListener.OnPostprocessAllAssets 6.757ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.236ms
+			AssetPostprocessor.OnPostprocessAllAssets 4.885ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.024ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.907ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.608ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.392ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.013ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.873ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.787ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.777ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.606ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.582ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.572ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.448ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.418ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.397ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.384ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.358ms
+			PostProcessor.OnPostprocessAllAssets 0.279ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.252ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.251ms
+			AssetEvents.OnPostprocessAllAssets 0.227ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.175ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.174ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.166ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.160ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.158ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.151ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.136ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.114ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.095ms
+	PostAssetChangesProfiler: 4.335ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.329ms
+	UnloadStreamsBegin: 0.181ms
+	PersistCurrentRevisions: 0.121ms
+	GenerateScriptTypeHashes: 2.362ms
+	GenerateScriptTypeSerializationHashes: 4.549ms
+	Untracked: 1952.291ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 9.617300 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            8.264 ms
+	Integration:            49.781 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.007 ms
+	Total Operation Time:   58.060 ms
+Unloading 284 unused Assets / (1.8 MB). Loaded Objects now: 10004.
+Memory consumption went from 0.96 GB to 0.95 GB.
+Total: 27.573600 ms (FindLiveObjects: 0.820700 ms CreateObjectMapping: 0.170300 ms MarkObjects: 24.567000 ms  DeleteObjects: 1.690600 ms)
+
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 40/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.032400 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            6.821 ms
+	Integration:            26.643 ms
+	Integration of assets:  0.465 ms
+	Thread Wait Time:       3.611 ms
+	Total Operation Time:   37.540 ms
+Unloading 240 unused Assets / (0.5 MB). Loaded Objects now: 10004.
+Memory consumption went from 0.95 GB to 0.95 GB.
+Total: 24.312000 ms (FindLiveObjects: 0.865800 ms CreateObjectMapping: 0.234200 ms MarkObjects: 22.470600 ms  DeleteObjects: 0.233600 ms)
+
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.047900 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            3.686 ms
+	Integration:            26.108 ms
+	Integration of assets:  0.441 ms
+	Thread Wait Time:       3.848 ms
+	Total Operation Time:   34.084 ms
+Unloading 240 unused Assets / (314.6 KB). Loaded Objects now: 10004.
+Memory consumption went from 0.95 GB to 0.95 GB.
+Total: 25.281900 ms (FindLiveObjects: 0.861700 ms CreateObjectMapping: 0.157600 ms MarkObjects: 23.683200 ms  DeleteObjects: 0.242500 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.970 ms
+	Integration:            27.365 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   30.356 ms
+Unloading 5 unused Assets / (14.4 KB). Loaded Objects now: 10027.
+Memory consumption went from 0.95 GB to 0.95 GB.
+Total: 23.551800 ms (FindLiveObjects: 0.776400 ms CreateObjectMapping: 0.171400 ms MarkObjects: 22.243300 ms  DeleteObjects: 0.052200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=0aca6256ad5298240935ef195b91a8cf): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.926 ms
+	Integration:            32.450 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.005 ms
+	Total Operation Time:   34.384 ms
+Unloading 5 unused Assets / (478.2 KB). Loaded Objects now: 10025.
+Memory consumption went from 0.95 GB to 0.95 GB.
+Total: 22.868100 ms (FindLiveObjects: 0.886600 ms CreateObjectMapping: 0.165600 ms MarkObjects: 21.435100 ms  DeleteObjects: 0.051300 ms)
+
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            10.474 ms
+	Integration:            24.296 ms
+	Integration of assets:  0.013 ms
+	Thread Wait Time:       0.001 ms
+	Total Operation Time:   34.784 ms
+Unloading 5 unused Assets / (44.4 KB). Loaded Objects now: 10025.
+Memory consumption went from 0.95 GB to 0.95 GB.
+Total: 22.627300 ms (FindLiveObjects: 0.875700 ms CreateObjectMapping: 0.159100 ms MarkObjects: 21.212000 ms  DeleteObjects: 0.049800 ms)
+
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.782 ms
+	Integration:            26.309 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   28.107 ms
+Unloading 5 unused Assets / (461.8 KB). Loaded Objects now: 10026.
+Memory consumption went from 0.95 GB to 0.95 GB.
+Total: 22.414500 ms (FindLiveObjects: 0.805500 ms CreateObjectMapping: 0.155600 ms MarkObjects: 21.037000 ms  DeleteObjects: 0.052000 ms)
+
+Asset Pipeline Refresh (id=ded7ca62377434649b0f023dc111aef8): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "GYLm1uTy"... (expires: 2026-12-08T06:01:57Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '893f0fdb-5d07-4aa9-99a7-210eb76c72e0'.
+[Licensing::Client] Successfully resolved entitlement details
+[main 2026-12-08T04:02:45.623Z] update#setState checking for updates
+[main 2026-12-08T04:02:45.740Z] update#setState idle
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 0s997ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[965/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (0.96 seconds), 6 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.5278418
+Refreshing native plugins compatible for Editor in 3.09 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.295 seconds
+Domain Reload Profiling: 3904ms
+	BeginReloadAssembly (804ms)
+		DisableScriptedObjects (151ms)
+		CreateAndSetChildDomain (290ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (234ms)
+	LoadAllAssembliesAndSetupDomain (543ms)
+		LoadAssemblies (344ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (227ms)
+			BuildScriptInfoCaches (196ms)
+			ResolveRequiredComponents (27ms)
+	FinalizeReload (2296ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (254ms)
+			ProcessInitializeOnLoadAttributes (406ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (872ms)
+Refreshing native plugins compatible for Editor in 4.09 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=f9dfe309c376e38468270949b8927c63): Total: 5.842 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2459 ms
+		Asset DB Callback time: managed=76 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=1859 ms, compile time=1438 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 5.432ms
+	ApplyChangesToAssetFolders: 0.356ms
+	Scan: 21.418ms
+	Collect global state as custom dependencies: 8.490ms
+	OnSourceAssetsModified: 0.740ms
+	ProcessAssetsWithTransientArtifactChanges: 4.473ms
+	CategorizeAssets: 53.214ms
+	CompileScripts: 1438.463ms
+	ImportOutOfDateAssets: 2311.403ms (2307.974ms without children)
+		CollectScriptTypesHashes: 1.235ms
+		ReloadNativeAssets: 1.048ms
+		UnloadImportedAssets: 0.185ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.622ms
+		ImportSchedulerStart: 1.555ms
+	PostProcessAllAssets: 77.545ms
+		XRBuildSystem.XRAssetImported 0.562ms
+		PostProcessCallbackCreateDeferredMaterials 0.249ms
+		MonoPostProcessAllAssets: 76.169ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 19.968ms
+			SyncVS.PostprocessSyncProject 9.585ms
+			AssetChangedListener.OnPostprocessAllAssets 7.106ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.801ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.306ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.211ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.007ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.631ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.396ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.154ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.844ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.805ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.790ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.771ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.708ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.631ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.482ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.380ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.355ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.347ms
+			PostProcessor.OnPostprocessAllAssets 0.286ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.282ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.278ms
+			AssetEvents.OnPostprocessAllAssets 0.238ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.235ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.181ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.172ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.170ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.157ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.149ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.148ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.131ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.117ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.084ms
+	PostAssetChangesProfiler: 5.408ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.165ms
+	PersistCurrentRevisions: 0.114ms
+	GenerateScriptTypeHashes: 2.364ms
+	GenerateScriptTypeSerializationHashes: 4.437ms
+	Untracked: 1894.823ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=82d6c7031356a2545a354d6d11837ba7): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 13.843000 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            8.333 ms
+	Integration:            53.209 ms
+	Integration of assets:  0.013 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   61.572 ms
+Unloading 215 unused Assets / (128.5 KB). Loaded Objects now: 10013.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 26.032800 ms (FindLiveObjects: 0.840200 ms CreateObjectMapping: 0.162800 ms MarkObjects: 24.373100 ms  DeleteObjects: 0.269700 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            4.534 ms
+	Integration:            26.562 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.006 ms
+	Total Operation Time:   31.108 ms
+Unloading 5 unused Assets / (140.3 KB). Loaded Objects now: 10031.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 28.132300 ms (FindLiveObjects: 0.753400 ms CreateObjectMapping: 0.152800 ms MarkObjects: 26.783600 ms  DeleteObjects: 0.055700 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.166300 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.728 ms
+	Integration:            26.378 ms
+	Integration of assets:  0.006 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   29.127 ms
+Unloading 177 unused Assets / (264.7 KB). Loaded Objects now: 10008.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 24.712100 ms (FindLiveObjects: 0.838400 ms CreateObjectMapping: 0.187300 ms MarkObjects: 23.135100 ms  DeleteObjects: 0.183100 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.497 ms
+	Integration:            22.825 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.010 ms
+	Total Operation Time:   25.336 ms
+Unloading 5 unused Assets / (200.3 KB). Loaded Objects now: 10029.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 22.403500 ms (FindLiveObjects: 0.829700 ms CreateObjectMapping: 0.212200 ms MarkObjects: 20.968500 ms  DeleteObjects: 0.046600 ms)
+
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.158700 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5.331 ms
+	Integration:            24.748 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.010 ms
+	Total Operation Time:   30.094 ms
+Unloading 177 unused Assets / (207.3 KB). Loaded Objects now: 10008.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 26.951000 ms (FindLiveObjects: 0.748500 ms CreateObjectMapping: 0.226900 ms MarkObjects: 25.432300 ms  DeleteObjects: 0.183500 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            3.843 ms
+	Integration:            24.163 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.044 ms
+	Total Operation Time:   28.055 ms
+Unloading 5 unused Assets / (189.9 KB). Loaded Objects now: 10029.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 21.904000 ms (FindLiveObjects: 0.905700 ms CreateObjectMapping: 0.182200 ms MarkObjects: 20.399200 ms  DeleteObjects: 0.052900 ms)
+
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.228000 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.853 ms
+	Integration:            26.368 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.023 ms
+	Total Operation Time:   29.251 ms
+Unloading 177 unused Assets / (52.4 KB). Loaded Objects now: 10008.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 24.995500 ms (FindLiveObjects: 0.877200 ms CreateObjectMapping: 0.162600 ms MarkObjects: 23.328100 ms  DeleteObjects: 0.240600 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            3.849 ms
+	Integration:            23.958 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.010 ms
+	Total Operation Time:   27.821 ms
+Unloading 5 unused Assets / (171.0 KB). Loaded Objects now: 10029.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 23.070900 ms (FindLiveObjects: 1.222100 ms CreateObjectMapping: 0.206200 ms MarkObjects: 21.122300 ms  DeleteObjects: 0.050500 ms)
+
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.754 ms
+	Integration:            24.474 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   26.243 ms
+Unloading 5 unused Assets / (350.3 KB). Loaded Objects now: 10029.
+Memory consumption went from 0.96 GB to 0.96 GB.
+Total: 24.555200 ms (FindLiveObjects: 0.854500 ms CreateObjectMapping: 0.185300 ms MarkObjects: 23.064300 ms  DeleteObjects: 0.050000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=2a5a4d61ee4a9e84f9c5c8ce48544462): Total: 0.038 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerEnter (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:105)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.515 ms
+	Integration:            23.370 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.013 ms
+	Total Operation Time:   25.903 ms
+Unloading 5 unused Assets / (14.3 KB). Loaded Objects now: 10055.
+Memory consumption went from 0.97 GB to 0.97 GB.
+Total: 27.488800 ms (FindLiveObjects: 0.747200 ms CreateObjectMapping: 0.163800 ms MarkObjects: 26.140500 ms  DeleteObjects: 0.057500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.726 ms
+	Integration:            23.207 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   24.944 ms
+Unloading 5 unused Assets / (374.5 KB). Loaded Objects now: 10055.
+Memory consumption went from 0.97 GB to 0.97 GB.
+Total: 23.329300 ms (FindLiveObjects: 0.841600 ms CreateObjectMapping: 0.168600 ms MarkObjects: 21.918700 ms  DeleteObjects: 0.055300 ms)
+
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 0s961ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+[965/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[967/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[968/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (0.91 seconds), 6 items updated, 971 evaluated
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.7260700
+Refreshing native plugins compatible for Editor in 5.03 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.258 seconds
+Domain Reload Profiling: 4048ms
+	BeginReloadAssembly (947ms)
+		DisableScriptedObjects (186ms)
+		CreateAndSetChildDomain (369ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (241ms)
+	LoadAllAssembliesAndSetupDomain (569ms)
+		LoadAssemblies (371ms)
+		TypeCache.Refresh (12ms)
+		AnalyzeDomain (226ms)
+			BuildScriptInfoCaches (195ms)
+			ResolveRequiredComponents (28ms)
+	FinalizeReload (2259ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (237ms)
+			ProcessInitializeOnLoadAttributes (391ms)
+			ProcessInitializeOnLoadMethodAttributes (94ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (831ms)
+Refreshing native plugins compatible for Editor in 3.41 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=0f05e26571c240c409341979c51606c7): Total: 6.151 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2452 ms
+		Asset DB Callback time: managed=84 ms, native=7 ms
+		Scripting: domain reloads=1, domain reload time=2115 ms, compile time=1491 ms, other=0 ms
+		Project Asset Count: scripts=1454, non-scripts=2640
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 3.261ms
+	ApplyChangesToAssetFolders: 0.397ms
+	Scan: 23.779ms
+	Collect global state as custom dependencies: 11.597ms
+	OnSourceAssetsModified: 2.585ms
+	CategorizeScriptCompilationAssets: 0.095ms
+	ProcessAssetsWithTransientArtifactChanges: 5.241ms
+	CategorizeAssets: 60.508ms
+	CompileScripts: 1490.788ms
+	ImportOutOfDateAssets: 2275.209ms (2271.672ms without children)
+		CollectScriptTypesHashes: 1.381ms
+		ReloadNativeAssets: 1.118ms
+		UnloadImportedAssets: 0.190ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.658ms
+		ImportSchedulerStart: 1.548ms
+	PostProcessAllAssets: 83.293ms
+		XRBuildSystem.XRAssetImported 0.710ms
+		PostProcessCallbackCreateDeferredMaterials 0.249ms
+		MonoPostProcessAllAssets: 81.605ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 21.026ms
+			SyncVS.PostprocessSyncProject 10.276ms
+			AssetChangedListener.OnPostprocessAllAssets 7.998ms
+			AssetPostprocessor.OnPostprocessAllAssets 6.380ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.883ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.390ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.123ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.001ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.704ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.023ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.973ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.937ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.882ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.679ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.625ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.617ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.482ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.416ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.401ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.375ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.334ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.330ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.313ms
+			AssetEvents.OnPostprocessAllAssets 0.263ms
+			PostProcessor.OnPostprocessAllAssets 0.255ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.192ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.174ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.167ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.165ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.160ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.150ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.146ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.137ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.088ms
+	PostAssetChangesProfiler: 5.227ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.228ms
+	UnloadStreamsBegin: 0.119ms
+	PersistCurrentRevisions: 0.114ms
+	GenerateScriptTypeHashes: 2.639ms
+	GenerateScriptTypeSerializationHashes: 5.062ms
+	Untracked: 2159.117ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 9.082400 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5.513 ms
+	Integration:            41.519 ms
+	Integration of assets:  0.006 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   47.046 ms
+Unloading 220 unused Assets / (254.5 KB). Loaded Objects now: 10015.
+Memory consumption went from 0.97 GB to 0.97 GB.
+Total: 25.831300 ms (FindLiveObjects: 0.933000 ms CreateObjectMapping: 0.174600 ms MarkObjects: 23.826300 ms  DeleteObjects: 0.512500 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.622 ms
+	Integration:            28.191 ms
+	Integration of assets:  0.006 ms
+	Thread Wait Time:       0.007 ms
+	Total Operation Time:   30.826 ms
+Unloading 5 unused Assets / (14.4 KB). Loaded Objects now: 10037.
+Memory consumption went from 0.97 GB to 0.97 GB.
+Total: 21.546900 ms (FindLiveObjects: 0.946100 ms CreateObjectMapping: 0.167100 ms MarkObjects: 19.827200 ms  DeleteObjects: 0.052500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=a3e18f50d27c39046b642b54077fbd15): Total: 0.022 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 2.45 ms, found 4 plugins.
+Asset Pipeline Refresh (id=e7e40ec2c0efdf44baf33fbea3d32ca6): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '8622398268263bb5145f4d36a887993e') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=e0e3f021268e76acad2ca41d69111de9 StaticDependenciesID=d709721c4c189f772db4b9fa0b4ce2f6 
+Refreshing native plugins compatible for Editor in 2.95 ms, found 4 plugins.
+Asset Pipeline Refresh (id=f02997d4f54a8b140a422b70b7506bdf): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 1.148000 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            4.945 ms
+	Integration:            24.902 ms
+	Integration of assets:  0.008 ms
+	Thread Wait Time:       0.029 ms
+	Total Operation Time:   29.883 ms
+Unloading 343 unused Assets / (3.4 MB). Loaded Objects now: 10019.
+Memory consumption went from 1.00 GB to 1.00 GB.
+Total: 25.152700 ms (FindLiveObjects: 0.912000 ms CreateObjectMapping: 0.164400 ms MarkObjects: 23.048500 ms  DeleteObjects: 0.645700 ms)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            3.632 ms
+	Integration:            22.874 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   26.522 ms
+Unloading 5 unused Assets / (260.8 KB). Loaded Objects now: 10039.
+Memory consumption went from 0.99 GB to 0.99 GB.
+Total: 22.647900 ms (FindLiveObjects: 0.847300 ms CreateObjectMapping: 0.147000 ms MarkObjects: 21.212900 ms  DeleteObjects: 0.051100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 40/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 20/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+SpearGuard took 20 damage. Health: 0/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:27)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:106)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 27)
+
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.855 ms
+	Integration:            24.937 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   26.806 ms
+Unloading 5 unused Assets / (0.6 MB). Loaded Objects now: 10037.
+Memory consumption went from 0.99 GB to 0.99 GB.
+Total: 23.099900 ms (FindLiveObjects: 1.577800 ms CreateObjectMapping: 0.197700 ms MarkObjects: 20.686000 ms  DeleteObjects: 0.086900 ms)
+
