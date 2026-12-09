@@ -44,7 +44,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1642.6667
+    width: 1642.6666
     height: 1008
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -69,7 +69,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1642.6667
+    width: 1642.6666
     height: 36
   m_MinSize: {x: 50, y: 50}
   m_MaxSize: {x: 4000, y: 4000}
@@ -91,7 +91,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 988
-    width: 1642.6667
+    width: 1642.6666
     height: 20
   m_MinSize: {x: 0, y: 0}
   m_MaxSize: {x: 0, y: 0}
@@ -140,7 +140,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 1191.3334
     y: 0
-    width: 451.33337
+    width: 451.33325
     height: 952
   m_MinSize: {x: 276, y: 76}
   m_MaxSize: {x: 4001, y: 4026}
@@ -273,7 +273,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 36
-    width: 1642.6667
+    width: 1642.6666
     height: 952
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
@@ -301,9 +301,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "UnityEditor.MainToolbarWindow\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 56
-    y: 50.666668
-    width: 1642.6667
+    x: 0
+    y: 0
+    width: 1642.6666
     height: 36
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -578,7 +578,7 @@ MonoBehaviour:
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
     m_Text: Animator
-    m_Image: {fileID: 1711060831702674872, guid: 0000000000000000d000000000000000, type: 0}
+    m_Image: {fileID: -1673928668082335149, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
     m_TextWithWhitespace: "Animator\u200B"
   m_Pos:
@@ -654,7 +654,7 @@ MonoBehaviour:
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
     m_Text: Console
-    m_Image: {fileID: -4950941429401207979, guid: 0000000000000000d000000000000000, type: 0}
+    m_Image: {fileID: -4327648978806127646, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
     m_TextWithWhitespace: "Console\u200B"
   m_Pos:
@@ -694,13 +694,13 @@ MonoBehaviour:
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
     m_Text: Game
-    m_Image: {fileID: 4621777727084837110, guid: 0000000000000000d000000000000000, type: 0}
+    m_Image: {fileID: -6423792434712278376, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 465.33334
-    y: 86.66667
+    x: 410.33334
+    y: 24
     width: 780
     height: 554.6667
   m_SerializedDataModeController:
@@ -799,13 +799,13 @@ MonoBehaviour:
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
     m_Text: Hierarchy
-    m_Image: {fileID: -2913598597854352187, guid: 0000000000000000d000000000000000, type: 0}
+    m_Image: {fileID: -5946966265193468822, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
     m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 56
-    y: 86.66667
+    x: 0
+    y: 24
     width: 408.33334
     height: 554.6667
   m_SerializedDataModeController:
@@ -880,14 +880,14 @@ MonoBehaviour:
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
     m_Text: Inspector
-    m_Image: {fileID: -440750813802333266, guid: 0000000000000000d000000000000000, type: 0}
+    m_Image: {fileID: -2667387946076563598, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1247.3334
-    y: 86.66667
-    width: 450.33337
+    x: 1192.3334
+    y: 24
+    width: 450.33325
     height: 926
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -932,13 +932,13 @@ MonoBehaviour:
   m_MaxSize: {x: 10000, y: 10000}
   m_TitleContent:
     m_Text: Project
-    m_Image: {fileID: -5179483145760003458, guid: 0000000000000000d000000000000000, type: 0}
+    m_Image: {fileID: -5467254957812901981, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 56
-    y: 667.3334
+    x: 0
+    y: 604.6667
     width: 1190.3334
     height: 345.3333
   m_SerializedDataModeController:
@@ -992,24 +992,20 @@ MonoBehaviour:
       m_rawData: 3298534911468
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511654177
-    - m_rawData: 1099511654178
-    - m_rawData: 1099511654179
-    - m_rawData: 1099511654180
-    - m_rawData: 1099511654181
-    - m_rawData: 1099511654182
-    - m_rawData: 1099511654183
-    - m_rawData: 1099511654184
-    - m_rawData: 1099511654185
-    - m_rawData: 1099511654186
-    - m_rawData: 1099511664061
-    - m_rawData: 1099511664063
-    - m_rawData: 3298534911458
-    - m_rawData: 3298534911465
+    - m_rawData: 1099511654595
+    - m_rawData: 1099511654596
+    - m_rawData: 1099511654597
+    - m_rawData: 1099511654598
+    - m_rawData: 1099511654599
+    - m_rawData: 1099511654600
+    - m_rawData: 1099511654601
+    - m_rawData: 1099511654602
+    - m_rawData: 1099511654603
+    - m_rawData: 1099511654604
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: Materials 1
-      m_OriginalName: Materials 1
+      m_Name: 
+      m_OriginalName: 
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -1017,10 +1013,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_rawData: 31885837233805
+        m_rawData: 0
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 0
+      m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 8}
@@ -1039,16 +1035,16 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511654177
-    - m_rawData: 1099511654178
-    - m_rawData: 1099511654179
-    - m_rawData: 1099511654180
-    - m_rawData: 1099511654181
-    - m_rawData: 1099511654182
-    - m_rawData: 1099511654183
-    - m_rawData: 1099511654184
-    - m_rawData: 1099511654185
-    - m_rawData: 1099511654186
+    - m_rawData: 1099511654595
+    - m_rawData: 1099511654596
+    - m_rawData: 1099511654597
+    - m_rawData: 1099511654598
+    - m_rawData: 1099511654599
+    - m_rawData: 1099511654600
+    - m_rawData: 1099511654601
+    - m_rawData: 1099511654602
+    - m_rawData: 1099511654603
+    - m_rawData: 1099511654604
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1139,7 +1135,7 @@ MonoBehaviour:
   m_MaxSize: {x: 4000, y: 4000}
   m_TitleContent:
     m_Text: Scene
-    m_Image: {fileID: 8634526014445323508, guid: 0000000000000000d000000000000000, type: 0}
+    m_Image: {fileID: 2593428753322112591, guid: 0000000000000000d000000000000000, type: 0}
     m_Tooltip: 
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
@@ -1687,11 +1683,11 @@ MonoBehaviour:
   m_Rotation:
     m_Target: {x: 0.007355298, y: -0.984531, z: 0.17002407, w: 0.042446315}
     speed: 2
-    m_Value: {x: 0.0073550576, y: -0.9844988, z: 0.17001851, w: 0.04244493}
+    m_Value: {x: -0.007355298, y: 0.9845309, z: -0.17002407, w: -0.04244631}
   m_Size:
     m_Target: 10.669293
     speed: 2
-    m_Value: 10.68131
+    m_Value: 10.669293
   m_Ortho:
     m_Target: 0
     speed: 2
