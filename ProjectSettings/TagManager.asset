@@ -9,6 +9,7 @@ TagManager:
   - Spell
   - Blood
   - Lore-Dump
+  - Door-1
   layers:
   - Default
   - TransparentFX

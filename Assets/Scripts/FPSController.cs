@@ -23,9 +23,18 @@ public class FPSController : MonoBehaviour
 
     
     CharacterController characterController;
+    BarsFunctionality barsFunctionality;
+    int jumpsRemaining;
+
     void Start()
     {
         characterController = GetComponent<CharacterController>();
+        barsFunctionality = GetComponent<BarsFunctionality>();
+        if (barsFunctionality == null)
+        {
+            Debug.LogError("FPSController needs BarsFunctionality on the same GameObject.", this);
+        }
+
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
     }
@@ -47,13 +56,25 @@ public class FPSController : MonoBehaviour
         #endregion
 
         #region Handles Jumping
-        if (Input.GetButton("Jump") && canMove && characterController.isGrounded)
+        moveDirection.y = movementDirectionY;
+
+        if (characterController.isGrounded)
         {
-            moveDirection.y = jumpPower;
+            jumpsRemaining = 2;
         }
-        else
+
+        if (Input.GetButtonDown("Jump") && canMove)
         {
-            moveDirection.y = movementDirectionY;
+            bool isGroundJump = characterController.isGrounded;
+            bool canDoubleJump = jumpsRemaining > 0 &&
+                barsFunctionality != null &&
+                barsFunctionality.HasBloodForDoubleJump;
+
+            if (isGroundJump || canDoubleJump)
+            {
+                moveDirection.y = jumpPower;
+                jumpsRemaining--;
+            }
         }
 
         if (!characterController.isGrounded)

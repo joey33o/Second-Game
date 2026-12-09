@@ -28,6 +28,12 @@ public class EnemyHealth : MonoBehaviour
 
         if (currentHealth == 0)
         {
+            GameObject door = GameObject.FindWithTag("Door-1");
+            if (door != null)
+            {
+                door.SetActive(false);
+            }
+
             Destroy(gameObject);
         }
     }
