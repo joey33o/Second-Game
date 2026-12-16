@@ -1046,3 +1046,392 @@ Scanning for USB devices : 3.928ms
 Scanning for USB devices : 2.736ms
 Scanning for USB devices : 2.955ms
 Scanning for USB devices : 3.291ms
+[main 2026-12-16T14:13:25.379Z] [AgentHost:stderr] Telemetry property: tool_names has been trimmed to 8192, the original length is 8197
+Telemetry property: tool_names has been trimmed to 8192, the original length is 8197
+
+[main 2026-12-16T14:13:31.336Z] [AgentHost:stderr] Telemetry property: tool_names has been trimmed to 8192, the original length is 11464
+Telemetry property: tool_names has been trimmed to 8192, the original length is 11464
+
+Asset Pipeline Refresh (id=d55d39a40caa8084f8902794c4a7f8d2): Total: 0.045 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=0babe359521b209498882e4828b583f5): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.018 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 2.53 ms, found 4 plugins.
+Asset Pipeline Refresh (id=602536340d6806748b706ef93662c276): Total: 0.138 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '1ea19271d3742d95bba851a2becd72ee') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=dc975b925b6c1fec0b9f10a298fe2f88 StaticDependenciesID=d2473abf79c1393a6b7fad6d1dfbfc07 
+Refreshing native plugins compatible for Editor in 2.12 ms, found 4 plugins.
+Asset Pipeline Refresh (id=34f576be814577844922390a620b0253): Total: 0.111 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
+
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.374 ms
+	Integration:            36.376 ms
+	Integration of assets:  0.012 ms
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   43.769 ms
+Unloading 178 unused Assets / (262.8 KB). Loaded Objects now: 11718.
+Memory consumption went from 0.71 GB to 0.71 GB.
+Total: 38.959100 ms (FindLiveObjects: 1.231000 ms CreateObjectMapping: 0.439700 ms MarkObjects: 35.563100 ms  DeleteObjects: 1.142300 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 2.61 ms, found 4 plugins.
+Asset Pipeline Refresh (id=fdc680b68959e8e4db22d37116c44aa2): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '3f9f5a9b13e9b55579a5be8f0396f581') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=e9c802f5c4c6533ca9e1bc1aeb98c22d StaticDependenciesID=214f946d72165c2d5d5b19ae2acc7f39 
+Refreshing native plugins compatible for Editor in 2.00 ms, found 4 plugins.
+Asset Pipeline Refresh (id=3c45d8b3e2a0ca14f80b5889210cd6ea): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SK_Goat_white took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.861 ms
+	Integration:            25.559 ms
+	Integration of assets:  0.006 ms
+	Thread Wait Time:       0.006 ms
+	Total Operation Time:   28.433 ms
+Unloading 579 unused Assets / (5.5 MB). Loaded Objects now: 10463.
+Memory consumption went from 0.71 GB to 0.70 GB.
+Total: 23.825500 ms (FindLiveObjects: 0.991700 ms CreateObjectMapping: 0.264700 ms MarkObjects: 21.128800 ms  DeleteObjects: 1.063400 ms)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=dce1634de5fae7c45891ff748a704eec): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '7f12c9f8afe6ef8ee69cec04f750f966') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=9aff1800b8e3ff54d85a5f106a106fa7 StaticDependenciesID=7badec21975fdc216684b5fe7fc7f3c3 
+Refreshing native plugins compatible for Editor in 2.18 ms, found 4 plugins.
+Asset Pipeline Refresh (id=6b43e14374e2c2a489f53f2ab31e885b): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
+
+SK_Goat_white took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Goat_white took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5.045 ms
+	Integration:            26.671 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.004 ms
+	Total Operation Time:   31.729 ms
+Unloading 177 unused Assets / (503.5 KB). Loaded Objects now: 11786.
+Memory consumption went from 0.71 GB to 0.71 GB.
+Total: 23.217000 ms (FindLiveObjects: 0.982800 ms CreateObjectMapping: 0.257400 ms MarkObjects: 21.369900 ms  DeleteObjects: 0.274600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=b8066cb381ba79949b1f92b755d42eec): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '80382b47e50432f59291af571a64829b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=bbd71d9458cb0b014a223a8f34aa4bb2 StaticDependenciesID=c9112fc11899053210792dff9a04000d 
+Asset Pipeline Refresh (id=60a4ec5d79ea60541bea0194961740b8): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
+
+SK_Goat_white took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Goat_white took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Sheep_cream took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Goat_dark took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Sheep_cream1 took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Sheep_cream took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SpearGuard took 20 damage. Health: 40/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SpearGuard took 20 damage. Health: 20/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SpearGuard took 20 damage. Health: 0/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5.072 ms
+	Integration:            24.849 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   29.937 ms
+Unloading 177 unused Assets / (198.2 KB). Loaded Objects now: 11784.
+Memory consumption went from 0.71 GB to 0.71 GB.
+Total: 23.530400 ms (FindLiveObjects: 1.297600 ms CreateObjectMapping: 0.323300 ms MarkObjects: 21.268100 ms  DeleteObjects: 0.273800 ms)
+
+[Licensing::Client] Successfully resolved entitlement details

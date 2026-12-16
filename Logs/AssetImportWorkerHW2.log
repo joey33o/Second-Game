@@ -706,3 +706,51 @@ Total: 9.346400 ms (FindLiveObjects: 1.325100 ms CreateObjectMapping: 0.511800 m
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.15 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7600.
+Memory consumption went from 351.0 MB to 348.1 MB.
+Total: 79.541000 ms (FindLiveObjects: 2.619200 ms CreateObjectMapping: 0.456900 ms MarkObjects: 75.395200 ms  DeleteObjects: 0.513600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.55 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7600.
+Memory consumption went from 356.5 MB to 353.5 MB.
+Total: 8.733400 ms (FindLiveObjects: 0.626100 ms CreateObjectMapping: 0.249700 ms MarkObjects: 6.809500 ms  DeleteObjects: 0.710300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.86 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7600.
+Memory consumption went from 361.9 MB to 358.9 MB.
+Total: 7.893200 ms (FindLiveObjects: 0.549400 ms CreateObjectMapping: 0.178700 ms MarkObjects: 6.277700 ms  DeleteObjects: 0.605500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.31 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7600.
+Memory consumption went from 367.3 MB to 364.4 MB.
+Total: 7.004200 ms (FindLiveObjects: 0.589800 ms CreateObjectMapping: 0.141200 ms MarkObjects: 5.578900 ms  DeleteObjects: 0.423300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
