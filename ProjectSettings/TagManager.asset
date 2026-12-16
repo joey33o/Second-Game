@@ -10,6 +10,7 @@ TagManager:
   - Blood
   - Lore-Dump
   - Door-1
+  - Animal
   layers:
   - Default
   - TransparentFX

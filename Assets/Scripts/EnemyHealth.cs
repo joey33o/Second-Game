@@ -3,11 +3,17 @@ using UnityEngine;
 public class EnemyHealth : MonoBehaviour
 {
     [SerializeField] private int maxHealth = 100;
+    [SerializeField] private GameObject bloodPrefab;
     private int currentHealth;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if (CompareTag("Animal"))
+    {
+        maxHealth = 20;
+    }
         currentHealth = maxHealth;
+         
     }
 
     // Update is called once per frame
@@ -33,7 +39,11 @@ public class EnemyHealth : MonoBehaviour
             {
                 door.SetActive(false);
             }
-
+            
+            if(CompareTag("Animal"))
+            {
+             Instantiate(bloodPrefab, transform.position, Quaternion.identity);
+            }
             Destroy(gameObject);
         }
     }

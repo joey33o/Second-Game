@@ -54,6 +54,7 @@
   <ItemGroup>
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\ScrollingUVs.cs" />
     <Compile Include="Assets\InfinityPBR - Magic Pig Games\Progress Bar\Scripts\VerticalProgressBar.cs" />
+    <Compile Include="Assets\UrsaAnimation\LOW POLY CUBIC - Goat and Sheep Pack\scripts\AnimationController.cs" />
     <Compile Include="Assets\Scripts\AxeBehavior.cs" />
     <Compile Include="Assets\Scripts\EnemyMovement.cs" />
     <Compile Include="Assets\Scripts\SpellFunctionality.cs" />

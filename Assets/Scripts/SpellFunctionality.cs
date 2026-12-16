@@ -22,7 +22,11 @@ public class SpellFunctionality : MonoBehaviour
         spells = GameObject.FindGameObjectsWithTag("Spell");
         Array.Sort(spells, (left, right) => //give some order to spells to not be random
             string.CompareOrdinal(left.name, right.name));
-
+        for (int i = 0; i < spells.Length; i++)
+        {
+            spells[i].SetActive(false); //disable all spells at the start
+        }
+        spells[0].SetActive(true); //enable the first spell in the array
         if (rightHand != null)
         {
             handRestRotation = rightHand.localRotation;
@@ -44,7 +48,9 @@ public class SpellFunctionality : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Q))
         {
+            spells[selectedSpellIndex].SetActive(false); //disable the current spell
             selectedSpellIndex = (selectedSpellIndex + 1) % spells.Length;
+            spells[selectedSpellIndex].SetActive(true); //enable the next spell in the array
         }
         
         if (Input.GetMouseButtonDown(0) && heldSpell == null)
