@@ -8,6 +8,8 @@ public class BarsFunctionality : MonoBehaviour
 
 public ProgressBar healthBar;
 public ProgressBar bloodBar;
+//to check its on the right hand to prevent spell from breaking
+[SerializeField] private Transform rightHand;
 int health = 100;
 int blood = 0;
 
@@ -38,6 +40,13 @@ public bool TrySpendBlood(int cost)
 }
 void OnTriggerEnter(Collider other){ // 
             if(other.gameObject.CompareTag("Weapon")){ //when weapon touches player lose health and update health bar
+                //looks for object with the shieldbehvior compenent attacth aka shield
+                ShieldBehavior shieldInHand = FindShieldInRightHand();
+                if (shieldInHand != null && shieldInHand.Block())
+                {
+                    Debug.Log("Attack blocked by shield!");
+                    return; // Attack was blocked, exit the method
+                }
                 health = Mathf.Max(0, health - 20); //prevent it from going negative
                 healthBar.SetProgress(health /100f);
                 if (health==0){
@@ -55,4 +64,21 @@ void OnTriggerEnter(Collider other){ //
             
         }
 
+//Checks its in the right hands, prevent spell template from breaking too
+private ShieldBehavior FindShieldInRightHand()
+{
+    if (rightHand == null)
+        return null;
+
+    foreach (ShieldBehavior candidate in GetComponentsInChildren<ShieldBehavior>())
+    {
+        if (candidate.transform == rightHand ||
+            candidate.transform.IsChildOf(rightHand))
+        {
+            return candidate;
+        }
+    }
+
+    return null;
+}
 }

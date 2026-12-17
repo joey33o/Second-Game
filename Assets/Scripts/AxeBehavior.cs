@@ -14,7 +14,7 @@ public class AxeBehavior : MonoBehaviour
     private bool swinging;
     private readonly HashSet<EnemyHealth> enemiesHit = new HashSet<EnemyHealth>();
 
-    private void Start()
+    private void Awake()
     {
         hitbox = GetComponent<Collider>();
         hitbox.enabled = false;
