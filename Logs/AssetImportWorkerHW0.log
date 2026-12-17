@@ -1,22 +1,22 @@
-[Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.6/staging' branch; Version is '6000.6.2f1 (770e33f6875c) revision 7802419'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima" at "2026-12-16T13:47:06.3494378Z"
+[Licensing::Module] Trying to connect to existing licensing client channel...
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 15892 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-16T13:47:06Z
+Date: 2026-12-16T19:10:32Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima" at "2026-12-16T19:10:32.6722127Z"
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 34104, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              3a2b19e21c2c45f1967e6f0433d66ce2
+  Session Id:              59d6d2374e12436681428d6e732a7aa8
   Correlation Id:          d6d4a04dbfd8739d59f9524b57a47ac6
-  External correlation Id: 4866371525042002524
+  External correlation Id: 4359345588485890253
   Machine Id:              ZKKM2ZeYzcrC9nKecvcZNepNPWU=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-anima" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima-notifications" at "2026-12-16T13:47:06.3881613Z"
-[Licensing::Module] Licensing Background thread has ended after 0.04s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-anima" (connect: 0.00s, validation: 0.01s, handshake: 0.12s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima-notifications" at "2026-12-16T19:10:32.7996962Z"
+[Licensing::Module] Licensing Background thread has ended after 0.13s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe
@@ -30,9 +30,9 @@ C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-58269
+50486
 -parentPid
-40588
+4100
 -analyticsCloudUserId
 anonymous
 -analyticsCloudProjectId
@@ -96,20 +96,20 @@ C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [30536]  Target information:
+Player connection [9916]  Target information:
 
-Player connection [30536]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2193154680 [EditorId] 2193154680 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [9916]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2293349910 [EditorId] 2293349910 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30536]  * "[IP] 172.18.240.1 [Port] 0 [Flags] 2 [Guid] 2193154680 [EditorId] 2193154680 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [9916]  * "[IP] 172.18.240.1 [Port] 0 [Flags] 2 [Guid] 2293349910 [EditorId] 2293349910 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30536]  * "[IP] 192.168.191.1 [Port] 0 [Flags] 2 [Guid] 2193154680 [EditorId] 2193154680 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [9916]  * "[IP] 192.168.191.1 [Port] 0 [Flags] 2 [Guid] 2293349910 [EditorId] 2293349910 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30536]  * "[IP] 192.168.62.1 [Port] 0 [Flags] 2 [Guid] 2193154680 [EditorId] 2193154680 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [9916]  * "[IP] 192.168.62.1 [Port] 0 [Flags] 2 [Guid] 2293349910 [EditorId] 2293349910 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30536]  * "[IP] 192.168.1.161 [Port] 0 [Flags] 2 [Guid] 2193154680 [EditorId] 2193154680 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [9916]  * "[IP] 192.168.1.161 [Port] 0 [Flags] 2 [Guid] 2293349910 [EditorId] 2293349910 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30536] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [30536] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [9916] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [9916] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 10
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -134,7 +134,7 @@ Active build profile path: `Assets/Settings/Build Profiles/Web.asset`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `m_BuildTarget`, value `20`
 Got setting from build profile YAML, name `m_Subtarget`, value `0`
-Refreshing native plugins compatible for Editor in 3.46 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 6.91 ms, found 4 plugins.
 Initialize engine version: 6000.6.2f1 (770e33f6875c)
 [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Resources/UnitySubsystems
@@ -422,18 +422,21 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56128
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56176
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002916 seconds.
+Registered in 0.006936 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -576,23 +579,24 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.717 seconds
-Domain Reload Profiling: 1396ms
-	BeginReloadAssembly (231ms)
-	RebuildCommonClasses (5ms)
-	RebuildNativeTypeToScriptingClass (16ms)
-	initialDomainReloadingComplete (89ms)
-	LoadAllAssembliesAndSetupDomain (338ms)
-		LoadAssemblies (226ms)
-		TypeCache.Refresh (220ms)
-			TypeCache.ScanAssembly (206ms)
+- Finished resetting the current domain, in  0.991 seconds
+Domain Reload Profiling: 2081ms
+	BeginReloadAssembly (277ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (153ms)
+	LoadAllAssembliesAndSetupDomain (619ms)
+		LoadAssemblies (268ms)
+		TypeCache.Refresh (419ms)
+			TypeCache.ScanAssembly (387ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (718ms)
+	FinalizeReload (994ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (106ms)
-			ProcessInitializeOnLoadAttributes (111ms)
-			ProcessInitializeOnLoadMethodAttributes (421ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (246ms)
+			ProcessInitializeOnLoadAttributes (227ms)
+			ProcessInitializeOnLoadMethodAttributes (360ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -608,7 +612,7 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Begin MonoManager ReloadAssembly
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 3.65 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 6.62 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -619,598 +623,177 @@ Native extension for WebGL target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.778 seconds
-Domain Reload Profiling: 1913ms
-	BeginReloadAssembly (281ms)
-		DisableScriptedObjects (45ms)
-		CreateAndSetChildDomain (34ms)
-	RebuildCommonClasses (8ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (80ms)
-	LoadAllAssembliesAndSetupDomain (747ms)
-		LoadAssemblies (444ms)
-		TypeCache.Refresh (167ms)
-			TypeCache.ScanAssembly (152ms)
-		AnalyzeDomain (74ms)
-			BuildScriptInfoCaches (67ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (779ms)
+- Finished resetting the current domain, in  1.505 seconds
+Domain Reload Profiling: 3758ms
+	BeginReloadAssembly (542ms)
+		DisableScriptedObjects (43ms)
+		CreateAndSetChildDomain (80ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (144ms)
+	LoadAllAssembliesAndSetupDomain (1512ms)
+		LoadAssemblies (910ms)
+		TypeCache.Refresh (348ms)
+			TypeCache.ScanAssembly (317ms)
+		AnalyzeDomain (173ms)
+			BuildScriptInfoCaches (160ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1506ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (112ms)
-			ProcessInitializeOnLoadAttributes (322ms)
-			ProcessInitializeOnLoadMethodAttributes (57ms)
-			AfterProcessingInitializeOnLoad (8ms)
-		AwakeInstancesAfterBackupRestoration (19ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (226ms)
+			ProcessInitializeOnLoadAttributes (578ms)
+			ProcessInitializeOnLoadMethodAttributes (103ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (45ms)
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 3.62 ms, found 4 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 4.78 ms, found 4 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6599 unused Assets / (9.9 MB). Loaded Objects now: 7548.
-Memory consumption went from 335.4 MB to 325.5 MB.
-Total: 7.726500 ms (FindLiveObjects: 0.709800 ms CreateObjectMapping: 0.295900 ms MarkObjects: 4.578100 ms  DeleteObjects: 1.852800 ms)
+Unloading 6599 unused Assets / (6.5 MB). Loaded Objects now: 7549.
+Memory consumption went from 336.3 MB to 329.7 MB.
+Total: 14.184800 ms (FindLiveObjects: 1.405200 ms CreateObjectMapping: 0.463900 ms MarkObjects: 9.393800 ms  DeleteObjects: 2.486000 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.18 ms, found 4 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 7548.
-Memory consumption went from 328.4 MB to 325.4 MB.
-Total: 5.383800 ms (FindLiveObjects: 0.392900 ms CreateObjectMapping: 0.114500 ms MarkObjects: 4.214000 ms  DeleteObjects: 0.363500 ms)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 7549.
+Memory consumption went from 329.2 MB to 326.2 MB.
+Total: 12.533600 ms (FindLiveObjects: 0.829200 ms CreateObjectMapping: 0.290400 ms MarkObjects: 10.477500 ms  DeleteObjects: 0.481600 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.4012844Z
-  Time since last request: 76618.9583408000035 seconds.
-  importAddress: GUID: 4eb57f29cdf0989439289321998330c9 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP/FarmAnimals.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4eb57f29cdf0989439289321998330c9 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP/FarmAnimals.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4eb57f29cdf0989439289321998330c9' -> (Import Result ID: '2ec1928432db785dec281de83691d272') in 0.127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3a5f4a0d5295e84f95014df720962f0 DependenciesID=bf36279239911ece18d195ff4bddd91c StaticDependenciesID=bf116bdb481e862f92d6067e5ed60ff7 
+  Time of request: 2026-12-16T19:12:11.4373566Z
+  Time since last request: 96114.64793740000459 seconds.
+  importAddress: GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 73f629ec952d890449d459e383315bf3' -> (Import Result ID: 'b3814a090a51d14e32a9e44cf36df25e') in 0.138 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8163385098985cb52fd39bc19c3bccee DependenciesID=019d81039415c1945c2ac1f3ea97ff60 StaticDependenciesID=34cfbd319607a081380a70a67170ceef 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.22 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7551.
+Memory consumption went from 337.6 MB to 334.6 MB.
+Total: 14.024800 ms (FindLiveObjects: 0.739800 ms CreateObjectMapping: 0.511800 ms MarkObjects: 11.653800 ms  DeleteObjects: 0.642800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.5550668Z
-  Time since last request: 0.0118839 seconds.
-  importAddress: GUID: aa85b9ee9f802e2429561d9dfb771c4d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/scripts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: aa85b9ee9f802e2429561d9dfb771c4d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/scripts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: aa85b9ee9f802e2429561d9dfb771c4d' -> (Import Result ID: 'e002c089e7c93506f18302b15cb9048f') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce57248b63fbfd67aaaaa41aa4be1d9f DependenciesID=a09eac4dc8f58dc54e4a86143571f4ff StaticDependenciesID=02d0fccb2858e81d47e73e7499c3b632 
+  Time of request: 2026-12-16T19:13:46.1643693Z
+  Time since last request: 94.5742671 seconds.
+  importAddress: GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 73f629ec952d890449d459e383315bf3' -> (Import Result ID: 'dfb1e95b45043cd9a0423c3c62ae1b11') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=794e5eb0e2a1d942b2cb2dce5ae2b65e DependenciesID=d94f7bb9269d6512321fa4298aa77aa1 StaticDependenciesID=f5c4a6ea1f19c8d6a6e8118810383415 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.52 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7551.
+Memory consumption went from 341.5 MB to 338.5 MB.
+Total: 9.842100 ms (FindLiveObjects: 0.698500 ms CreateObjectMapping: 0.215500 ms MarkObjects: 7.986000 ms  DeleteObjects: 0.499800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.73 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7551.
+Memory consumption went from 347.1 MB to 344.2 MB.
+Total: 13.607200 ms (FindLiveObjects: 0.700500 ms CreateObjectMapping: 0.209300 ms MarkObjects: 11.219000 ms  DeleteObjects: 0.889600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:21:44.8622091Z
+  Time since last request: 478.6485103 seconds.
+  importAddress: GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 73f629ec952d890449d459e383315bf3' -> (Import Result ID: '7f1366adab4b623e3daf5582e3307252') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7915d5e3b5c44e60fef5689401ebcd10 DependenciesID=3bc35be12f9e94b4425fb1a0907f5847 StaticDependenciesID=2b0c54c422241a5a92fd51f9204fe9ca 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.5860579Z
-  Time since last request: 0.0013268 seconds.
-  importAddress: GUID: 4f9eebc977b93d641a58f15164948196 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4f9eebc977b93d641a58f15164948196 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4f9eebc977b93d641a58f15164948196' -> (Import Result ID: '3d227fd582fb7525b5be02616707c658') in 0.112 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4d674d1efaa18b98865614c3c7c6377 DependenciesID=46432fd744fb581d9c5d8fd46500f82f StaticDependenciesID=e22cf423b14c2d8e91b8a58273638e67 
+  Time of request: 2026-12-16T19:22:45.9287859Z
+  Time since last request: 61.0222469 seconds.
+  importAddress: GUID: 5cb94a5cd1e293444b4dca2decc22039 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Stairs_Wood.prefab - Importer: PreviewImporter
+Importing 'GUID: 5cb94a5cd1e293444b4dca2decc22039 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Stairs_Wood.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5cb94a5cd1e293444b4dca2decc22039' -> (Import Result ID: 'e79d1209d8f49bbb0dc45d6d099c3b6b') in 0.944 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1843d832f94bde39bfd7256eef293015 DependenciesID=71fd504be6d6e994cc4ec660360a4a3d StaticDependenciesID=5409d1df0ec65e879f93b2e6f3823dec 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 255
+Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.7102957Z
-  Time since last request: 0.0001897 seconds.
-  importAddress: GUID: 5cd23cf3de9c5fe4c96eb62848e713ff - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 5cd23cf3de9c5fe4c96eb62848e713ff - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 5cd23cf3de9c5fe4c96eb62848e713ff' -> (Import Result ID: '80e9f44c78cfb87ffe7fd2cbb31c44f1') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0841d7503f5f16a41dcff028a32ebc1 DependenciesID=603c28445578cab36d902c0014c05ca5 StaticDependenciesID=60898ab504a3b7273a6db9f16fbc1e16 
+  Time of request: 2026-12-16T19:22:46.9185077Z
+  Time since last request: 0.0000555 seconds.
+  importAddress: GUID: 31b4365eb1b58bd4d907ec083ab41cd0 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Railing_Staircase_Left.prefab - Importer: PreviewImporter
+Importing 'GUID: 31b4365eb1b58bd4d907ec083ab41cd0 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Railing_Staircase_Left.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 31b4365eb1b58bd4d907ec083ab41cd0' -> (Import Result ID: '21c0d13175efe21cb2f9cc25998adc5a') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13b2f3b3b5df4d28655dcc7200cea699 DependenciesID=999cc5ed18dac43ab96de5264dc5dc34 StaticDependenciesID=ff5c668ad880b3a8809a2ce01f424036 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.7310596Z
-  Time since last request: 0.0016937 seconds.
-  importAddress: GUID: 7120212368df17b4e9cae9947a5b26de - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Turn_90_R_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7120212368df17b4e9cae9947a5b26de - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Turn_90_R_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7120212368df17b4e9cae9947a5b26de' -> (Import Result ID: '3e5cf7742442d9a2abfd89756c7c51b2') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5e0169b86773b271e70aca3e819c6c52 DependenciesID=e573fec0e9c36ffc402773e2a0cade87 StaticDependenciesID=1af9586e5f4c828ae8a24931d53ea8ae 
+  Time of request: 2026-12-16T19:22:46.9639504Z
+  Time since last request: 0.0018106 seconds.
+  importAddress: GUID: 4a7467acdad91c6469f10e58193aa78e - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Battlement_Corner.prefab - Importer: PreviewImporter
+Importing 'GUID: 4a7467acdad91c6469f10e58193aa78e - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Battlement_Corner.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4a7467acdad91c6469f10e58193aa78e' -> (Import Result ID: '5628ce9134eba8ea6dbf9d2ecc5443ae') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff52a0eeb5c4b7e215b6b182e9220e9c DependenciesID=c4d8619843896890feb2ecf9b01b9199 StaticDependenciesID=46895de5f2d3feef0f2526beebee5140 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
+Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.7769473Z
-  Time since last request: 0.0006383 seconds.
-  importAddress: GUID: 57faa93c78c612941bc501835a1e9a92 - Path: Assets/UrsaAnimation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 57faa93c78c612941bc501835a1e9a92 - Path: Assets/UrsaAnimation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 57faa93c78c612941bc501835a1e9a92' -> (Import Result ID: 'e870f4154b4754066affcccede282195') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30737fbb64eec3f7c1d3b7b6f4c56fbc DependenciesID=dcffda1c9f17dc383c4fb1ef1796abe0 StaticDependenciesID=6cd35f19b0984e24a4274e355e6eacd3 
+  Time of request: 2026-12-16T19:22:47.0136485Z
+  Time since last request: 0.0006914 seconds.
+  importAddress: GUID: d60322c1d4c264c45bfa120c8d5eb8cf - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Wood_StairTop_Z_Full.prefab - Importer: PreviewImporter
+Importing 'GUID: d60322c1d4c264c45bfa120c8d5eb8cf - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Wood_StairTop_Z_Full.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d60322c1d4c264c45bfa120c8d5eb8cf' -> (Import Result ID: '450c836c5af583089a6e698d2ef0502d') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48d294223518189e12aec73aa0f1ba4c DependenciesID=45c7873c113dbe802ed5b13e4872a4c6 StaticDependenciesID=5eb39806286beaa91525f3910b2e9afe 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.7939668Z
-  Time since last request: 0.001589 seconds.
-  importAddress: GUID: 62465f0c0ce6b8d41afb089a7ef04c75 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Texture/AnimalFarmTexture.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 62465f0c0ce6b8d41afb089a7ef04c75 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Texture/AnimalFarmTexture.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 62465f0c0ce6b8d41afb089a7ef04c75' -> (Import Result ID: '02c4949b7758ab8f4787d3eeda0ebcfd') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc33ce00da0a630d8b9236a0696fdf0d DependenciesID=ccb7510b20f321bd45d07b847650643f StaticDependenciesID=1213e4f6e085249d432419359f5b496a 
+  Time of request: 2026-12-16T19:22:47.0721289Z
+  Time since last request: 0.0019921 seconds.
+  importAddress: GUID: 1dd556cd7cb83ad4c836d52412c0484f - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Wood_MurderHole.prefab - Importer: PreviewImporter
+Importing 'GUID: 1dd556cd7cb83ad4c836d52412c0484f - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Wood_MurderHole.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1dd556cd7cb83ad4c836d52412c0484f' -> (Import Result ID: 'fa1a699b3928f3dac7783f46978de2cd') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78d8745cb4606e9a95002bfcd6581725 DependenciesID=08c3a012f745195697f116fec28bf9e4 StaticDependenciesID=80ad272a9b4e27f69bd0097f86f12b85 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.8444951Z
-  Time since last request: 0.0011125 seconds.
-  importAddress: GUID: 831240f18fe8d9a488c354036ca5f045 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Hit_Reaction.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 831240f18fe8d9a488c354036ca5f045 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Hit_Reaction.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 831240f18fe8d9a488c354036ca5f045' -> (Import Result ID: '4ce1a5ca377e98806193ae4e30c6c027') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bdf35352a8219a818bb231a6379560b DependenciesID=2f203eb70a755962549d8d9c9f393b2b StaticDependenciesID=006c3ac42ab1ce7ca78d89b09f0c2d66 
+  Time of request: 2026-12-16T19:22:47.1256504Z
+  Time since last request: 0.0022561 seconds.
+  importAddress: GUID: e982a6e006c30ae429fdd4b70aef3ff3 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Wood_StairTop_X_Full.prefab - Importer: PreviewImporter
+Importing 'GUID: e982a6e006c30ae429fdd4b70aef3ff3 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Wood_StairTop_X_Full.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e982a6e006c30ae429fdd4b70aef3ff3' -> (Import Result ID: '953c8e9ddc173aba1d82dfadf53ffa3a') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf7de8cd0cdcc4b15839c968c9a95706 DependenciesID=14de8706df875f06db29a99fffd5d1f6 StaticDependenciesID=2c6992c9bd8c898084a3790f87aba0a3 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
+Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-16T13:47:14.8640281Z
-  Time since last request: 0.0011585 seconds.
-  importAddress: GUID: 8a197b663e1790e41a48e0defe752fd5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard/Terrain Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8a197b663e1790e41a48e0defe752fd5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard/Terrain Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8a197b663e1790e41a48e0defe752fd5' -> (Import Result ID: '9f80495f4fd6ec5ba5253b11887a618b') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=212c19432bdde2ee5d2410cf75c76108 DependenciesID=5e8f0c00c31dad831d51212f7611cb12 StaticDependenciesID=9bf46fb02d270636f1ee97846bb8eb4d 
+  Time of request: 2026-12-16T19:22:47.1765562Z
+  Time since last request: 0.0029503 seconds.
+  importAddress: GUID: a438d9e8aff1975499788ab74e7181b6 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Battlement_Normal.prefab - Importer: PreviewImporter
+Importing 'GUID: a438d9e8aff1975499788ab74e7181b6 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Battlement_Normal.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a438d9e8aff1975499788ab74e7181b6' -> (Import Result ID: '12201664c817a5d211e44fd136eec04d') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f8b8fa13ee5514fde5ec2eecf92ae8e DependenciesID=49c2077182f4f76d797bf47ad5f18e88 StaticDependenciesID=6a35a64a94d732b0e5934fa07445ea38 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:14.9138016Z
-  Time since last request: 0.0012614 seconds.
-  importAddress: GUID: 2195d9e1ab5c3f54a84283a7ece93ab5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Attack01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 2195d9e1ab5c3f54a84283a7ece93ab5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Attack01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 2195d9e1ab5c3f54a84283a7ece93ab5' -> (Import Result ID: '72cfc5e22e8593d57a8b879808567f2f') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7d7fdd44efff9344f68e21ea7d7006e DependenciesID=59cc0779f4d3a2598ea5bdbdd95d8ca5 StaticDependenciesID=5907d0fdc77d5447df74c9a8220e3fbb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:14.953786Z
-  Time since last request: 0.0010005 seconds.
-  importAddress: GUID: 488c03491053eaf4a80e80ffa94eba16 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Run_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 488c03491053eaf4a80e80ffa94eba16 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Run_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 488c03491053eaf4a80e80ffa94eba16' -> (Import Result ID: 'bd2e696f4817569eb20c833ea20714a4') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=450e05733d1c17a0200bd9ef68b0c3a0 DependenciesID=182b95fba052228844ccbd849e76b620 StaticDependenciesID=1c2a977dbd44e26d60d9b4a146aa876b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 78
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:14.976466Z
-  Time since last request: 0.001785 seconds.
-  importAddress: GUID: 0322c9b0c4f4d93418d648ec9405b63d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_cream.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0322c9b0c4f4d93418d648ec9405b63d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_cream.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0322c9b0c4f4d93418d648ec9405b63d' -> (Import Result ID: '77a81f7b52db503739538341aae4654f') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=527ca553b7af40f4256620e245960588 DependenciesID=74b54f6443066d23a339843e160c0907 StaticDependenciesID=31f9c4432c6532ec5f64b6ccb0f53261 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 211
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.022198Z
-  Time since last request: 0.000027 seconds.
-  importAddress: GUID: 3889ba245243e0a46853f93f93136ebc - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3889ba245243e0a46853f93f93136ebc - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3889ba245243e0a46853f93f93136ebc' -> (Import Result ID: '63788f39b4faed0e4b2c56b7e8b90388') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=301cb5ad8a24c370a9fcd6d3d7ba287d DependenciesID=0da528923f923baec19838c62445fa18 StaticDependenciesID=94df3a6f4e7169f8bacb5f0a5ff0d5c1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.0413355Z
-  Time since last request: 0.0008789 seconds.
-  importAddress: GUID: 843a7482b6a5cae469e1a1ccc551eaca - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Documentation/LOW POLY CUBE Goat and Sheep Pack .pdf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 843a7482b6a5cae469e1a1ccc551eaca - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Documentation/LOW POLY CUBE Goat and Sheep Pack .pdf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 843a7482b6a5cae469e1a1ccc551eaca' -> (Import Result ID: 'e53d70a7e6cc66431415ca983d1779fb') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21f8ebf587d0854fbba270f2ccb764c0 DependenciesID=b3101f8db18ea69f5ad2020a27d8576a StaticDependenciesID=595bb9e6d2704129c622a6c2146e5770 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.0640925Z
-  Time since last request: 0.0009523 seconds.
-  importAddress: GUID: d4d6ee78313566d4fb5c9a6ce2e66e80 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_cream.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d4d6ee78313566d4fb5c9a6ce2e66e80 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_cream.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d4d6ee78313566d4fb5c9a6ce2e66e80' -> (Import Result ID: '39b7bd8c922206f8212a20822eb6248d') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=217e4a477c5ef578f5ad027918cd7d3d DependenciesID=d6ca49bf0770924b8d7a01f40f49cfff StaticDependenciesID=0b59dadc32c1cc436ee905cd5134a5c9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 211
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.1146926Z
-  Time since last request: 0.000026 seconds.
-  importAddress: GUID: 1f8729ffe5e3ebb45b5c6b50bc6a2cec - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1f8729ffe5e3ebb45b5c6b50bc6a2cec - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1f8729ffe5e3ebb45b5c6b50bc6a2cec' -> (Import Result ID: '9d5710949821ecc46dbc9a82c824717f') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01e18b573dc5b08bb5c285a92f3a5695 DependenciesID=dcb22d2d938cf9dae8799f1facbacdf2 StaticDependenciesID=c8fd77132547d89debc4a09ec1aa1671 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 255
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.1689748Z
-  Time since last request: 0.0000269 seconds.
-  importAddress: GUID: a107f71b05219ec4285cf365949b7c0d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/HDRP_AnimalsSampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a107f71b05219ec4285cf365949b7c0d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/HDRP_AnimalsSampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a107f71b05219ec4285cf365949b7c0d' -> (Import Result ID: '2d6c963d52d754ba86e6dc466410ee2c') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=013a6ed35cd5b6089de129cab858ef75 DependenciesID=1ddddeb4e4fea24493704bb1dca55ba5 StaticDependenciesID=c061b8a8f0ba95e7737c019f029c601a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.1989821Z
-  Time since last request: 0.0013626 seconds.
-  importAddress: GUID: f5c8b6dc56a8e634a8f2a0cfbee2941d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f5c8b6dc56a8e634a8f2a0cfbee2941d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f5c8b6dc56a8e634a8f2a0cfbee2941d' -> (Import Result ID: '46f72ec466981995e84876f4f3023f5c') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16b04cfab7f2b466c5a4c77e2c0d4598 DependenciesID=ff72eee1945d47de906c4df8a6d2bcad StaticDependenciesID=f7a0eb82d8307ef438d5e67b6adee954 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 255
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.2451313Z
-  Time since last request: 0.0000262 seconds.
-  importAddress: GUID: 132af50868257144abba51e33ec101d5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/AnimControllers - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 132af50868257144abba51e33ec101d5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/AnimControllers - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 132af50868257144abba51e33ec101d5' -> (Import Result ID: '54713a78bd0c28f91f6cfaf11372ab45') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d3d5354142708253378c9e9dd11e004 DependenciesID=73e7469b2d032cc06c0b6ecc5d14dad1 StaticDependenciesID=3f471aebd9f518d59921b2b8c6dca01e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.2655353Z
-  Time since last request: 0.0012669 seconds.
-  importAddress: GUID: 8177852d00ab54349a32bc2c64b92982 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8177852d00ab54349a32bc2c64b92982 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8177852d00ab54349a32bc2c64b92982' -> (Import Result ID: 'bf0a34d14fd55baf3d9288de3b083758') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62f28398d16c2365c31c823344844cbc DependenciesID=f332d7bc8b16bcf4d8897ac87f7f6679 StaticDependenciesID=a554fe65865f15c67cd803e04f0b2908 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.2828004Z
-  Time since last request: 0.0010058 seconds.
-  importAddress: GUID: 75d8250dcd76b5c4585ac0f6e52b941a - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Death.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 75d8250dcd76b5c4585ac0f6e52b941a - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Death.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 75d8250dcd76b5c4585ac0f6e52b941a' -> (Import Result ID: 'a47ae809778e82edd47aea85ebf8a2bc') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e002ce78d805de33840a999ba9c571c1 DependenciesID=80208b520aea582b5022243ec6e5d6bb StaticDependenciesID=5e119cbe0a9640bca5eb2ba5a48a527e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.3062102Z
-  Time since last request: 0.0011507 seconds.
-  importAddress: GUID: 89340c34cb7cd124883d3f31b9835bfd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 89340c34cb7cd124883d3f31b9835bfd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 89340c34cb7cd124883d3f31b9835bfd' -> (Import Result ID: '955aaf53818dfa9aed4b7199623bd421') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82c605d4ca798b719f2c9fb334706488 DependenciesID=a82e025cea5ef1fae96005b47ee5ab86 StaticDependenciesID=359d9824a811e4ac4fed342c53ca7dca 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 211
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.3488102Z
-  Time since last request: 0.0000176 seconds.
-  importAddress: GUID: 8e81865652933154d883c8ae3d09a28e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP/Terrain Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8e81865652933154d883c8ae3d09a28e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP/Terrain Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8e81865652933154d883c8ae3d09a28e' -> (Import Result ID: 'bebd1cdcbfac8352333c7a0e99346d7a') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b145beb250f6cafd0e6860bfba1c278 DependenciesID=fbee0493586d65020486d345a63ef53d StaticDependenciesID=e6ec8458e9517f01bc3c283f0960f9f7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.3868115Z
-  Time since last request: 0.0009426 seconds.
-  importAddress: GUID: 766174185b42e074c8ee60be3a2feccd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Trot_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 766174185b42e074c8ee60be3a2feccd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Trot_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 766174185b42e074c8ee60be3a2feccd' -> (Import Result ID: '9902bd2a76c7ce53fe06d7483e055c6b') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e515257a18aa817a429df92a960968f1 DependenciesID=d1ddb9998dcd8c11adab5287fefd89e5 StaticDependenciesID=0672bec1d77ac49eb34873e53ae351f0 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.411093Z
-  Time since last request: 0.0009001 seconds.
-  importAddress: GUID: a81fc2a688b4d0041adb5dded692c30a - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a81fc2a688b4d0041adb5dded692c30a - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a81fc2a688b4d0041adb5dded692c30a' -> (Import Result ID: '8bf8040af9a80eeb096290095d5189ca') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13cac49b52f026c31000cb53d145f5c9 DependenciesID=7a68e4fcadfe07f0db7c5460e78f9c28 StaticDependenciesID=33a2669c2561a4765800780254a29ca4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.4254095Z
-  Time since last request: 0.0009152 seconds.
-  importAddress: GUID: 7ac0f4727b8b02d4b8fd471d4dc47304 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7ac0f4727b8b02d4b8fd471d4dc47304 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7ac0f4727b8b02d4b8fd471d4dc47304' -> (Import Result ID: '258b7170bc841eed1f0689eab5d3c5ae') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14d44aea5ddf106030fa9873b911d74e DependenciesID=4e779f71c7924c734527b4e05e8494f6 StaticDependenciesID=7463959fc04ec1a1a8380f2de59e1fcf 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 211
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.4966616Z
-  Time since last request: 0.0000494 seconds.
-  importAddress: GUID: dc647f23abfab5f4194f7af522daeae0 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/Terrain.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: dc647f23abfab5f4194f7af522daeae0 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/Terrain.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: dc647f23abfab5f4194f7af522daeae0' -> (Import Result ID: '06c0c175d474c3ae69b611ffd4a3e476') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7382b0c530626a3f93171e9641094cd5 DependenciesID=9b3bf04731d67acc9f8cace329d9d1a1 StaticDependenciesID=1758d2089b523c2c30ff11ae483927c5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 8
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.5822056Z
-  Time since last request: 0.0020336 seconds.
-  importAddress: GUID: a52ce8bbc2bad69488c22d5dac6ae565 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Run_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a52ce8bbc2bad69488c22d5dac6ae565 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Run_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a52ce8bbc2bad69488c22d5dac6ae565' -> (Import Result ID: '6a7f4ff78d361fe637de8470edbed3c9') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=020544f84fb9353eac1d1b88772a887a DependenciesID=523458c0eda8d875de9b9d7801847ede StaticDependenciesID=910de2a3f0785895e79aaf106e14706b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.6159428Z
-  Time since last request: 0.000671 seconds.
-  importAddress: GUID: c36cdfacfaab1584c887c605bc8e7b2f - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c36cdfacfaab1584c887c605bc8e7b2f - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c36cdfacfaab1584c887c605bc8e7b2f' -> (Import Result ID: 'dc9e690ade8fb0bec536213efd99e894') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f10c7d859afbf700cce78c5fe892a61 DependenciesID=a646640222e28cab65eee8553ccad408 StaticDependenciesID=b83f6b14340eac03428b3712c4beba6d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 211
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.6766266Z
-  Time since last request: 0.0005368 seconds.
-  importAddress: GUID: 3e89f59f6f209494882f484ccfa4ab63 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Turn_90_L_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3e89f59f6f209494882f484ccfa4ab63 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Turn_90_L_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3e89f59f6f209494882f484ccfa4ab63' -> (Import Result ID: '6a8dcbec88265494247167db8a0ee2a0') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f514b27c1878ccea219291379dc77cf DependenciesID=d771c83c5151818e90d734c7636a1435 StaticDependenciesID=75fa62eddb10f5e7d5eca47a30a501cd 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.7048665Z
-  Time since last request: 0.0008974 seconds.
-  importAddress: GUID: d681849af56b3394bb275ff7f9c69313 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Shuffle_R.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d681849af56b3394bb275ff7f9c69313 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Shuffle_R.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d681849af56b3394bb275ff7f9c69313' -> (Import Result ID: 'bfe31bcc0d3eece9159284bdd6af6a6f') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29fae8c6a9b888edb3786af5fb4c8952 DependenciesID=ba3caf7f1a3141ebf01fbf5f66e12729 StaticDependenciesID=f1905977243dfa5b348aad291a06f5c2 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.7432821Z
-  Time since last request: 0.0009085 seconds.
-  importAddress: GUID: 3ab0e21c33b0ce843a633314801aa277 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3ab0e21c33b0ce843a633314801aa277 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3ab0e21c33b0ce843a633314801aa277' -> (Import Result ID: '34c1c83a9740b4c79afcc5999662a5e3') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a23eb55e4ca7647760c6e4fd80907bc6 DependenciesID=d3633e8e66e78317ca320acc8c27188e StaticDependenciesID=fc59ffaa5a32ac2a6be13f88b69d0b25 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.7628416Z
-  Time since last request: 0.0019785 seconds.
-  importAddress: GUID: b3ea17671cc3d9b44a6b6fc1f80bc532 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b3ea17671cc3d9b44a6b6fc1f80bc532 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b3ea17671cc3d9b44a6b6fc1f80bc532' -> (Import Result ID: 'c2b64dc8c46f418ef2cf30933125ffa3') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=732cc2be8d10a91027809dda1f31a9ee DependenciesID=5e45d5385632980a382a7b7a682260e5 StaticDependenciesID=0e1b6d582ac76e16a14353e1ee2406d9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.790551Z
-  Time since last request: 0.0028565 seconds.
-  importAddress: GUID: d77baf7a885e5ba468c61b2c23c81842 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d77baf7a885e5ba468c61b2c23c81842 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d77baf7a885e5ba468c61b2c23c81842' -> (Import Result ID: 'de75f53a275b5528277e40d74edec0ac') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=38baab3c46104335e91bcbf062975308 DependenciesID=258306b697c00f192b810785ef77a22b StaticDependenciesID=5c3cea5d6825dbcc720e1a7cb181eecb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.8158154Z
-  Time since last request: 0.0016846 seconds.
-  importAddress: GUID: e7372f65b12825f45a4f3f20772bfef0 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e7372f65b12825f45a4f3f20772bfef0 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e7372f65b12825f45a4f3f20772bfef0' -> (Import Result ID: 'be1eb5513db65a49152509763e802609') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=266abab0c0c2232ef2f5a6c9ff741372 DependenciesID=07eedcff68c6c334b25c11568b9d54be StaticDependenciesID=920d02e7bc908fe48b3ff596f24108b0 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.836012Z
-  Time since last request: 0.0015851 seconds.
-  importAddress: GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'a3fe3e5594893efeb8a50f20fac6593d') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c0d81cfc734e10fcb9e954ac4e4cff2 DependenciesID=65c1c4a5c63ccf8936834cd0b67b91c4 StaticDependenciesID=5a574090325221714944fb87717c12eb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.8675751Z
-  Time since last request: 0.0020225 seconds.
-  importAddress: GUID: 7e5010bff315c6e4c8a413f69e3d6458 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/scripts/AnimationController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7e5010bff315c6e4c8a413f69e3d6458 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/scripts/AnimationController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7e5010bff315c6e4c8a413f69e3d6458' -> (Import Result ID: '86ab86baf9a2e9d91a826a3530c088b0') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04b725c6331dc2c43f9647569850b5ab DependenciesID=a24310413f780a2533f8640e1b5af4c0 StaticDependenciesID=38bf2af0d8f00f564b7c5114ba7a4073 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.8966291Z
-  Time since last request: 0.001798 seconds.
-  importAddress: GUID: 687eef2afe919234cb876851176975eb - Path: Assets/Scripts/EnemyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 687eef2afe919234cb876851176975eb - Path: Assets/Scripts/EnemyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 687eef2afe919234cb876851176975eb' -> (Import Result ID: 'd9896eed947106d9287f6245469962ee') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ffbb7854d9a18724a7cca05c6122e05 DependenciesID=2d8918e5ef4c30707faa32b67d96af41 StaticDependenciesID=d43bf140cfbc13b2a427401c1b3911a1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.9215316Z
-  Time since last request: 0.0010176 seconds.
-  importAddress: GUID: c81ff0882f483e64885b11ca9bcdd1c2 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Stand_to_Sit.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c81ff0882f483e64885b11ca9bcdd1c2 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Stand_to_Sit.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c81ff0882f483e64885b11ca9bcdd1c2' -> (Import Result ID: '8677ee7134dd1164dfad7def65986b48') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=654a18e52aafc6f7edda90103b1d5b50 DependenciesID=eb6eb4d2e1becd8f9d253d56df887598 StaticDependenciesID=6f543f791f7547599d6db83ebe018799 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.9502192Z
-  Time since last request: 0.0005469 seconds.
-  importAddress: GUID: 16b4f3c93da49f34ca1b7ec12c187c67 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Walk_Backwards.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 16b4f3c93da49f34ca1b7ec12c187c67 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Walk_Backwards.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 16b4f3c93da49f34ca1b7ec12c187c67' -> (Import Result ID: 'a9cab57840bbf7012570d1ab7218f0a2') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e362e6853e32852485e247b5da513f90 DependenciesID=9062d57a1fb46e43ed1d189d0d7e02e1 StaticDependenciesID=a6f10e5d871fa07e2933d8b7ef22f0c9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:15.9791003Z
-  Time since last request: 0.0008482 seconds.
-  importAddress: GUID: 01049c768abe718419b85597b661418b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 01049c768abe718419b85597b661418b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 01049c768abe718419b85597b661418b' -> (Import Result ID: '445271113d4767ac56a802e368c11d10') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc8eba40096946ac59165708ac30e737 DependenciesID=2c5b4e55fc781c76a4827bb6c24854ab StaticDependenciesID=b1467c90ef8385c34abf1bed630c2455 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.0013372Z
-  Time since last request: 0.0013062 seconds.
-  importAddress: GUID: 230084b44a05ee949a64aa7586742d4b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh/Goat&Sheep - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 230084b44a05ee949a64aa7586742d4b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh/Goat&Sheep - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 230084b44a05ee949a64aa7586742d4b' -> (Import Result ID: '5a0e460e522d7e9e6fd3d720c080d269') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2df8fb7be1fe1842207a27d6c0feb376 DependenciesID=57bac089a8fdfd02b9969eed4951a816 StaticDependenciesID=abfee9dbf3b0500c31abaef6c0c3cfc5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.0231861Z
-  Time since last request: 0.001252 seconds.
-  importAddress: GUID: 81a6c471c16a72e449db911b680aa2dd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard/FarmAnimals.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 81a6c471c16a72e449db911b680aa2dd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard/FarmAnimals.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 81a6c471c16a72e449db911b680aa2dd' -> (Import Result ID: 'f44e4c305ff80242b2b153958af22f51') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=649bcb5cb991ce44ed07a189c648c65b DependenciesID=d0b8888982ef10c25d75ff91168792e9 StaticDependenciesID=e81ec4473726c6e3531661dc43557890 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.0575333Z
-  Time since last request: 0.0022972 seconds.
-  importAddress: GUID: 1e9b727ac31618b44870970470ffe290 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/Additive - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1e9b727ac31618b44870970470ffe290 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/Additive - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1e9b727ac31618b44870970470ffe290' -> (Import Result ID: '0b40746a07734fb780a07a6a5d862b93') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=956f162ac41756a30305b78e4e2e4c52 DependenciesID=b96bd25b37d0d043f8aa90bc40c4580e StaticDependenciesID=33cb95e4fc2ba97140c12978d804f71a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.0791964Z
-  Time since last request: 0.0010592 seconds.
-  importAddress: GUID: b4db6fab728ed814aaf915627ca50e74 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Idle_Variation.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b4db6fab728ed814aaf915627ca50e74 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Idle_Variation.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b4db6fab728ed814aaf915627ca50e74' -> (Import Result ID: 'e7f6ce04a9eb5af0fcdc3bf4653fa20b') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6451b3a3e50c6ecdf6655cb3ec7ef9f DependenciesID=fa019ef7fb7f52f20695fa0eeb2d31d3 StaticDependenciesID=97f310427b98d526e8c37ae7c91fc1d8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.1147788Z
-  Time since last request: 0.0011258 seconds.
-  importAddress: GUID: eca8aca02bcec1f48966bd55075ee445 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Eating.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: eca8aca02bcec1f48966bd55075ee445 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Eating.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: eca8aca02bcec1f48966bd55075ee445' -> (Import Result ID: 'b9d9e83a6c5928a0c6dede16147de957') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf35606a4ca58046f7b221f162acf20c DependenciesID=3f71b39584addfe85182eb609e4ada03 StaticDependenciesID=e5d37b0e76fdbcaee44d6bcc51747f48 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 84
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.1458257Z
-  Time since last request: 0.0017013 seconds.
-  importAddress: GUID: 1215e98cc02a91340b3a9af5af091f14 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/AnimControllers/Goat&SheepAnimCont.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1215e98cc02a91340b3a9af5af091f14 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/AnimControllers/Goat&SheepAnimCont.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1215e98cc02a91340b3a9af5af091f14' -> (Import Result ID: 'd30d4b3d18efdf00c55028ba6be20958') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37e3ac80e498911aa3af10059a94d728 DependenciesID=764ed262e5aef1b3b94815e50b00d5b6 StaticDependenciesID=8ebdc6c0bf5e9cbcc870016960c8996c 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 30
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.186369Z
-  Time since last request: 0.001419 seconds.
-  importAddress: GUID: a3bee5b2ffd08d5458a00d54a6cbfaed - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/Terrain.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a3bee5b2ffd08d5458a00d54a6cbfaed - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/Terrain.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a3bee5b2ffd08d5458a00d54a6cbfaed' -> (Import Result ID: 'd6b07bd102b750cb1b23a0adc655cad4') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f914d7b256c9cdf4b8a0d709d3264f18 DependenciesID=2495012d75675677f3b3c826b70b605d StaticDependenciesID=7e44ae4a7946afbd64d3afae0494bafb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 8
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.2298304Z
-  Time since last request: 0.0012843 seconds.
-  importAddress: GUID: 15e24ac1c7aad3f47b8f5ea840c5ca26 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 15e24ac1c7aad3f47b8f5ea840c5ca26 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 15e24ac1c7aad3f47b8f5ea840c5ca26' -> (Import Result ID: '4238796cf844cf5e0fbf67861b5a6ab8') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1cb5b687e4f1e6494502e24feda9da4 DependenciesID=c6235af4bf9bb74fcc91b1fcb98e6889 StaticDependenciesID=0957bb5d8f616656d82f1ada9b340c7b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.2541962Z
-  Time since last request: 0.000999 seconds.
-  importAddress: GUID: 6a18c3187843bd14691b835987ad355e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Walk_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 6a18c3187843bd14691b835987ad355e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Walk_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 6a18c3187843bd14691b835987ad355e' -> (Import Result ID: 'ee4ad9ecc5b633c307ee9b39baf667d2') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22968464387b4be9efec9b88dcf4a7e5 DependenciesID=ef4deda0f4e0c0b4747f79b9c8c5c249 StaticDependenciesID=aad6ad7e0d1499538e29792399a6311e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.2891799Z
-  Time since last request: 0.0017654 seconds.
-  importAddress: GUID: 15617d3e171881e4b8207a0c27ee8517 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Trot_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 15617d3e171881e4b8207a0c27ee8517 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Trot_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 15617d3e171881e4b8207a0c27ee8517' -> (Import Result ID: 'ad502f21849032f9e387d1a5ac0cbb46') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f0dbd0700625d8acac9d647ea286396f DependenciesID=9b4ea43c9fb6d99b3520f118054d313a StaticDependenciesID=e28b87c18e55c85baa43ab0a7aa308db 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.3188979Z
-  Time since last request: 0.0013879 seconds.
-  importAddress: GUID: df3af5747d531304e89c20324a6ef018 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Shuffle_L.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: df3af5747d531304e89c20324a6ef018 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Shuffle_L.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: df3af5747d531304e89c20324a6ef018' -> (Import Result ID: '05e3a25d60c32cf3a1e27028b095ae3d') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e42bb0671fedf259ffbd699dc739c10 DependenciesID=6c0740d2a28b11f00fb72706ac4122bb StaticDependenciesID=642048f700fe0548eaeb89fc1368256b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.346191Z
-  Time since last request: 0.0012753 seconds.
-  importAddress: GUID: 3a096d745469e9c44a64830c8e398881 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Idle.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3a096d745469e9c44a64830c8e398881 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Idle.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3a096d745469e9c44a64830c8e398881' -> (Import Result ID: 'e5fc8e3ab89078243820df56d663ae3f') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cacba5cc98395df08cd7aebbcf8adc16 DependenciesID=b09cfbd3fdf16e12cd87a7616edb5153 StaticDependenciesID=7f4fc010e5f10cee3f1e2ca016d4e37e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 84
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.3731179Z
-  Time since last request: 0.0006254 seconds.
-  importAddress: GUID: e44d74e2a421a234a8dd8e678e05902e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/Additive/GoatSheep_Eyes_Blink.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e44d74e2a421a234a8dd8e678e05902e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/Additive/GoatSheep_Eyes_Blink.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e44d74e2a421a234a8dd8e678e05902e' -> (Import Result ID: '04db1a4132650e43db0503d28e0a19f8') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4678a76c0110819f6c4bbca846aa6630 DependenciesID=609e848bb72f7aeb1f19243ac32f1d8c StaticDependenciesID=fa202b15e3249ed207348eb58b99733d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.399154Z
-  Time since last request: 0.0006213 seconds.
-  importAddress: GUID: 4cbbc501de1c85143808523406bd895b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Walk_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4cbbc501de1c85143808523406bd895b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Walk_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4cbbc501de1c85143808523406bd895b' -> (Import Result ID: '69af58885c7a20972164393d0d83a25c') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8082c1fbb137fe5bf709b2d4d217516e DependenciesID=3ab5c127e695b180621714cdd84c3e35 StaticDependenciesID=801a7c642343d19ab3dcc49bce1d1631 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.4280214Z
-  Time since last request: 0.0015012 seconds.
-  importAddress: GUID: dd9bc54cea4af434cb23e69b53cb197f - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Walk_Backwards_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: dd9bc54cea4af434cb23e69b53cb197f - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Walk_Backwards_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: dd9bc54cea4af434cb23e69b53cb197f' -> (Import Result ID: 'abdb5f2018abed0ccacbc76824e7b875') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3258978870a2b02a350ec47c9fb2bed4 DependenciesID=67ccd0282e0c118896e119affc3e5185 StaticDependenciesID=cccbfc90b9b2c12f1760bf4fa35b3876 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.4507054Z
-  Time since last request: 0.000669 seconds.
-  importAddress: GUID: f32fc89859f16ec49bc857008a5ed9c5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f32fc89859f16ec49bc857008a5ed9c5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f32fc89859f16ec49bc857008a5ed9c5' -> (Import Result ID: '0d603b42712113e4a0390fa2168970a9') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a3c25bc58192dd46461f6c00b035caf DependenciesID=51a2ec00f3231788ab0322ce47541aab StaticDependenciesID=1ed3bc8fb4f1ee663a7f9cdd0f8e2230 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 211
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.4954044Z
-  Time since last request: 0.0000222 seconds.
-  importAddress: GUID: ea8e3150aaf723646bf17c43bc3920c2 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ea8e3150aaf723646bf17c43bc3920c2 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ea8e3150aaf723646bf17c43bc3920c2' -> (Import Result ID: '0318d4b26ca3f47c67db8dd88adb9b17') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f03868c4173918385e18f2bf099514c9 DependenciesID=bb724aa81daf003da730d85f0170a700 StaticDependenciesID=f8ef21bac392b8d6b02375da4b5de1d4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.5109957Z
-  Time since last request: 0.0009842 seconds.
-  importAddress: GUID: 3edcf70af3303894482eb673a57b1198 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3edcf70af3303894482eb673a57b1198 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3edcf70af3303894482eb673a57b1198' -> (Import Result ID: '5721e525b7b15676fc03701584903ebc') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4f670eb31ae579e88c9e6e6ae3cf802c DependenciesID=b81b567a18d9697abb74f9800bee7ed2 StaticDependenciesID=f98537a391fd53bd85b97e23aef433c7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 255
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.5637379Z
-  Time since last request: 0.0004777 seconds.
-  importAddress: GUID: 37ab5ee15ddf4eb4d85c2d2b26fc8276 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh/Goat&Sheep/SK_Goat_Sheep.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 37ab5ee15ddf4eb4d85c2d2b26fc8276 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh/Goat&Sheep/SK_Goat_Sheep.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 37ab5ee15ddf4eb4d85c2d2b26fc8276' -> (Import Result ID: '42d186928329af161d2caac07fa01aea') in 0.115 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9955d408176c98f62ab0a09e9fb6754 DependenciesID=14a988691880f66dd02dd3d775132c0b StaticDependenciesID=a68b0a6d486491da9983c91365e64423 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 660
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-16T13:47:16.693199Z
-  Time since last request: 0.0000298 seconds.
-  importAddress: GUID: 652e40a0bdd7f8042a17f933cdd49666 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Sit_to_Stand.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 652e40a0bdd7f8042a17f933cdd49666 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Sit_to_Stand.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 652e40a0bdd7f8042a17f933cdd49666' -> (Import Result ID: 'd3af305d7e4616459f694d102d8f88e2') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f102379d5329a6997614643df6741b34 DependenciesID=35c1d3b2406be625ff79c9db7e73fd75 StaticDependenciesID=923075db5d4e00186b3d06d5fa888aae 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 82
+Number of asset objects unloaded after import = 12
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server

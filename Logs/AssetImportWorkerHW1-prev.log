@@ -1,22 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima" at "2026-12-16T19:04:45.2260271Z"
 Built from '6000.6/staging' branch; Version is '6000.6.2f1 (770e33f6875c) revision 7802419'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima" at "2026-12-15T20:58:41.9582714Z"
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 15892 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-15T20:58:41Z
+Date: 2026-12-16T19:04:45Z
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 34104, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              3025bc96a3654ca09e63e770c8be6e7e
+  Session Id:              06c3ef0c7e21440783f1f8c7c529afd8
   Correlation Id:          d6d4a04dbfd8739d59f9524b57a47ac6
-  External correlation Id: 2296452078221996695
+  External correlation Id: 5647123164165329292
   Machine Id:              ZKKM2ZeYzcrC9nKecvcZNepNPWU=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-anima" (connect: 0.00s, validation: 0.01s, handshake: 0.10s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima-notifications" at "2026-12-15T20:58:42.0626391Z"
-[Licensing::Module] Licensing Background thread has ended after 0.10s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-anima" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima-notifications" at "2026-12-16T19:04:45.3020348Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe
@@ -30,9 +30,9 @@ C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-59486
+59827
 -parentPid
-10220
+45296
 -analyticsCloudUserId
 2476052291768
 -analyticsCloudProjectId
@@ -96,20 +96,20 @@ C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [36340]  Target information:
+Player connection [14248]  Target information:
 
-Player connection [36340]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2415905778 [EditorId] 2415905778 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [14248]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 1306671466 [EditorId] 1306671466 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [36340]  * "[IP] 172.18.240.1 [Port] 0 [Flags] 2 [Guid] 2415905778 [EditorId] 2415905778 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [14248]  * "[IP] 172.18.240.1 [Port] 0 [Flags] 2 [Guid] 1306671466 [EditorId] 1306671466 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [36340]  * "[IP] 192.168.191.1 [Port] 0 [Flags] 2 [Guid] 2415905778 [EditorId] 2415905778 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [14248]  * "[IP] 192.168.191.1 [Port] 0 [Flags] 2 [Guid] 1306671466 [EditorId] 1306671466 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [36340]  * "[IP] 192.168.62.1 [Port] 0 [Flags] 2 [Guid] 2415905778 [EditorId] 2415905778 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [14248]  * "[IP] 192.168.62.1 [Port] 0 [Flags] 2 [Guid] 1306671466 [EditorId] 1306671466 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [36340]  * "[IP] 192.168.1.161 [Port] 0 [Flags] 2 [Guid] 2415905778 [EditorId] 2415905778 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [14248]  * "[IP] 192.168.1.161 [Port] 0 [Flags] 2 [Guid] 1306671466 [EditorId] 1306671466 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [36340] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [36340] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [14248] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [14248] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 10
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -134,7 +134,7 @@ Active build profile path: `Assets/Settings/Build Profiles/Web.asset`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `m_BuildTarget`, value `20`
 Got setting from build profile YAML, name `m_Subtarget`, value `0`
-Refreshing native plugins compatible for Editor in 425.89 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 16.79 ms, found 4 plugins.
 Initialize engine version: 6000.6.2f1 (770e33f6875c)
 [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Resources/UnitySubsystems
@@ -422,18 +422,21 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56288
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56160
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.004053 seconds.
+Registered in 0.012627 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -576,23 +579,24 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.978 seconds
-Domain Reload Profiling: 2017ms
-	BeginReloadAssembly (141ms)
-	RebuildCommonClasses (5ms)
-	RebuildNativeTypeToScriptingClass (25ms)
-	initialDomainReloadingComplete (88ms)
-	LoadAllAssembliesAndSetupDomain (780ms)
-		LoadAssemblies (137ms)
-		TypeCache.Refresh (651ms)
-			TypeCache.ScanAssembly (635ms)
+- Finished resetting the current domain, in  1.590 seconds
+Domain Reload Profiling: 2808ms
+	BeginReloadAssembly (299ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (214ms)
+	LoadAllAssembliesAndSetupDomain (664ms)
+		LoadAssemblies (290ms)
+		TypeCache.Refresh (440ms)
+			TypeCache.ScanAssembly (411ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (979ms)
+	FinalizeReload (1592ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (104ms)
-			ProcessInitializeOnLoadAttributes (100ms)
-			ProcessInitializeOnLoadMethodAttributes (668ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (275ms)
+			ProcessInitializeOnLoadAttributes (217ms)
+			ProcessInitializeOnLoadMethodAttributes (913ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -608,6 +612,7 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Begin MonoManager ReloadAssembly
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 10.55 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -618,177 +623,199 @@ Native extension for WebGL target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.974 seconds
-Domain Reload Profiling: 2003ms
-	BeginReloadAssembly (244ms)
-		DisableScriptedObjects (29ms)
-		CreateAndSetChildDomain (30ms)
-	RebuildCommonClasses (8ms)
-	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (68ms)
-	LoadAllAssembliesAndSetupDomain (693ms)
-		LoadAssemblies (417ms)
-		TypeCache.Refresh (160ms)
-			TypeCache.ScanAssembly (144ms)
-		AnalyzeDomain (68ms)
-			BuildScriptInfoCaches (62ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (975ms)
+- Finished resetting the current domain, in  1.736 seconds
+Domain Reload Profiling: 4032ms
+	BeginReloadAssembly (554ms)
+		DisableScriptedObjects (69ms)
+		CreateAndSetChildDomain (74ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (167ms)
+	LoadAllAssembliesAndSetupDomain (1527ms)
+		LoadAssemblies (916ms)
+		TypeCache.Refresh (320ms)
+			TypeCache.ScanAssembly (295ms)
+		AnalyzeDomain (188ms)
+			BuildScriptInfoCaches (166ms)
+			ResolveRequiredComponents (18ms)
+	FinalizeReload (1738ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (118ms)
-			ProcessInitializeOnLoadAttributes (275ms)
-			ProcessInitializeOnLoadMethodAttributes (48ms)
-			AfterProcessingInitializeOnLoad (8ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (242ms)
+			ProcessInitializeOnLoadAttributes (609ms)
+			ProcessInitializeOnLoadMethodAttributes (103ms)
+			AfterProcessingInitializeOnLoad (18ms)
 			EditorAssembliesLoaded (4ms)
-		AwakeInstancesAfterBackupRestoration (19ms)
+		AwakeInstancesAfterBackupRestoration (46ms)
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 4.22 ms, found 4 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6599 unused Assets / (6.9 MB). Loaded Objects now: 7548.
-Memory consumption went from 335.4 MB to 328.5 MB.
-Total: 8.926300 ms (FindLiveObjects: 1.075600 ms CreateObjectMapping: 0.381700 ms MarkObjects: 5.000000 ms  DeleteObjects: 2.212800 ms)
+Unloading 6599 unused Assets / (6.8 MB). Loaded Objects now: 7549.
+Memory consumption went from 336.5 MB to 329.6 MB.
+Total: 13.461200 ms (FindLiveObjects: 1.776800 ms CreateObjectMapping: 0.554000 ms MarkObjects: 8.695000 ms  DeleteObjects: 1.981600 ms)
 
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-15T21:04:28.0568227Z
-  Time since last request: 16451.74169780000011 seconds.
-  importAddress: GUID: 1f8729ffe5e3ebb45b5c6b50bc6a2cec - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_white.prefab - Importer: PreviewImporter
-Importing 'GUID: 1f8729ffe5e3ebb45b5c6b50bc6a2cec - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_white.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 1f8729ffe5e3ebb45b5c6b50bc6a2cec' -> (Import Result ID: '3f536ba431bd38ac561a409bb5c44994') in 4.266 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=74ed419652822959dfb5aa7f6232460d DependenciesID=0c9fe4a53bec89a64c9cc327f63f24f2 StaticDependenciesID=9821749244192332d9cefaf73f9a2437 
+  Time of request: 2026-12-16T19:05:52.3468292Z
+  Time since last request: 95735.55740869999863 seconds.
+  importAddress: GUID: 1533708945838c844b2f6ccbdaa76481 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Stone_1x1.prefab - Importer: PreviewImporter
+Importing 'GUID: 1533708945838c844b2f6ccbdaa76481 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Stone_1x1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1533708945838c844b2f6ccbdaa76481' -> (Import Result ID: '145f6ca77766abbbc2d645ef0cbe34d8') in 0.967 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=228f142b88893d2d773bc79d7ce44623 DependenciesID=6209abb60ee2b5c2e75d1faca1af64b4 StaticDependenciesID=8b568f0dd9766200e3996be9f850b3f6 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 259
+Number of asset objects unloaded after import = 13
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-15T21:04:32.3457923Z
-  Time since last request: 0.0017614 seconds.
-  importAddress: GUID: a3bee5b2ffd08d5458a00d54a6cbfaed - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/Terrain.prefab - Importer: PreviewImporter
-Importing 'GUID: a3bee5b2ffd08d5458a00d54a6cbfaed - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/Terrain.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: a3bee5b2ffd08d5458a00d54a6cbfaed' -> (Import Result ID: '56274c98c8b7fb8b12bf4560fbfc7011') in 3.756 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dce75568f1254ffe166beb4bb861c32e DependenciesID=e273430b53f34090282f716a05750639 StaticDependenciesID=cb709086f377a0b5485baf7c3435a6aa 
+  Time of request: 2026-12-16T19:05:53.347999Z
+  Time since last request: 0.0047969 seconds.
+  importAddress: GUID: 5b8050752942e5347bdf47d7d79e53d5 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Gate.prefab - Importer: PreviewImporter
+Importing 'GUID: 5b8050752942e5347bdf47d7d79e53d5 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Gate.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5b8050752942e5347bdf47d7d79e53d5' -> (Import Result ID: '3aa8494c57cf0691ad92c40c6ca2b7ba') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a03b1e25aede1d1dd3353843541d26b3 DependenciesID=d00b9c65a74afd65149dd4719e7e721e StaticDependenciesID=08d4e3a984b3ac91c8945877920ca7f9 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 9
+Number of asset objects unloaded after import = 15
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 7674.
-Memory consumption went from 366.7 MB to 363.7 MB.
-Total: 9.525400 ms (FindLiveObjects: 0.699700 ms CreateObjectMapping: 0.138400 ms MarkObjects: 7.984600 ms  DeleteObjects: 0.401400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.4213224Z
+  Time since last request: 0.0033413 seconds.
+  importAddress: GUID: e48f29ef79473e94ab151c8025302f77 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Corner_Outer_Large.prefab - Importer: PreviewImporter
+Importing 'GUID: e48f29ef79473e94ab151c8025302f77 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Corner_Outer_Large.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e48f29ef79473e94ab151c8025302f77' -> (Import Result ID: 'a002e40ac83b38fe9394fded2b7ba191') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db27a429a7e8cae75a7717856d973106 DependenciesID=900560c0057b69d3be90ecc89b341a30 StaticDependenciesID=b447e295c76a72597649c56cff7a4d1c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.75 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.823 seconds
-Domain Reload Profiling: 2689ms
-	BeginReloadAssembly (564ms)
-		DisableScriptedObjects (107ms)
-		CreateAndSetChildDomain (150ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (160ms)
-	LoadAllAssembliesAndSetupDomain (1113ms)
-		LoadAssemblies (680ms)
-		TypeCache.Refresh (24ms)
-		AnalyzeDomain (330ms)
-			BuildScriptInfoCaches (315ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (824ms)
-		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (108ms)
-			ProcessInitializeOnLoadAttributes (251ms)
-			ProcessInitializeOnLoadMethodAttributes (49ms)
-			AfterProcessingInitializeOnLoad (8ms)
-		AwakeInstancesAfterBackupRestoration (36ms)
-Refreshing native plugins compatible for Editor in 2.19 ms, found 4 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6596 unused Assets / (4.8 MB). Loaded Objects now: 7632.
-Memory consumption went from 382.8 MB to 378.1 MB.
-Total: 8.431100 ms (FindLiveObjects: 0.751300 ms CreateObjectMapping: 0.413100 ms MarkObjects: 5.487400 ms  DeleteObjects: 1.381900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.5134386Z
+  Time since last request: 0.0024593 seconds.
+  importAddress: GUID: 0b8976de594f2fa419a035375ba07d0c - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Arch_Right.prefab - Importer: PreviewImporter
+Importing 'GUID: 0b8976de594f2fa419a035375ba07d0c - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Arch_Right.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0b8976de594f2fa419a035375ba07d0c' -> (Import Result ID: 'c89eb4a90d0bb9f84a0db26cfd417f8f') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55ec3d7798f492b4309679a8c13c0b67 DependenciesID=e006b2b9d08d97dcb383cf44ad552525 StaticDependenciesID=58f56710d28f4e575c9a11098aa04264 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 2.62 ms, found 4 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7632.
-Memory consumption went from 383.5 MB to 380.5 MB.
-Total: 8.272800 ms (FindLiveObjects: 0.733400 ms CreateObjectMapping: 0.196700 ms MarkObjects: 6.716900 ms  DeleteObjects: 0.367400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.5714473Z
+  Time since last request: 0.0065711 seconds.
+  importAddress: GUID: 196b949789a6b2245a09fdb57bc9d226 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_End.prefab - Importer: PreviewImporter
+Importing 'GUID: 196b949789a6b2245a09fdb57bc9d226 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_End.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 196b949789a6b2245a09fdb57bc9d226' -> (Import Result ID: '1b669ef2788853993bc80e300c4d70c3') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c64f3d395967ff1b501d86f95ee4b03 DependenciesID=0c4877173208630b7d590b4e90698307 StaticDependenciesID=0ae74c0ce73eea6ffffc97230d33c3bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 3.24 ms, found 4 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 7632.
-Memory consumption went from 388.8 MB to 385.7 MB.
-Total: 7.956300 ms (FindLiveObjects: 0.635300 ms CreateObjectMapping: 0.176900 ms MarkObjects: 6.216000 ms  DeleteObjects: 0.537100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.6346388Z
+  Time since last request: 0.0018962 seconds.
+  importAddress: GUID: 71644a04156aba9468badb0430aa1465 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Door_Floor_Left.prefab - Importer: PreviewImporter
+Importing 'GUID: 71644a04156aba9468badb0430aa1465 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Door_Floor_Left.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 71644a04156aba9468badb0430aa1465' -> (Import Result ID: '91d9abc96b4a342bb00901571f7e54ea') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9c6c2931a4f1d61c6437d48bdc5ec1a DependenciesID=3ed3c1780e95f63e9ce695883e83c22f StaticDependenciesID=f70dbf658c0139f0be03b94a0b298cf2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 2.50 ms, found 4 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 25 unused Assets / (3.2 MB). Loaded Objects now: 7632.
-Memory consumption went from 394.1 MB to 390.9 MB.
-Total: 9.254100 ms (FindLiveObjects: 0.553400 ms CreateObjectMapping: 0.183800 ms MarkObjects: 7.701700 ms  DeleteObjects: 0.443700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.6981052Z
+  Time since last request: 0.0030041 seconds.
+  importAddress: GUID: 95b528bc8bceb6043acec32ceca8855f - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Door_Floor_Mid.prefab - Importer: PreviewImporter
+Importing 'GUID: 95b528bc8bceb6043acec32ceca8855f - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Door_Floor_Mid.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 95b528bc8bceb6043acec32ceca8855f' -> (Import Result ID: 'ad2166741516a64a2ad45e70695594fd') in 0.042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9a9f4c72e4935b733b89ffec6fe43ab DependenciesID=2b9cf0de8a7ca2965165c01960e1bef1 StaticDependenciesID=5099275960c0ea18405410db78506ec9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 2.47 ms, found 4 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7632.
-Memory consumption went from 399.4 MB to 396.3 MB.
-Total: 9.601000 ms (FindLiveObjects: 0.652300 ms CreateObjectMapping: 0.404700 ms MarkObjects: 7.611300 ms  DeleteObjects: 0.588400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.7634065Z
+  Time since last request: 0.0045161 seconds.
+  importAddress: GUID: 9a4033acb62e148419d1caa9b848f778 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Stairs_Stone.prefab - Importer: PreviewImporter
+Importing 'GUID: 9a4033acb62e148419d1caa9b848f778 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Stairs_Stone.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9a4033acb62e148419d1caa9b848f778' -> (Import Result ID: '24dc99bb77bc229d45991c351cffbb1b') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09b074ba3d3ff67420480faeba38c8cc DependenciesID=8b2dd3388b7d247dcb150d8bb203cc7e StaticDependenciesID=a77fac502f5d139cd34babeedffab098 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 2.95 ms, found 4 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7632.
-Memory consumption went from 404.6 MB to 401.6 MB.
-Total: 7.382100 ms (FindLiveObjects: 0.720600 ms CreateObjectMapping: 0.165700 ms MarkObjects: 5.852100 ms  DeleteObjects: 0.377600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-EnvironmentDependencyValues requested are different than current active one (requested -> active):
-  graphicsApiMask: 2048 -> 264192
-Editor requested this worker to shutdown with reason: Editor is closing down
-AcceleratorClientConnectionCallback - disconnected - :0
-AssetImportWorker is now disconnected from the server
-Process exiting
-[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.818583Z
+  Time since last request: 0.0088337 seconds.
+  importAddress: GUID: 7d2a40e844450a042b8bbcd7724fe13e - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Stone_2x2.prefab - Importer: PreviewImporter
+Importing 'GUID: 7d2a40e844450a042b8bbcd7724fe13e - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Floor_Stone_2x2.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7d2a40e844450a042b8bbcd7724fe13e' -> (Import Result ID: '08323243266ed4750897fa92fe9e6903') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d90ea020d3c7afd9463f509201e59558 DependenciesID=f302f60d3d1346ac04626617f9e5dce3 StaticDependenciesID=20999752edeeb8afc75a60bc50487739 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:05:53.8982189Z
+  Time since last request: 0.0029754 seconds.
+  importAddress: GUID: 373628b079aacf4459ff99225744babf - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Door_NoFloor_Mid.prefab - Importer: PreviewImporter
+Importing 'GUID: 373628b079aacf4459ff99225744babf - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Door_NoFloor_Mid.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 373628b079aacf4459ff99225744babf' -> (Import Result ID: '6c6dbd8af5b6354cc5a3f606cd6496c5') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39c0c56b67b0c464aeefb2e4ff4b5e2b DependenciesID=a0476167c43d358b30630cfe70e93991 StaticDependenciesID=4102e9d87f88aebef164503a15814e71 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:05:55.584053Z
+  Time since last request: 1.6230711 seconds.
+  importAddress: GUID: 141eb9912c97e0e4083d6335ffefe90b - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Merlons_Corner.prefab - Importer: PreviewImporter
+Importing 'GUID: 141eb9912c97e0e4083d6335ffefe90b - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Merlons_Corner.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 141eb9912c97e0e4083d6335ffefe90b' -> (Import Result ID: '9d18c223d244398d30526d87fd97233f') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=238c43a03f63054c27d83446bb4d0cd5 DependenciesID=74ab9859032d81f86fe13d65768b2467 StaticDependenciesID=8da9612b8b4b06685eb10b3fe4414716 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:05:55.6373407Z
+  Time since last request: 0.0032647 seconds.
+  importAddress: GUID: 8225f3669fa5cfb48b49ccaf2fbb36a4 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Center.prefab - Importer: PreviewImporter
+Importing 'GUID: 8225f3669fa5cfb48b49ccaf2fbb36a4 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Center.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8225f3669fa5cfb48b49ccaf2fbb36a4' -> (Import Result ID: '410008721fabe6bdf7913c00dd55c5dc') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0421d5abcb1b70be0b82c4b75fb73f52 DependenciesID=807b592987893420ac25b7dff158da3d StaticDependenciesID=866fbc33e21940ae8feea7a6b4b52492 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:05:55.6873998Z
+  Time since last request: 0.0019747 seconds.
+  importAddress: GUID: 35c900ddf12cdd542818b7c247e75755 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Left.prefab - Importer: PreviewImporter
+Importing 'GUID: 35c900ddf12cdd542818b7c247e75755 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Left.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 35c900ddf12cdd542818b7c247e75755' -> (Import Result ID: '304af1f1dcf08157dc292c8427c94ec6') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d75efdb4f84b990e45586614b4f1d42 DependenciesID=08da05a257e63e17378a55b04b14b5f7 StaticDependenciesID=9c6df45381e5a85e050f37d4702c8498 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:05:55.7394161Z
+  Time since last request: 0.0009457 seconds.
+  importAddress: GUID: feedecd6d93a82249a2f35bd4a62febe - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Center_Small.prefab - Importer: PreviewImporter
+Importing 'GUID: feedecd6d93a82249a2f35bd4a62febe - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Center_Small.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: feedecd6d93a82249a2f35bd4a62febe' -> (Import Result ID: '137215eb69559fc852ef1aeec2959652') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59f9fe09babdc5ba477a12c6f2ab0fc4 DependenciesID=9c43723e489633b451dbe0cf65f73385 StaticDependenciesID=5a1b76bfe17aff44488639f8ad594dc2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:06:02.1628132Z
+  Time since last request: 6.3782559 seconds.
+  importAddress: GUID: 8f3611c22fd6db94f90cd7499f43ffd6 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Right.prefab - Importer: PreviewImporter
+Importing 'GUID: 8f3611c22fd6db94f90cd7499f43ffd6 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Roof_Right.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8f3611c22fd6db94f90cd7499f43ffd6' -> (Import Result ID: 'ebb6a6041659be37b16a7443c8e9f7bd') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f8d76f748e6253f1cc7bca7733865579 DependenciesID=8240338ed4ce04b6f5de41dae6f05ad1 StaticDependenciesID=00027ebf42bb7ffc6c02989272f4277e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:06:02.2348347Z
+  Time since last request: 0.0010384 seconds.
+  importAddress: GUID: cae284986e0ffae4d9fb68c96f5bc43a - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Staircase.prefab - Importer: PreviewImporter
+Importing 'GUID: cae284986e0ffae4d9fb68c96f5bc43a - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_Staircase.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cae284986e0ffae4d9fb68c96f5bc43a' -> (Import Result ID: '2bc8ad5f0c82e0e93f9130d62c27993d') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fc1342060f463c9568d4402ad1535b5a DependenciesID=01b7c5302f1d40cd60de30a86c36a889 StaticDependenciesID=4779919b9799c610de8e72fc408d9871 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:06:02.2911733Z
+  Time since last request: 0.0011831 seconds.
+  importAddress: GUID: 96899774a592f33459575d47c9aa9fb6 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_RoofSide.prefab - Importer: PreviewImporter
+Importing 'GUID: 96899774a592f33459575d47c9aa9fb6 - Path: Assets/StylizedDarkCastle/Prefabs/CastlePartBase/Wall_RoofSide.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 96899774a592f33459575d47c9aa9fb6' -> (Import Result ID: '5816640851b98209224b7f95eb429176') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa8a13e7334a85d9976e96db707a68da DependenciesID=77ee53b5081840cc386f01dba94bd0ca StaticDependenciesID=eb34cd6b03275596118a098ccf3622ab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T19:08:47.6603554Z
+  Time since last request: 165.312488 seconds.
+  importAddress: GUID: 7a80b38c04ce90f468c9bb334c3f8ea1 - Path: Assets/StylizedDarkCastle/Materials/mat_floorTile.mat - Importer: PreviewImporter
+Importing 'GUID: 7a80b38c04ce90f468c9bb334c3f8ea1 - Path: Assets/StylizedDarkCastle/Materials/mat_floorTile.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7a80b38c04ce90f468c9bb334c3f8ea1' -> (Import Result ID: '27ee0ec1ffac969de808d16a01b4b04e') in 0.090 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f18146915cee7afdb1037b31b819187 DependenciesID=35a1830c4dcb8f4567c0355ce85aca95 StaticDependenciesID=45a954a218ad6edc2bf7c07dcf389bfa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+AssetImportWorkerClient::OnTransportError - code=10054 error=An existing connection was forcibly closed by the remote host.
