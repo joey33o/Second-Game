@@ -10,11 +10,15 @@ public class FPSController : MonoBehaviour
     public float runSpeed = 12f;
     public float jumpPower = 7f;
     public float gravity = 10f;
-
-
+    
     public float lookSpeed = 2f;
     public float lookXLimit = 45f;
+    
+    public float dashSpeed = 20f;
+    public float dashDuration = 0.2f;
 
+    float dashTimeRemaining;
+    Vector3 dashDirection;
 
     Vector3 moveDirection = Vector3.zero;
     float rotationX = 0;
@@ -45,13 +49,27 @@ public class FPSController : MonoBehaviour
         #region Handles Movment
         Vector3 forward = transform.TransformDirection(Vector3.forward);
         Vector3 right = transform.TransformDirection(Vector3.right);
-
         // Press Left Shift to run
         bool isRunning = Input.GetKey(KeyCode.LeftShift);
         float curSpeedX = canMove ? (isRunning ? runSpeed : walkSpeed) * Input.GetAxis("Vertical") : 0;
         float curSpeedY = canMove ? (isRunning ? runSpeed : walkSpeed) * Input.GetAxis("Horizontal") : 0;
         float movementDirectionY = moveDirection.y;
+
         moveDirection = (forward * curSpeedX) + (right * curSpeedY);
+
+        Vector3 horizontalMove = new Vector3(moveDirection.x, 0f, moveDirection.z);
+        if (Input.GetKeyDown(KeyCode.LeftControl) && horizontalMove.sqrMagnitude > 0.01f)
+        {
+            dashDirection = horizontalMove.normalized;
+            dashTimeRemaining = dashDuration;
+        }
+
+        if (dashTimeRemaining > 0f)
+        {
+            moveDirection.x = dashDirection.x * dashSpeed;
+            moveDirection.z = dashDirection.z * dashSpeed;
+            dashTimeRemaining -= Time.deltaTime;
+        }
 
         #endregion
 
@@ -84,6 +102,7 @@ public class FPSController : MonoBehaviour
 
         #endregion
 
+       
         #region Handles Rotation
         characterController.Move(moveDirection * Time.deltaTime);
 

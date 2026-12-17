@@ -62,6 +62,7 @@ public class SpellFunctionality : MonoBehaviour
         {
             UseSpell(heldSpell);
         }
+        
     }
 
       void CastSelectedSpell()

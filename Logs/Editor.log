@@ -2451,3 +2451,9 @@ A crash has been intercepted by the crash handler. For call stack and other deta
 [main 2026-12-17T01:02:38.232Z] Error: net::ERR_NAME_NOT_RESOLVED
     at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
     at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[main 2026-12-17T01:47:19.490Z] [AgentHost:stderr] Telemetry property: tool_names has been trimmed to 8192, the original length is 8197
+Telemetry property: tool_names has been trimmed to 8192, the original length is 8197
+
+[main 2026-12-17T01:47:44.411Z] [AgentHost:stderr] Telemetry property: tool_names has been trimmed to 8192, the original length is 11464
+Telemetry property: tool_names has been trimmed to 8192, the original length is 11464
+
