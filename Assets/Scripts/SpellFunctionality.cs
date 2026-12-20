@@ -8,6 +8,8 @@ public class SpellFunctionality : MonoBehaviour
     [SerializeField] private GameObject spellholder;
     [SerializeField] private Material bloodMaterial;
     [SerializeField] private int spellBloodCost = 10;
+    [SerializeField] private float punchRange = 2f;
+    [SerializeField] private int punchDamage = 5;
     private BarsFunctionality Bloodbar;
     [SerializeField, Min(0.01f)] private float scaleMultiplier = 2f;
     private GameObject heldSpell; //holds the spell that is currently in the hand
@@ -41,6 +43,18 @@ public class SpellFunctionality : MonoBehaviour
             DispelSpell();
         }
 
+        if (Input.GetMouseButtonDown(1))
+        {
+            if (heldSpell != null)
+            {
+                UseSpell(heldSpell);
+            }
+            else
+            {
+                Punch();
+            }
+        }
+
         if (spells == null || spells.Length == 0)
         {
             return;
@@ -58,11 +72,27 @@ public class SpellFunctionality : MonoBehaviour
             CastSelectedSpell();
         }
 
-        if (Input.GetMouseButtonDown(1) && heldSpell != null)
+    }
+
+    private void Punch()
+    {
+        if (Camera.main == null)
         {
-            UseSpell(heldSpell);
+            Debug.LogWarning("No MainCamera found; cannot punch.");
+            return;
         }
-        
+
+        Ray ray = new Ray(Camera.main.transform.position, Camera.main.transform.forward);
+
+        if (Physics.Raycast(ray, out RaycastHit hit, punchRange))
+        {
+            EnemyHealth enemy = hit.collider.GetComponentInParent<EnemyHealth>();
+
+            if (enemy != null && enemy.CompareTag("Animal"))
+            {
+                enemy.TakeDamage(punchDamage);
+            }
+        }
     }
 
       void CastSelectedSpell()

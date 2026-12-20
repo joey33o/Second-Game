@@ -4359,3 +4359,346 @@ Memory consumption went from 0.79 GB to 0.79 GB.
 Total: 53.199900 ms (FindLiveObjects: 2.208600 ms CreateObjectMapping: 0.546900 ms MarkObjects: 49.507100 ms  DeleteObjects: 0.140900 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
+.[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "3kVfUvqv"... (expires: 2026-12-20T22:30:15Z)
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '893f0fdb-5d07-4aa9-99a7-210eb76c72e0'.
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=c2770eca7c247e8428450cc140495687): Total: 0.034 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 5s215ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    3s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\SpellFunctionality.cs(23,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Scripts\SpellFunctionality.cs(155,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+
+Assets\Scripts\MarkSpellBehavior.cs(13,18): warning CS0414: The field 'MarkSpellBehavior.launched' is assigned but its value is never used
+[964/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[965/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[967/971    0s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+[968/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[969/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (5.10 seconds), 9 items updated, 971 evaluated
+Assets\Scripts\SpellFunctionality.cs(23,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Scripts\SpellFunctionality.cs(155,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Assets\Scripts\MarkSpellBehavior.cs(13,18): warning CS0414: The field 'MarkSpellBehavior.launched' is assigned but its value is never used
+Assets\Forst\Conifers [BOTD]\Installer\Editor\ConifersInstaller.cs(128,9): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:00.7259849
+Refreshing native plugins compatible for Editor in 11.88 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  4.131 seconds
+Domain Reload Profiling: 6317ms
+	BeginReloadAssembly (1128ms)
+		DisableScriptedObjects (234ms)
+		CreateAndSetChildDomain (468ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (137ms)
+	LoadAllAssembliesAndSetupDomain (872ms)
+		LoadAssemblies (350ms)
+		TypeCache.Refresh (23ms)
+			TypeCache.ScanAssembly (3ms)
+		AnalyzeDomain (403ms)
+			BuildScriptInfoCaches (341ms)
+			ResolveRequiredComponents (57ms)
+	FinalizeReload (4133ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (486ms)
+			ProcessInitializeOnLoadAttributes (766ms)
+			ProcessInitializeOnLoadMethodAttributes (145ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (1660ms)
+Importing 'GUID: 4d8e5d8325a076d42980fdba9d5fda5c - Path: Assets/Prefabs/Player.prefab' with importer (PrefabImporter)
+Imported 'GUID: 4d8e5d8325a076d42980fdba9d5fda5c' -> (Import Result ID: '32d9c8c35c341de62011680ef4a316f2') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de24dfef1c53e4e607c79afe071de9c5 DependenciesID=103da1014265900f5299fc1518ba7ee0 StaticDependenciesID=cf508be978f9b6f32dda6be59c47d7b0 
+Refreshing native plugins compatible for Editor in 4.41 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=025dd473ea0eeef478bfa5cb9485c814): Total: 12.951 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=4494 ms
+		Asset DB Callback time: managed=137 ms, native=21 ms
+		Scripting: domain reloads=1, domain reload time=2330 ms, compile time=5963 ms, other=0 ms
+		Project Asset Count: scripts=1493, non-scripts=2862
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 5.827ms
+	ApplyChangesToAssetFolders: 0.660ms
+	Scan: 21.710ms
+	Collect global state as custom dependencies: 13.757ms
+	OnSourceAssetsModified: 1.990ms
+	CategorizeScriptCompilationAssets: 0.087ms
+	ProcessAssetsWithTransientArtifactChanges: 10.131ms
+	CategorizeAssets: 127.945ms
+	CompileScripts: 5963.186ms
+	ImportOutOfDateAssets: 4214.641ms (4156.663ms without children)
+		ImportManagerImport: 51.653ms (4.665ms without children)
+			UpdateCategorizedAssets: 0.151ms
+		CollectScriptTypesHashes: 1.767ms
+		ReloadNativeAssets: 2.798ms
+		UnloadImportedAssets: 0.976ms
+		ReloadImportedAssets: 10.772ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.482ms
+		ImportSchedulerStart: 1.022ms
+	PostProcessAllAssets: 139.522ms
+		XRBuildSystem.XRAssetImported 1.920ms
+		PostProcessCallbackCreateDeferredMaterials 0.935ms
+		MonoPostProcessAllAssets: 135.236ms
+			SyncVS.PostprocessSyncProject 24.357ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 21.703ms
+			AssetChangedListener.OnPostprocessAllAssets 12.737ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.048ms
+			AssetPostprocessor.OnPostprocessAllAssets 7.939ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.651ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.451ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.495ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.407ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.345ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.182ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.886ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.541ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.376ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.324ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.217ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.044ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.816ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.731ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.669ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.537ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.474ms
+			AssetEvents.OnPostprocessAllAssets 0.472ms
+			PostProcessor.OnPostprocessAllAssets 0.447ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.441ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.440ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.378ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.336ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.333ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.320ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.316ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.293ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.274ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.172ms
+	PostAssetChangesProfiler: 15.792ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.603ms
+	UnloadStreamsBegin: 0.355ms
+	PersistCurrentRevisions: 0.570ms
+	GenerateScriptTypeHashes: 5.972ms
+	GenerateScriptTypeSerializationHashes: 11.013ms
+	Untracked: 2402.444ms
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 3.29 ms, found 4 plugins.
+Asset Pipeline Refresh (id=6fb0520b45c4a874aaffdca59650a018): Total: 0.062 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:69)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:101)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 69)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:103)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 103)
+
+SK_Goat_white took 5 damage. Health: 15/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Goat_white took 5 damage. Health: 10/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Goat_white took 5 damage. Health: 5/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Goat_white took 5 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Sheep_cream took 5 damage. Health: 15/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Sheep_cream took 5 damage. Health: 10/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Sheep_cream took 5 damage. Health: 5/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Sheep_cream took 5 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+SK_Goat_white took 20 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            21.119 ms
+	Integration:            84.927 ms
+	Integration of assets:  0.030 ms
+	Thread Wait Time:       0.091 ms
+	Total Operation Time:   106.168 ms
+Unloading 26 unused Assets / (51.0 KB). Loaded Objects now: 12247.
+Memory consumption went from 0.80 GB to 0.80 GB.
+Total: 55.221300 ms (FindLiveObjects: 3.204300 ms CreateObjectMapping: 1.134400 ms MarkObjects: 49.965700 ms  DeleteObjects: 0.146200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 3.72 ms, found 4 plugins.
+Asset Pipeline Refresh (id=f7b27a5899588bf44a386b1615cf1669): Total: 0.053 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=33ed66d200e34494694d59ba3cb97e5e): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
