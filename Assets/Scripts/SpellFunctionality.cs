@@ -131,6 +131,13 @@ public class SpellFunctionality : MonoBehaviour
         return;
     }
 
+    PlatformBehavior platform = spell.GetComponentInChildren<PlatformBehavior>();
+    if (platform != null)
+    {
+        platform.CreatePlatform(Camera.main);
+        return;
+    }
+
     //If the spell is the axe then it will call the swing function from the axe behavior script
     AxeBehavior axe = spell.GetComponentInChildren<AxeBehavior>();
     if (axe != null)
