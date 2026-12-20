@@ -13,6 +13,7 @@ public class EnemyMovement : MonoBehaviour
     public int choiceWeight = 1; // Weight for the random attack choice
     public int dodgeDirection; // used to decide which direction to dodge in the dodge function L/R
     private NavMeshAgent navMeshAgent;
+    private Rigidbody enemyRigidbody;
     private Animator animator;
     private GameObject weaponObject;
     private float nextAttackTime = 0f;
@@ -20,11 +21,21 @@ public class EnemyMovement : MonoBehaviour
     private bool dodgeDestinationChosen;
     private Vector3 dodgeDestination;
     private float stunnedUntilTime;
+    private Coroutine knockbackRoutine;
 
     void Start()
     {
         navMeshAgent = GetComponent<NavMeshAgent>();
-        navMeshAgent.stoppingDistance = attackRange * 0.8f; // Stops cleanly inside attackRange
+        enemyRigidbody = GetComponent<Rigidbody>();
+        if (navMeshAgent != null)
+        {
+            navMeshAgent.stoppingDistance = attackRange * 0.8f; // Stops cleanly inside attackRange
+        }
+
+        if (navMeshAgent != null && enemyRigidbody != null)
+        {
+            enemyRigidbody.isKinematic = true;
+        }
         // navMeshAgent.updateRotation = false; //without it the enemy looks opposite direction of the player when moving
 
         animator = GetComponentInChildren<Animator>(); // used to make the enemny have animations
@@ -59,6 +70,11 @@ public class EnemyMovement : MonoBehaviour
 
     void Update()
     {
+        if (knockbackRoutine != null)
+        {
+            return;
+        }
+
         if (Time.time < stunnedUntilTime)
         {
             StopMoving();
@@ -115,6 +131,85 @@ public class EnemyMovement : MonoBehaviour
 
         stunnedUntilTime = Mathf.Max(stunnedUntilTime, Time.time + duration);
         StopMoving();
+    }
+
+    public void KnockBack(Vector3 direction, float force, float stunDuration)
+    {
+        if (enemyRigidbody == null)
+        {
+            Debug.LogError("Enemy needs a Rigidbody for shield knockback.", this);
+            return;
+        }
+
+        if (stunDuration <= 0f || knockbackRoutine != null)
+        {
+            return;
+        }
+
+        knockbackRoutine = StartCoroutine(
+            KnockbackRoutine(direction, force, stunDuration));
+    }
+
+    private IEnumerator KnockbackRoutine(Vector3 direction, float force, float stunDuration)
+    {
+        Vector3 startingPosition = transform.position;
+        bool pauseAgent = navMeshAgent != null &&
+            navMeshAgent.enabled &&
+            navMeshAgent.isOnNavMesh;
+        bool wasKinematic = enemyRigidbody.isKinematic;
+
+        if (pauseAgent)
+        {
+            navMeshAgent.isStopped = true;
+            navMeshAgent.enabled = false;
+        }
+
+        if (animator != null)
+        {
+            animator.SetBool("IsWalking", false);
+        }
+
+        enemyRigidbody.isKinematic = false;
+        direction.y = 0f;
+        if (direction.sqrMagnitude < 0.001f)
+        {
+            direction = transform.forward;
+        }
+
+        enemyRigidbody.AddForce(direction.normalized * force, ForceMode.Impulse);
+        stunnedUntilTime = Mathf.Max(stunnedUntilTime, Time.time + stunDuration);
+
+        yield return new WaitForSeconds(stunDuration);
+
+        enemyRigidbody.linearVelocity = Vector3.zero;
+        enemyRigidbody.angularVelocity = Vector3.zero;
+        enemyRigidbody.isKinematic = wasKinematic;
+
+        if (pauseAgent)
+        {
+            Vector3 recoveryPosition;
+            if (!NavMesh.SamplePosition(
+                transform.position,
+                out NavMeshHit navHit,
+                3f,
+                navMeshAgent.areaMask))
+            {
+                recoveryPosition = startingPosition;
+            }
+            else
+            {
+                recoveryPosition = navHit.position;
+            }
+
+            enemyRigidbody.position = recoveryPosition;
+            navMeshAgent.enabled = true;
+            if (!navMeshAgent.Warp(recoveryPosition))
+            {
+                Debug.LogWarning("Enemy NavMeshAgent could not return to the recovery position.", this);
+            }
+        }
+
+        knockbackRoutine = null;
     }
 
 

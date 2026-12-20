@@ -1,34 +1,34 @@
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 25412)
-VBCSCompiler prewarm took 17.18 ms
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 126128)
+VBCSCompiler prewarm took 19.08 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima" at "2026-12-16T13:46:32.2608652Z"
 Built from '6000.6/staging' branch; Version is '6000.6.2f1 (770e33f6875c) revision 7802419'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 15892 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima" at "2026-12-19T19:12:45.6291263Z"
 Process architecture: x64
-Date: 2026-12-16T13:46:32Z
+Date: 2026-12-19T19:12:45Z
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 34104, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              e43832445352486891392f2e0b91afc8
+  Session Id:              51c059a0a22d4cbcb5463f86b30a2912
   Correlation Id:          d6d4a04dbfd8739d59f9524b57a47ac6
-  External correlation Id: 1521653426116913083
+  External correlation Id: 2053963869249204447
   Machine Id:              ZKKM2ZeYzcrC9nKecvcZNepNPWU=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-anima" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima-notifications" at "2026-12-16T13:46:32.3242407Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-anima" (connect: 0.00s, validation: 0.00s, handshake: 0.09s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-anima-notifications" at "2026-12-19T19:12:45.7211707Z"
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token -6y0Vnla0T...
+[Licensing::Module] Successfully updated the access token NEi1_YIEbY...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 2476051603492-jm2569-UnityProStuXXXX
   Product: Unity Student
   Type: Assigned
   Expiration: 2027-09-23T20:25:38Z
-[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 0.08s
+[Licensing::Module] Licensing Background thread has ended after 0.11s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Unity.exe
@@ -44,7 +44,7 @@ LicenseClient-anima
 -hubSessionId
 7a93d346-a573-44f4-b3d6-16e71a433017
 -accessToken
--6y0Vnla0Tv2TewBZZcw01heGcgHOI4aYOvDaWGRT28002f
+NEi1_YIEbYuMP87f2OOpGkGXhLfgXuSUI97vpaskBvE002f
 Successfully changed project path to: C:\Users\anima\OneDrive\Desktop\Unity-Projects\Second-Half
 C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -84,24 +84,24 @@ C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [9636]  Target information:
+Player connection [114516]  Target information:
 
-Player connection [9636]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 785118434 [EditorId] 785118434 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [114516]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 656916200 [EditorId] 656916200 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [9636]  * "[IP] 172.18.240.1 [Port] 55504 [Flags] 2 [Guid] 785118434 [EditorId] 785118434 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [114516]  * "[IP] 172.18.240.1 [Port] 55504 [Flags] 2 [Guid] 656916200 [EditorId] 656916200 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [9636]  * "[IP] 192.168.191.1 [Port] 55504 [Flags] 2 [Guid] 785118434 [EditorId] 785118434 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [114516]  * "[IP] 192.168.191.1 [Port] 55504 [Flags] 2 [Guid] 656916200 [EditorId] 656916200 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [9636]  * "[IP] 192.168.62.1 [Port] 55504 [Flags] 2 [Guid] 785118434 [EditorId] 785118434 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [114516]  * "[IP] 192.168.62.1 [Port] 55504 [Flags] 2 [Guid] 656916200 [EditorId] 656916200 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [9636]  * "[IP] 192.168.1.161 [Port] 55504 [Flags] 2 [Guid] 785118434 [EditorId] 785118434 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [114516]  * "[IP] 192.168.1.161 [Port] 55504 [Flags] 2 [Guid] 656916200 [EditorId] 656916200 [Version] 1048832 [Id] WindowsEditor(7,Lunar) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [9636] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [9636] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [114516] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [114516] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-40588" after 0.1 seconds.
+[Package Manager] Connected to IPC stream "Upm-120260" after 0.3 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 Initialising UDS system complete:
@@ -412,12 +412,15 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
+Got setting from build profile YAML, name `Color Space`, value `1`
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56588
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56260
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
@@ -425,7 +428,7 @@ Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.763393 seconds.
+Registered in 0.815011 seconds.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 Package Manager log level set to [2]
@@ -565,24 +568,24 @@ Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Got setting from build profile YAML, name `Color Space`, value `1`
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  2.435 seconds
-Domain Reload Profiling: 6338ms
-	BeginReloadAssembly (320ms)
-		CreateAndSetChildDomain (3ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (276ms)
-	initialDomainReloadingComplete (1051ms)
-	LoadAllAssembliesAndSetupDomain (2248ms)
-		LoadAssemblies (318ms)
-		TypeCache.Refresh (2125ms)
-			TypeCache.ScanAssembly (1720ms)
-		AnalyzeDomain (1ms)
-	FinalizeReload (2437ms)
+- Finished resetting the current domain, in  2.315 seconds
+Domain Reload Profiling: 6422ms
+	BeginReloadAssembly (343ms)
+		CreateAndSetChildDomain (8ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (289ms)
+	initialDomainReloadingComplete (1165ms)
+	LoadAllAssembliesAndSetupDomain (2302ms)
+		LoadAssemblies (336ms)
+		TypeCache.Refresh (2172ms)
+			TypeCache.ScanAssembly (1736ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (2317ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (110ms)
-			ProcessInitializeOnLoadAttributes (132ms)
-			ProcessInitializeOnLoadMethodAttributes (772ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (132ms)
+			ProcessInitializeOnLoadAttributes (133ms)
+			ProcessInitializeOnLoadMethodAttributes (781ms)
 [Licensing::Client] Successfully resolved entitlement details
 Got setting from build profile YAML, name `Color Space`, value `1`
 Application.AssetDatabase Initial Refresh Start
@@ -651,109 +654,110 @@ Application.AssetDatabase Initial Refresh Start
     com.unity.collections@6.6.0 (location: C:\Users\anima\OneDrive\Desktop\Unity-Projects\Second-Half\Library\PackageCache\com.unity.collections@10fff0607388)
     com.unity.test-framework.performance@6.6.0 (location: C:\Users\anima\OneDrive\Desktop\Unity-Projects\Second-Half\Library\PackageCache\com.unity.test-framework.performance@0a60b857a52e)
 [Subsystems] No new subsystems found in resolved package list.
-[Package Manager] Done registering packages in 0.02 seconds
+[Package Manager] Done registering packages in 0.04 seconds
 Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
-ExitCode: 0 Duration: 0s916ms
+ExitCode: 0 Duration: 0s890ms
 [757/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (0.87 seconds), 1 items updated, 971 evaluated
-AssetDatabase: script compilation time: 2.144209s
+*** Tundra build success (0.84 seconds), 1 items updated, 971 evaluated
+AssetDatabase: script compilation time: 2.055957s
 Begin MonoManager ReloadAssembly
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 66.63 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 66.32 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.091 seconds
-Domain Reload Profiling: 4122ms
-	BeginReloadAssembly (423ms)
-		DisableScriptedObjects (80ms)
-		CreateAndSetChildDomain (160ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (71ms)
-	LoadAllAssembliesAndSetupDomain (2513ms)
-		LoadAssemblies (2247ms)
-		TypeCache.Refresh (156ms)
-			TypeCache.ScanAssembly (144ms)
-		AnalyzeDomain (84ms)
-			BuildScriptInfoCaches (72ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (1092ms)
+- Finished resetting the current domain, in  1.049 seconds
+Domain Reload Profiling: 4183ms
+	BeginReloadAssembly (419ms)
+		DisableScriptedObjects (86ms)
+		CreateAndSetChildDomain (158ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (2622ms)
+		LoadAssemblies (2376ms)
+		TypeCache.Refresh (143ms)
+			TypeCache.ScanAssembly (129ms)
+		AnalyzeDomain (74ms)
+			BuildScriptInfoCaches (62ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1050ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (111ms)
+			BeforeProcessingInitializeOnLoad (99ms)
 			ProcessInitializeOnLoadAttributes (359ms)
-			ProcessInitializeOnLoadMethodAttributes (66ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
 			AfterProcessingInitializeOnLoad (8ms)
-		AwakeInstancesAfterBackupRestoration (28ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
 Starting new worker id: 0 with log in C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=3614158f776967f4d9dfb1b3d6d6a2c6): Total: 17.200 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=b476a98e73559a84d8dd920f65367d40): Total: 17.831 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=11765 ms
-		Asset DB Callback time: managed=87 ms, native=39 ms
-		Scripting: domain reloads=1, domain reload time=3098 ms, compile time=2146 ms, other=63 ms
-		Project Asset Count: scripts=1484, non-scripts=2726
+		Asset DB Process Time: managed=0 ms, native=12338 ms
+		Asset DB Callback time: managed=70 ms, native=62 ms
+		Scripting: domain reloads=1, domain reload time=3241 ms, compile time=2058 ms, other=60 ms
+		Project Asset Count: scripts=1493, non-scripts=2862
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 41.727ms
-	ApplyChangesToAssetFolders: 0.711ms
-	Scan: 417.820ms
-	Collect global state as custom dependencies: 28.370ms
-	CategorizeScriptCompilationAssets: 2232.736ms
-	ProcessAssetsWithTransientArtifactChanges: 79.254ms
-	CategorizeAssets: 51.726ms
-	CompileScripts: 2146.427ms
-	ImportOutOfDateAssets: 1180.517ms (1167.478ms without children)
-		ReloadNativeAssets: 0.229ms
-		UnloadImportedAssets: 0.605ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.900ms
-		ImportSchedulerStart: 11.300ms
-	PostProcessAllAssets: 87.229ms
-		MonoPostProcessAllAssets: 87.167ms
-			SyncVS.PostprocessSyncProject 47.341ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.994ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.848ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.896ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.950ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.794ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.567ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.296ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.264ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.215ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.198ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.179ms
-	UnloadStreamsBegin: 1.764ms
-	PersistCurrentRevisions: 0.158ms
-	GenerateScriptTypeHashes: 1.240ms
-	GenerateScriptTypeSerializationHashes: 2.504ms
-	Untracked: 10887.715ms
+	InvokePackagesCallback: 65.121ms
+	ApplyChangesToAssetFolders: 0.976ms
+	Scan: 365.139ms
+	Collect global state as custom dependencies: 30.089ms
+	CategorizeScriptCompilationAssets: 2150.737ms
+	ProcessAssetsWithTransientArtifactChanges: 69.461ms
+	CategorizeAssets: 119.130ms
+	CompileScripts: 2058.174ms
+	ImportOutOfDateAssets: 1139.537ms (1126.422ms without children)
+		ReloadNativeAssets: 0.255ms
+		UnloadImportedAssets: 0.608ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.969ms
+		ImportSchedulerStart: 11.280ms
+	PostProcessAllAssets: 70.134ms
+		MonoPostProcessAllAssets: 70.044ms
+			SyncVS.PostprocessSyncProject 34.956ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 17.738ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.954ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.727ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.855ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.759ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.543ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.292ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.235ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.211ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.175ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.171ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.105ms
+	UnloadStreamsBegin: 1.761ms
+	PersistCurrentRevisions: 0.148ms
+	GenerateScriptTypeHashes: 1.639ms
+	GenerateScriptTypeSerializationHashes: 3.029ms
+	Untracked: 11725.333ms
 
 Application.AssetDatabase Initial Refresh End
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Scanning for USB devices : 2.774ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Scanning for USB devices : 4.862ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-Second-Half
-Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 32 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/SampleScene.unity'
-	Deserialize:            65.139 ms
-	Integration:            330.182 ms
-	Integration of assets:  3.975 ms
+	Deserialize:            56.714 ms
+	Integration:            363.473 ms
+	Integration of assets:  3.897 ms
 	Thread Wait Time:       0.021 ms
-	Total Operation Time:   399.317 ms
-Unloading 6619 unused Assets / (3.6 MB). Loaded Objects now: 10479.
-Memory consumption went from 458.7 MB to 455.1 MB.
-Total: 12.295800 ms (FindLiveObjects: 0.940100 ms CreateObjectMapping: 0.343800 ms MarkObjects: 7.042800 ms  DeleteObjects: 3.568800 ms)
+	Total Operation Time:   424.104 ms
+Unloading 6618 unused Assets / (8.0 MB). Loaded Objects now: 10569.
+Memory consumption went from 462.3 MB to 454.3 MB.
+Total: 15.315600 ms (FindLiveObjects: 2.243100 ms CreateObjectMapping: 0.498500 ms MarkObjects: 7.587800 ms  DeleteObjects: 4.556800 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
 Worker ready: AssetImportWorkerHW0 0
@@ -765,703 +769,215 @@ This project uses Input Manager, which is marked for deprecation. To manage inpu
 <RI> Initializing input.
 Using Windows.Gaming.Input
 <RI> Input initialized.
-[Project] Loading completed in 37.658 seconds
-	Project init time: 				35.708 seconds
+[Project] Loading completed in 38.995 seconds
+	Project init time: 				36.880 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.134 seconds
-		Asset Database init time: 		1.412 seconds
-		Global illumination init time: 	0.007 seconds
-		Assemblies load time: 			11.279 seconds
-		Unity extensions init time: 	0.035 seconds
-		Asset Database refresh time: 	17.201 seconds
-	Scene opening time: 			1.635 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797428829869,"processId":40588,"projectLoad":37.6578602,"projectInit":35.7078525,"templateInit":0.0,"packageManagerInit":0.1337036,"assetDatabaseInit":1.4117193,"globalIlluminationInit":0.0071265,"assembliesLoad":11.279025,"unityExtensionsInit":0.0347512,"assetDatabaseRefresh":17.2008116,"sceneOpening":1.6354704}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797428829869,"processId":40588,"editorVersion":"6000.6.2f1 (770e33f6875c)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
-Asset Pipeline Refresh (id=06ad124adc826ce428b4d4fab4fad57b): Total: 0.110 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Start Indexing on Editor startup
-[Indexing] Starting Initial Indexing for Assets
-Created GICache directory at C:/Users/anima/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.030s, timestamps: [39.152 - 39.182]
+		Package Manager init time: 		0.282 seconds
+		Asset Database init time: 		1.585 seconds
+		Global illumination init time: 	0.011 seconds
+		Assemblies load time: 			11.998 seconds
+		Unity extensions init time: 	0.048 seconds
+		Asset Database refresh time: 	17.832 seconds
+	Scene opening time: 			1.723 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797707604579,"processId":120260,"projectLoad":38.995343,"projectInit":36.8797734,"templateInit":0.0,"packageManagerInit":0.2822278,"assetDatabaseInit":1.584635,"globalIlluminationInit":0.0114474,"assembliesLoad":11.9978746,"unityExtensionsInit":0.0482769,"assetDatabaseRefresh":17.8320371,"sceneOpening":1.7225251}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797707604580,"processId":120260,"editorVersion":"6000.6.2f1 (770e33f6875c)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+
+Asset Pipeline Refresh (id=147eec4363ebb2b4ca81f8c51a7affc3): Total: 0.360 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=359 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1493, non-scripts=2862
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.278ms
+	ApplyChangesToAssetFolders: 0.215ms
+	Collect global state as custom dependencies: 1.900ms
+	ProcessAssetsWithTransientArtifactChanges: 1.139ms
+	CategorizeAssets: 258.560ms
+	ImportOutOfDateAssets: 1.382ms (0.382ms without children)
+		ReloadNativeAssets: 0.108ms
+		UnloadImportedAssets: 0.191ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.390ms
+		ImportSchedulerStart: 0.308ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.883ms
+	UnloadStreamsBegin: 5.292ms
+	PersistCurrentRevisions: 0.159ms
+	Untracked: 50.873ms
+
+Created GICache directory at C:/Users/anima/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.035s, timestamps: [40.683 - 40.718]
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "-6y0Vnla"... (expires: 2026-12-16T14:36:03Z)
-Starting new worker id: 1 with log in C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half/Logs/AssetImportWorkerHW1.log
-[Worker0] Imported GUID: 4eb57f29cdf0989439289321998330c9 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP/FarmAnimals.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2ec1928432db785dec281de83691d272') in 0.1415666 seconds
-Starting new worker id: 2 with log in C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half/Logs/AssetImportWorkerHW2.log
-[Worker0] Imported GUID: aa85b9ee9f802e2429561d9dfb771c4d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/scripts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e002c089e7c93506f18302b15cb9048f') in 0.0295108 seconds
+[Licensing::Module] Successfully updated access token: "NEi1_YIE"... (expires: 2026-12-19T19:30:40Z)
 UPID Received '893f0fdb-5d07-4aa9-99a7-210eb76c72e0'.
-[Worker0] Imported GUID: 4f9eebc977b93d641a58f15164948196 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3d227fd582fb7525b5be02616707c658') in 0.1226566 seconds
-[Worker0] Imported GUID: 5cd23cf3de9c5fe4c96eb62848e713ff - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '80e9f44c78cfb87ffe7fd2cbb31c44f1') in 0.0189114 seconds
-[Worker0] Imported GUID: 7120212368df17b4e9cae9947a5b26de - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Turn_90_R_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3e5cf7742442d9a2abfd89756c7c51b2') in 0.0449275 seconds
-[Worker0] Imported GUID: 57faa93c78c612941bc501835a1e9a92 - Path: Assets/UrsaAnimation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e870f4154b4754066affcccede282195') in 0.0153331 seconds
-[Worker0] Imported GUID: 62465f0c0ce6b8d41afb089a7ef04c75 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Texture/AnimalFarmTexture.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '02c4949b7758ab8f4787d3eeda0ebcfd') in 0.0492977 seconds
-[Worker0] Imported GUID: 831240f18fe8d9a488c354036ca5f045 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Hit_Reaction.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4ce1a5ca377e98806193ae4e30c6c027') in 0.0181242 seconds
-[Worker0] Imported GUID: 8a197b663e1790e41a48e0defe752fd5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard/Terrain Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9f80495f4fd6ec5ba5253b11887a618b') in 0.048402 seconds
-[Worker0] Imported GUID: 2195d9e1ab5c3f54a84283a7ece93ab5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Attack01.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '72cfc5e22e8593d57a8b879808567f2f') in 0.0387018 seconds
-[Worker0] Imported GUID: 488c03491053eaf4a80e80ffa94eba16 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Run_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bd2e696f4817569eb20c833ea20714a4') in 0.0205031 seconds
-[Worker0] Imported GUID: 0322c9b0c4f4d93418d648ec9405b63d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_cream.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '77a81f7b52db503739538341aae4654f') in 0.0441578 seconds
 [Licensing::Client] Successfully resolved entitlement details
-[Worker0] Imported GUID: 3889ba245243e0a46853f93f93136ebc - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '63788f39b4faed0e4b2c56b7e8b90388') in 0.0181047 seconds
-[Worker0] Imported GUID: 843a7482b6a5cae469e1a1ccc551eaca - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Documentation/LOW POLY CUBE Goat and Sheep Pack .pdf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e53d70a7e6cc66431415ca983d1779fb') in 0.0216401 seconds
-[Worker0] Imported GUID: d4d6ee78313566d4fb5c9a6ce2e66e80 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_cream.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '39b7bd8c922206f8212a20822eb6248d') in 0.0492443 seconds
-[Worker0] Imported GUID: 1f8729ffe5e3ebb45b5c6b50bc6a2cec - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9d5710949821ecc46dbc9a82c824717f') in 0.0527836 seconds
-[Worker0] Imported GUID: a107f71b05219ec4285cf365949b7c0d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/HDRP_AnimalsSampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2d6c963d52d754ba86e6dc466410ee2c') in 0.0285372 seconds
-[Worker0] Imported GUID: f5c8b6dc56a8e634a8f2a0cfbee2941d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '46f72ec466981995e84876f4f3023f5c') in 0.0445248 seconds
-[Worker0] Imported GUID: 132af50868257144abba51e33ec101d5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/AnimControllers - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '54713a78bd0c28f91f6cfaf11372ab45') in 0.0190415 seconds
-[Worker0] Imported GUID: 8177852d00ab54349a32bc2c64b92982 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bf0a34d14fd55baf3d9288de3b083758') in 0.0161415 seconds
-[Worker0] Imported GUID: 75d8250dcd76b5c4585ac0f6e52b941a - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Death.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a47ae809778e82edd47aea85ebf8a2bc') in 0.0220046 seconds
-[Worker0] Imported GUID: 89340c34cb7cd124883d3f31b9835bfd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '955aaf53818dfa9aed4b7199623bd421') in 0.0416764 seconds
-[Worker0] Imported GUID: 8e81865652933154d883c8ae3d09a28e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP/Terrain Material.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bebd1cdcbfac8352333c7a0e99346d7a') in 0.0369473 seconds
-[Worker0] Imported GUID: 766174185b42e074c8ee60be3a2feccd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Trot_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9902bd2a76c7ce53fe06d7483e055c6b') in 0.0231107 seconds
-[Worker0] Imported GUID: a81fc2a688b4d0041adb5dded692c30a - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8bf8040af9a80eeb096290095d5189ca') in 0.0132777 seconds
-[Worker0] Imported GUID: 7ac0f4727b8b02d4b8fd471d4dc47304 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '258b7170bc841eed1f0689eab5d3c5ae') in 0.068853 seconds
-[Worker0] Imported GUID: dc647f23abfab5f4194f7af522daeae0 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/Terrain.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '06c0c175d474c3ae69b611ffd4a3e476') in 0.0831561 seconds
-[Worker0] Imported GUID: a52ce8bbc2bad69488c22d5dac6ae565 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Run_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6a7f4ff78d361fe637de8470edbed3c9') in 0.0324195 seconds
-[Worker0] Imported GUID: c36cdfacfaab1584c887c605bc8e7b2f - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'dc9e690ade8fb0bec536213efd99e894') in 0.0588448 seconds
-[Worker0] Imported GUID: 3e89f59f6f209494882f484ccfa4ab63 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Turn_90_L_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6a8dcbec88265494247167db8a0ee2a0') in 0.0269527 seconds
-[Worker0] Imported GUID: d681849af56b3394bb275ff7f9c69313 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Shuffle_R.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bfe31bcc0d3eece9159284bdd6af6a6f') in 0.0368081 seconds
-[Worker0] Imported GUID: 3ab0e21c33b0ce843a633314801aa277 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Documentation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '34c1c83a9740b4c79afcc5999662a5e3') in 0.0174609 seconds
-[Worker0] Imported GUID: b3ea17671cc3d9b44a6b6fc1f80bc532 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c2b64dc8c46f418ef2cf30933125ffa3') in 0.0246646 seconds
-[Worker0] Imported GUID: d77baf7a885e5ba468c61b2c23c81842 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'de75f53a275b5528277e40d74edec0ac') in 0.0234243 seconds
-[Worker0] Imported GUID: e7372f65b12825f45a4f3f20772bfef0 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'be1eb5513db65a49152509763e802609') in 0.0184031 seconds
-[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a3fe3e5594893efeb8a50f20fac6593d') in 0.0294111 seconds
-[Worker0] Imported GUID: 7e5010bff315c6e4c8a413f69e3d6458 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/scripts/AnimationController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '86ab86baf9a2e9d91a826a3530c088b0') in 0.0271076 seconds
-[Worker0] Imported GUID: 687eef2afe919234cb876851176975eb - Path: Assets/Scripts/EnemyHealth.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd9896eed947106d9287f6245469962ee') in 0.0236708 seconds
-[Worker0] Imported GUID: c81ff0882f483e64885b11ca9bcdd1c2 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Stand_to_Sit.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8677ee7134dd1164dfad7def65986b48') in 0.0275928 seconds
-[Worker0] Imported GUID: 16b4f3c93da49f34ca1b7ec12c187c67 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Walk_Backwards.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a9cab57840bbf7012570d1ab7218f0a2') in 0.0274676 seconds
-[Worker0] Imported GUID: 01049c768abe718419b85597b661418b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '445271113d4767ac56a802e368c11d10') in 0.0207521 seconds
-[Worker0] Imported GUID: 230084b44a05ee949a64aa7586742d4b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh/Goat&Sheep - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5a0e460e522d7e9e6fd3d720c080d269') in 0.0204278 seconds
-[Worker0] Imported GUID: 81a6c471c16a72e449db911b680aa2dd - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_Standard/FarmAnimals.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f44e4c305ff80242b2b153958af22f51') in 0.0317828 seconds
-[Worker0] Imported GUID: 1e9b727ac31618b44870970470ffe290 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/Additive - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0b40746a07734fb780a07a6a5d862b93') in 0.0202751 seconds
-[Worker0] Imported GUID: b4db6fab728ed814aaf915627ca50e74 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Idle_Variation.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e7f6ce04a9eb5af0fcdc3bf4653fa20b') in 0.0338387 seconds
-[Worker0] Imported GUID: eca8aca02bcec1f48966bd55075ee445 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Eating.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b9d9e83a6c5928a0c6dede16147de957') in 0.0289075 seconds
-[Worker0] Imported GUID: 1215e98cc02a91340b3a9af5af091f14 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/AnimControllers/Goat&SheepAnimCont.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd30d4b3d18efdf00c55028ba6be20958') in 0.0381304 seconds
-[Worker0] Imported GUID: a3bee5b2ffd08d5458a00d54a6cbfaed - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/Terrain.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd6b07bd102b750cb1b23a0adc655cad4') in 0.0418502 seconds
-[Worker0] Imported GUID: 15e24ac1c7aad3f47b8f5ea840c5ca26 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Material_URP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4238796cf844cf5e0fbf67861b5a6ab8') in 0.0231486 seconds
-[Worker0] Imported GUID: 6a18c3187843bd14691b835987ad355e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Walk_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ee4ad9ecc5b633c307ee9b39baf667d2') in 0.0327275 seconds
-[Worker0] Imported GUID: 15617d3e171881e4b8207a0c27ee8517 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Trot_Forward_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ad502f21849032f9e387d1a5ac0cbb46') in 0.027897 seconds
-[Worker0] Imported GUID: df3af5747d531304e89c20324a6ef018 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Shuffle_L.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '05e3a25d60c32cf3a1e27028b095ae3d') in 0.0253704 seconds
-[Worker0] Imported GUID: 3a096d745469e9c44a64830c8e398881 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Idle.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e5fc8e3ab89078243820df56d663ae3f') in 0.0257721 seconds
-[Worker0] Imported GUID: e44d74e2a421a234a8dd8e678e05902e - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/Additive/GoatSheep_Eyes_Blink.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '04db1a4132650e43db0503d28e0a19f8') in 0.0250199 seconds
-[Worker0] Imported GUID: 4cbbc501de1c85143808523406bd895b - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Walk_Forward.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '69af58885c7a20972164393d0d83a25c') in 0.0269566 seconds
-[Worker0] Imported GUID: dd9bc54cea4af434cb23e69b53cb197f - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/RootMotion/GoatSheep_Walk_Backwards_RM.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'abdb5f2018abed0ccacbc76824e7b875') in 0.0216707 seconds
-[Worker0] Imported GUID: f32fc89859f16ec49bc857008a5ed9c5 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Sheep_white.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d603b42712113e4a0390fa2168970a9') in 0.0437388 seconds
-[Worker0] Imported GUID: ea8e3150aaf723646bf17c43bc3920c2 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0318d4b26ca3f47c67db8dd88adb9b17') in 0.0145104 seconds
-[Worker0] Imported GUID: 3edcf70af3303894482eb673a57b1198 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_URP/SK_Goat_dark.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5721e525b7b15676fc03701584903ebc') in 0.0512749 seconds
-[Worker0] Imported GUID: 37ab5ee15ddf4eb4d85c2d2b26fc8276 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Sk_mesh/Goat&Sheep/SK_Goat_Sheep.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '42d186928329af161d2caac07fa01aea') in 0.1277941 seconds
-[Worker0] Imported GUID: 652e40a0bdd7f8042a17f933cdd49666 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Animation/Goat&Sheep/GoatSheep_Sit_to_Stand.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd3af305d7e4616459f694d102d8f88e2') in 0.0291926 seconds
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=5a96472343e97724b876e26f8f4d0748): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Request Asset Garbage Collect because used heap size increased from 454.1 MB to 0.70 GB, exceeding the threshold of 256.0 MB.
+Unloading 27 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 137 unused Assets / (181.8 KB). Loaded Objects now: 12002.
+Memory consumption went from 0.69 GB to 0.69 GB.
+Total: 15.819900 ms (FindLiveObjects: 0.937600 ms CreateObjectMapping: 0.215200 ms MarkObjects: 13.441900 ms  DeleteObjects: 0.915300 ms)
+
+Starting new worker id: 1 with log in C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: b8258ad8e7d7d154097bd8abf7f9aa60 - Path: Assets/Scripts/FPSController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '561a80910d266cbad128795b92cd34f3') in 0.1379307 seconds
+Starting new worker id: 2 with log in C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3d080cc219702f33541cc955b76f46d1') in 0.023295 seconds
+[Worker0] Imported GUID: 152f607844f5c85448d61b704ae48189 - Path: Assets/Scripts/SpellFunctionality.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd7b31b4e3594212c040e14a1d33b3bb8') in 0.0160856 seconds
+[Worker0] Imported GUID: 1b2715dc96f53194b8842d753874c170 - Path: Assets/Scripts/ShieldBehavior.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a01ce19434a10966d3bb91b80119f010') in 0.0182091 seconds
+[Worker0] Imported GUID: c54bde414fbdea9479878c39742d2716 - Path: Assets/Scripts/BarsFunctionality.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '06d6d45d5096a18f19607895b8b1c1cc') in 0.0152129 seconds
+[Worker0] Imported GUID: 0b7d96a278ab0df4a889814199ff24a9 - Path: Assets/Scripts/AxeBehavior.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c1d41cbbd86fae3fc0f07b83712db65a') in 0.0148797 seconds
 Worker ready: AssetImportWorkerHW2 2
 Worker ready: AssetImportWorkerHW1 1
-TrimDiskCacheJob: Current cache size 0mb
-Asset Pipeline Refresh (id=11603eea724613846b4ed731f66fdd43): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Worker2] Imported GUID: 0b7d96a278ab0df4a889814199ff24a9 - Path: Assets/Scripts/AxeBehavior.cs - Importer: PreviewImporter -> (ImportResultId: 'be4eda81e809b74ceb1692634100add6') in 0.0365637 seconds
-[Licensing::Client] Successfully resolved entitlement details
-
-[main 2026-12-16T13:52:29.302Z] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: C:\Users\anima\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\node-compile-cache\main, active: C:\Users\anima\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\node-compile-cache\main\v24.22.3-x64-c7cbf323)
-[main 2026-12-16T13:52:29.328Z] StorageMainService: creating application shared storage
-[main 2026-12-16T13:52:29.483Z] [shared storage] Creating shared storage database at 'c:\Users\anima\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
-[main 2026-12-16T13:52:29.483Z] [shared storage] Initializing fallback application storage (path: c:\Users\anima\AppData\Roaming\Code\User\globalStorage\state.vscdb)
-[main 2026-12-16T13:52:29.513Z] [shared storage] Fallback application storage initialized with 202 items
-[main 2026-12-16T13:52:29.937Z] update#setState idle
-[main 2026-12-16T13:52:29.970Z] AgentHostProcessManager: agent host started
-(node:36104) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
-(Use `Code --trace-deprecation ...` to show where the warning was created)
-[main 2026-12-16T13:52:33.023Z] [AgentHost:stderr] (node:10056) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
-(Use `Code --trace-deprecation ...` to show where the warning was created)
-
-[main 2026-12-16T13:52:59.966Z] update#setState checking for updates
-[main 2026-12-16T13:53:00.082Z] update#setState idle
-[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
-[Licensing::Client] Successfully resolved entitlement details
-Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
-WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
-ExitCode: 0 Duration: 5s841ms
-[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-[963/971    1s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
-Assets\Scripts\SpellFunctionality.cs(21,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
-
-Assets\Scripts\SpellFunctionality.cs(124,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
-
-Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
-
-Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
-
-Assets\Scripts\MarkSpellBehavior.cs(13,18): warning CS0414: The field 'MarkSpellBehavior.launched' is assigned but its value is never used
-
-Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
-[965/971    3s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
-Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
-
-processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-
-1 processor(s) skipped this assembly
-
-running Unity.Jobs.CodeGen.JobsILPostProcessor
-[966/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
-[967/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
-[968/971    3s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
-Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
-
-processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
-
-1 processor(s) skipped this assembly
-
-running Unity.Jobs.CodeGen.JobsILPostProcessor
-*** Tundra build success (5.79 seconds), 6 items updated, 971 evaluated
-Assets\Scripts\SpellFunctionality.cs(21,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
-Assets\Scripts\SpellFunctionality.cs(124,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
-Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
-Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
-Assets\Scripts\MarkSpellBehavior.cs(13,18): warning CS0414: The field 'MarkSpellBehavior.launched' is assigned but its value is never used
-Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
-Total cache size 268411597
-Total cache size after purge 268411597, took 00:00:00.5754102
-Reloading assemblies after forced synchronous recompile.
-Begin MonoManager ReloadAssembly
-Refreshing native plugins compatible for Editor in 51.00 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-Native extension for WebGL target not found
-[MODES] ModeService[none].Initialize
-[MODES] ModeService[none].LoadModes
-ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  2.260 seconds
-Domain Reload Profiling: 3998ms
-	BeginReloadAssembly (854ms)
-		DisableScriptedObjects (220ms)
-		CreateAndSetChildDomain (340ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (79ms)
-	LoadAllAssembliesAndSetupDomain (780ms)
-		LoadAssemblies (518ms)
-		TypeCache.Refresh (13ms)
-		AnalyzeDomain (219ms)
-			BuildScriptInfoCaches (188ms)
-			ResolveRequiredComponents (27ms)
-	FinalizeReload (2261ms)
-		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (338ms)
-			ProcessInitializeOnLoadAttributes (549ms)
-			ProcessInitializeOnLoadMethodAttributes (82ms)
-			AfterProcessingInitializeOnLoad (8ms)
-		AwakeInstancesAfterBackupRestoration (797ms)
-Refreshing native plugins compatible for Editor in 2.95 ms, found 4 plugins.
-
-Asset Pipeline Refresh (id=22e5e06e0fe2d1241bf6c64955698d24): Total: 22.489 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-	(Values over 0.05ms)
-	Summary:
-		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=2649 ms
-		Asset DB Callback time: managed=197 ms, native=38 ms
-		Scripting: domain reloads=1, domain reload time=8996 ms, compile time=10605 ms, other=0 ms
-		Project Asset Count: scripts=1484, non-scripts=2726
-		Asset File Changes: new=0, changed=1, moved=0, deleted=0
-		Scan Filter Count: 0
-	InvokeCustomDependenciesCallbacks: 0.251ms
-	InvokePackagesCallback: 22.511ms
-	ApplyChangesToAssetFolders: 0.696ms
-	Scan: 54.043ms
-	Collect global state as custom dependencies: 6.369ms
-	OnSourceAssetsModified: 5.474ms
-	CategorizeScriptCompilationAssets: 0.120ms
-	ProcessAssetsWithTransientArtifactChanges: 10.932ms
-	CategorizeAssets: 139.043ms
-	CompileScripts: 10605.273ms
-	ImportOutOfDateAssets: 2326.360ms (2319.733ms without children)
-		CollectScriptTypesHashes: 6.180ms
-		ReloadNativeAssets: 1.395ms
-		UnloadImportedAssets: 3.211ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.729ms
-		ImportSchedulerStart: 1.239ms
-	PostProcessAllAssets: 196.325ms
-		XRBuildSystem.XRAssetImported 0.604ms
-		VCAutoAddAssetPostprocess 0.526ms
-		PostProcessCallbackCreateDeferredMaterials 0.244ms
-		ShaderAssetModifiedCallback 0.162ms
-		WindowTitlePostprocess 0.124ms
-		MonoPostProcessAllAssets: 193.133ms
-			AssetPostprocessor.OnPostprocessAllAssets 119.598ms
-			SyncVS.PostprocessSyncProject 18.228ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 17.113ms
-			AssetChangedListener.OnPostprocessAllAssets 6.032ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.672ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.125ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.857ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.479ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.217ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.035ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.895ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.749ms
-			MaterialPostprocessor.OnPostprocessAllAssets 0.729ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.594ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.526ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.503ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.475ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.351ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 0.334ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.329ms
-			PostProcessor.OnPostprocessAllAssets 0.321ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.273ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.238ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.231ms
-			AssetEvents.OnPostprocessAllAssets 0.209ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 0.182ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.182ms
-			SamplePostprocessor.OnPostprocessAllAssets 0.178ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.158ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.143ms
-			ThemePostprocessor.OnPostprocessAllAssets 0.143ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.136ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.135ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.086ms
-	PostAssetChangesProfiler: 15.387ms
-	GatherAllCurrentPrimaryImportResultRevisions: 0.767ms
-	UnloadStreamsBegin: 7.133ms
-	PersistCurrentRevisions: 0.145ms
-	GenerateScriptTypeHashes: 5.835ms
-	GenerateScriptTypeSerializationHashes: 10.307ms
-	Untracked: 9078.118ms
-
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Client] Successfully resolved entitlement details
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Unloading 38 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            8.856 ms
-	Integration:            42.830 ms
-	Integration of assets:  0.016 ms
-	Thread Wait Time:       -0.004 ms
-	Total Operation Time:   51.698 ms
-Unloading 109 unused Assets / (16.9 MB). Loaded Objects now: 11689.
-Memory consumption went from 0.71 GB to 0.69 GB.
-Total: 40.867800 ms (FindLiveObjects: 1.102600 ms CreateObjectMapping: 0.482900 ms MarkObjects: 24.457500 ms  DeleteObjects: 14.356900 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
-Scanning for USB devices : 3.928ms
-Scanning for USB devices : 2.736ms
-Scanning for USB devices : 2.955ms
-Scanning for USB devices : 3.291ms
-[main 2026-12-16T14:13:25.379Z] [AgentHost:stderr] Telemetry property: tool_names has been trimmed to 8192, the original length is 8197
-Telemetry property: tool_names has been trimmed to 8192, the original length is 8197
-
-[main 2026-12-16T14:13:31.336Z] [AgentHost:stderr] Telemetry property: tool_names has been trimmed to 8192, the original length is 11464
-Telemetry property: tool_names has been trimmed to 8192, the original length is 11464
-
-Asset Pipeline Refresh (id=d55d39a40caa8084f8902794c4a7f8d2): Total: 0.045 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=0babe359521b209498882e4828b583f5): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.018 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
-Refreshing native plugins compatible for Editor in 2.53 ms, found 4 plugins.
-Asset Pipeline Refresh (id=602536340d6806748b706ef93662c276): Total: 0.138 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '1ea19271d3742d95bba851a2becd72ee') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=dc975b925b6c1fec0b9f10a298fe2f88 StaticDependenciesID=d2473abf79c1393a6b7fad6d1dfbfc07 
-Refreshing native plugins compatible for Editor in 2.12 ms, found 4 plugins.
-Asset Pipeline Refresh (id=34f576be814577844922390a620b0253): Total: 0.111 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
-
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
-
-Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            7.374 ms
-	Integration:            36.376 ms
-	Integration of assets:  0.012 ms
-	Thread Wait Time:       0.008 ms
-	Total Operation Time:   43.769 ms
-Unloading 178 unused Assets / (262.8 KB). Loaded Objects now: 11718.
-Memory consumption went from 0.71 GB to 0.71 GB.
-Total: 38.959100 ms (FindLiveObjects: 1.231000 ms CreateObjectMapping: 0.439700 ms MarkObjects: 35.563100 ms  DeleteObjects: 1.142300 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
-Refreshing native plugins compatible for Editor in 2.61 ms, found 4 plugins.
-Asset Pipeline Refresh (id=fdc680b68959e8e4db22d37116c44aa2): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '3f9f5a9b13e9b55579a5be8f0396f581') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=e9c802f5c4c6533ca9e1bc1aeb98c22d StaticDependenciesID=214f946d72165c2d5d5b19ae2acc7f39 
-Refreshing native plugins compatible for Editor in 2.00 ms, found 4 plugins.
-Asset Pipeline Refresh (id=3c45d8b3e2a0ca14f80b5889210cd6ea): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-SK_Goat_white took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            2.861 ms
-	Integration:            25.559 ms
-	Integration of assets:  0.006 ms
-	Thread Wait Time:       0.006 ms
-	Total Operation Time:   28.433 ms
-Unloading 579 unused Assets / (5.5 MB). Loaded Objects now: 10463.
-Memory consumption went from 0.71 GB to 0.70 GB.
-Total: 23.825500 ms (FindLiveObjects: 0.991700 ms CreateObjectMapping: 0.264700 ms MarkObjects: 21.128800 ms  DeleteObjects: 1.063400 ms)
-
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
-Asset Pipeline Refresh (id=dce1634de5fae7c45891ff748a704eec): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '7f12c9f8afe6ef8ee69cec04f750f966') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=9aff1800b8e3ff54d85a5f106a106fa7 StaticDependenciesID=7badec21975fdc216684b5fe7fc7f3c3 
-Refreshing native plugins compatible for Editor in 2.18 ms, found 4 plugins.
-Asset Pipeline Refresh (id=6b43e14374e2c2a489f53f2ab31e885b): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
-
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
-
-SK_Goat_white took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SK_Goat_white took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            5.045 ms
-	Integration:            26.671 ms
-	Integration of assets:  0.009 ms
-	Thread Wait Time:       0.004 ms
-	Total Operation Time:   31.729 ms
-Unloading 177 unused Assets / (503.5 KB). Loaded Objects now: 11786.
-Memory consumption went from 0.71 GB to 0.71 GB.
-Total: 23.217000 ms (FindLiveObjects: 0.982800 ms CreateObjectMapping: 0.257400 ms MarkObjects: 21.369900 ms  DeleteObjects: 0.274600 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
-Asset Pipeline Refresh (id=b8066cb381ba79949b1f92b755d42eec): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '80382b47e50432f59291af571a64829b') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=bbd71d9458cb0b014a223a8f34aa4bb2 StaticDependenciesID=c9112fc11899053210792dff9a04000d 
-Asset Pipeline Refresh (id=60a4ec5d79ea60541bea0194961740b8): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
-
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
-
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
-
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
-
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:31)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:70)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/BarsFunctionality.cs Line: 31)
-
-Not enough blood to cast the spell.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:LogWarning (object)
-SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:72)
-SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:58)
-
-(Filename: Assets/Scripts/SpellFunctionality.cs Line: 72)
-
-SK_Goat_white took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SK_Goat_white took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SK_Sheep_cream took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SK_Goat_dark took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SK_Sheep_cream1 took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SK_Sheep_cream took 20 damage. Health: 0/20
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SpearGuard took 20 damage. Health: 80/100
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SpearGuard took 20 damage. Health: 60/100
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SpearGuard took 20 damage. Health: 40/100
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SpearGuard took 20 damage. Health: 20/100
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-SpearGuard took 20 damage. Health: 0/100
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:33)
-AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
-
-(Filename: Assets/Scripts/EnemyHealth.cs Line: 33)
-
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            5.072 ms
-	Integration:            24.849 ms
-	Integration of assets:  0.005 ms
-	Thread Wait Time:       0.012 ms
-	Total Operation Time:   29.937 ms
-Unloading 177 unused Assets / (198.2 KB). Loaded Objects now: 11784.
-Memory consumption went from 0.71 GB to 0.71 GB.
-Total: 23.530400 ms (FindLiveObjects: 1.297600 ms CreateObjectMapping: 0.323300 ms MarkObjects: 21.268100 ms  DeleteObjects: 0.273800 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=19e71f16ae3f65f438fc55fb3ed46279): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 [Licensing::Client] Successfully resolved entitlement details
 Project ID request failed, Reason: The requested URL returned error: 401 (401).
 Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/893f0fdb-5d07-4aa9-99a7-210eb76c72e0", HTTP error code 401
 .[Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "pYgZHN-G"... (expires: 2026-12-16T16:35:24Z)
+[Licensing::Module] Successfully updated access token: "Ea2wZXEV"... (expires: 2026-12-19T21:30:22Z)
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 UPID Received '893f0fdb-5d07-4aa9-99a7-210eb76c72e0'.
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Scanning for USB devices : 9.339ms
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
 [Licensing::Client] Successfully resolved entitlement details
-Scanning for USB devices : 2.736ms
-[main 2026-12-16T15:09:18.451Z] update#setState checking for updates
-[main 2026-12-16T15:09:19.999Z] update#setState idle
-Scanning for USB devices : 5.268ms
-Scanning for USB devices : 6.739ms
-Asset Pipeline Refresh (id=cd770b67e362e3a4f9fb8d6452660001): Total: 0.074 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Scanning for USB devices : 4.056ms
+Scanning for USB devices : 3.711ms
+Scanning for USB devices : 4.269ms
+Scanning for USB devices : 4.646ms
+Asset Pipeline Refresh (id=28e81871b72eba843a3cc73363645698): Total: 0.021 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=58553eb91c7c6b34b86faa9a1350c452): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Opening scene 'Assets/Scenes/Castle.unity'
+Unloading 20 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Castle.unity'
+	Deserialize:            19.096 ms
+	Integration:            52.535 ms
+	Integration of assets:  0.211 ms
+	Thread Wait Time:       -0.137 ms
+	Total Operation Time:   71.705 ms
+Unloading 1233 unused Assets / (21.9 MB). Loaded Objects now: 11270.
+Memory consumption went from 0.70 GB to 0.68 GB.
+Total: 31.496700 ms (FindLiveObjects: 0.864100 ms CreateObjectMapping: 0.998900 ms MarkObjects: 26.424400 ms  DeleteObjects: 2.903300 ms)
+
+[Worker2] Imported GUID: 4d8e5d8325a076d42980fdba9d5fda5c - Path: Assets/Prefabs/Player.prefab - Importer: PreviewImporter -> (ImportResultId: 'ada5e18da7e0aed1052ac3c2a8d58967') in 1.134592 seconds
 Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.016 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
-Refreshing native plugins compatible for Editor in 2.22 ms, found 4 plugins.
-Asset Pipeline Refresh (id=47142cd1522eb3d4c9ac21e29e09227d): Total: 0.099 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-MonoPathRemapper: Attempts to remap: 47905; Successful remaps: 19074
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 2.24 ms, found 4 plugins.
+Asset Pipeline Refresh (id=7f589dc8cbcbbde40ad4d297eee51b08): Total: 0.273 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity' with importer (DefaultImporter)
+Imported 'GUID: 73f629ec952d890449d459e383315bf3' -> (Import Result ID: '8f35be41e00a9a711e057f19f6429bd6') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=9205015ca2ea9cc5bc1c4de31a824ea2 DependenciesID=0abdf6c1e6a555d9e0b81e8ee58085c6 StaticDependenciesID=7c6292adb693972b40ea72d65f2009c5 
+Asset Pipeline Refresh (id=912d2b79dd2aa6c42af3cab44eeee466): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker1] Imported GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cb2843ca777b72782674f38b75769f7f') in 0.2102621 seconds
+[Worker2] Imported GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter -> (ImportResultId: 'e158a92ec4161085d6eef3a9a7ca618e') in 0.0188545 seconds
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000003000000000000000' -> (Import Result ID: 'adc998f96e15c3e716d1b2bb32cb4707') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f000288eab4d423778547d37d97a06b9 DependenciesID=d521f0ee169bfffb356f785501f7c4e0 StaticDependenciesID=9ae0f441d0fed9162daefbe497e20473 
+Asset Pipeline Refresh (id=22b70d73f3f61ca4f933936587197f85): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity' with importer (DefaultImporter)
+Imported 'GUID: 73f629ec952d890449d459e383315bf3' -> (Import Result ID: 'a341f2d65b8afebe294439137ca2d434') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9205015ca2ea9cc5bc1c4de31a824ea2 DependenciesID=e500759ee4ccb9df6a86ee134796e83b StaticDependenciesID=e2e5c1b70f8bdb3254ebae4c8e7b7a14 
+Refreshing native plugins compatible for Editor in 2.02 ms, found 4 plugins.
+Asset Pipeline Refresh (id=a2cc8a06a986be14cbf0d46f9c502c6d): Total: 0.039 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker2] Imported GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '277fe8d04e68eb422735784106e24284') in 0.080606 seconds
+Opening scene 'Assets/Scenes/SampleScene.unity'
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/SampleScene.unity'
+	Deserialize:            19.643 ms
+	Integration:            124.521 ms
+	Integration of assets:  0.069 ms
+	Thread Wait Time:       0.200 ms
+	Total Operation Time:   144.433 ms
+Unloading 951 unused Assets / (4.5 MB). Loaded Objects now: 12047.
+Memory consumption went from 0.71 GB to 0.71 GB.
+Total: 17.208300 ms (FindLiveObjects: 1.251700 ms CreateObjectMapping: 0.255700 ms MarkObjects: 14.123300 ms  DeleteObjects: 1.180700 ms)
+
+Opening scene 'Assets/Scenes/Castle.unity'
+Unloading 57 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Castle.unity'
+	Deserialize:            5.013 ms
+	Integration:            27.296 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   32.327 ms
+Unloading 975 unused Assets / (25.0 MB). Loaded Objects now: 11939.
+Memory consumption went from 0.73 GB to 0.71 GB.
+Total: 14.582800 ms (FindLiveObjects: 1.343200 ms CreateObjectMapping: 0.285500 ms MarkObjects: 11.687300 ms  DeleteObjects: 0.812800 ms)
+
+[Worker2] Imported GUID: 62465f0c0ce6b8d41afb089a7ef04c75 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Texture/AnimalFarmTexture.png - Importer: PreviewImporter -> (ImportResultId: 'f61d8f8e510e3bae2590c8580d6d7c64') in 0.0365253 seconds
+[Worker2] Imported GUID: 4f9eebc977b93d641a58f15164948196 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_dark.prefab - Importer: PreviewImporter -> (ImportResultId: '40202adead7fe2c862bb4366e8e01d7f') in 2.3895337 seconds
+[Worker1] Imported GUID: f5c8b6dc56a8e634a8f2a0cfbee2941d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Goat_white.prefab - Importer: PreviewImporter -> (ImportResultId: 'df546b9f45581c7125f03048ed73adb7') in 2.4283624 seconds
+[Worker2] Imported GUID: 0322c9b0c4f4d93418d648ec9405b63d - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_cream.prefab - Importer: PreviewImporter -> (ImportResultId: '2fd847fa2fa1880cbba1ea5664264c3d') in 0.0365634 seconds
+[Worker1] Imported GUID: 7ac0f4727b8b02d4b8fd471d4dc47304 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_dark.prefab - Importer: PreviewImporter -> (ImportResultId: '7ae9df300540c73f81af44f51d5bc399') in 0.0394472 seconds
+[Worker1] Imported GUID: c36cdfacfaab1584c887c605bc8e7b2f - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/SK_Sheep_white.prefab - Importer: PreviewImporter -> (ImportResultId: '16356229a2ec5fc28eb0cd8d20de4d25') in 0.037691 seconds
+[Worker2] Imported GUID: dc647f23abfab5f4194f7af522daeae0 - Path: Assets/UrsaAnimation/LOW POLY CUBIC - Goat and Sheep Pack/Prefabs_Standard/Terrain.prefab - Importer: PreviewImporter -> (ImportResultId: '1a5c103d8f68fb356bfd1a74074f1560') in 0.0843923 seconds
+[Worker1] Imported GUID: 43c7c63f7c5114c5d93aa0fa0e4e5f3c - Path: Assets/Materials/MedievalCharactersPack/Prefabs/URP/Knight.prefab - Importer: PreviewImporter -> (ImportResultId: '0a24a9803a571587603e40325434b5a5') in 0.0792936 seconds
+[Worker2] Imported GUID: 6c413d2711f174bee801fbae711462f4 - Path: Assets/Materials/MedievalCharactersPack/Prefabs/URP/Farmer.prefab - Importer: PreviewImporter -> (ImportResultId: '7f13ebc2c5779deda2b242ab3ade09a9') in 0.1396408 seconds
+Loaded scene 'Library/Unused/953d5c7d62fa83146a6919d772e314a1'
+	Deserialize:            0.228 ms
+	Integration:            0.866 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   1.106 ms
+Unloading 91 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 451 unused Assets / (1.4 MB). Loaded Objects now: 12236.
+Memory consumption went from 0.70 GB to 0.70 GB.
+Total: 13.964700 ms (FindLiveObjects: 0.922200 ms CreateObjectMapping: 0.294200 ms MarkObjects: 12.027000 ms  DeleteObjects: 0.385400 ms)
+
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.08 seconds
+Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 150 unused Assets / (93.1 KB). Loaded Objects now: 12213.
+Memory consumption went from 0.70 GB to 0.70 GB.
+Total: 13.725900 ms (FindLiveObjects: 0.964900 ms CreateObjectMapping: 0.255100 ms MarkObjects: 11.968500 ms  DeleteObjects: 0.223900 ms)
+
+[Worker2] Imported GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset - Importer: PreviewImporter -> (ImportResultId: 'f416edd8db93fae58df5dd6bf27602e6') in 0.0132418 seconds
+[Worker2] Imported GUID: 088e661527f099f42bd8ee0b6d3d8944 - Path: Assets/Materials/MedievalCharactersPack/Samples/URP - Importer: PreviewImporter -> (ImportResultId: '52df0c85b5304fa220bb2f723cff686b') in 0.0135082 seconds
+[Worker2] Imported GUID: 80a1a026d5c40014b8e82ace7d0a4032 - Path: Assets/Materials/MedievalCharactersPack/Samples/URP/Animations - Importer: PreviewImporter -> (ImportResultId: '597f6ee33a50dafa9ef59323121fcb33') in 0.0123882 seconds
+[Worker2] Imported GUID: 69d5d13cff89346d8b2a398bd74a6268 - Path: Assets/Materials/MedievalCharactersPack/Samples/URP/Animations/CharacterAnimator.controller - Importer: PreviewImporter -> (ImportResultId: '4d852c6c2934b68cb99502108da06b29') in 0.0132697 seconds
+[Worker2] Imported GUID: 0434925d1b034400da142e72b8d62470 - Path: Assets/Materials/MedievalCharactersPack/Meshes/Archer.fbx - Importer: PreviewImporter -> (ImportResultId: '73b3f05eca15a5b104cf69a965b9bb91') in 0.1821012 seconds
+[Worker1] Imported GUID: 017c1709e9f3544788fad4bab245c12c - Path: Assets/Materials/MedievalCharactersPack/Meshes/Farmer.fbx - Importer: PreviewImporter -> (ImportResultId: 'efa848761e81cf008820a0b6bd678169') in 0.1820302 seconds
+[Worker2] Imported GUID: 0f2bd3539c0c84d8a961ae6f2f6d1b79 - Path: Assets/Materials/MedievalCharactersPack/Meshes/Knight.fbx - Importer: PreviewImporter -> (ImportResultId: 'e9648fd26b1130f4175b6c5c32b146ae') in 0.0901354 seconds
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000003000000000000000' -> (Import Result ID: '7412d24a966fe22095a755b5d0d7234e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f000288eab4d423778547d37d97a06b9 DependenciesID=6e2ae85857c8d8ab360f2122c7a64ac5 StaticDependenciesID=282b964853bac233158018ef5519dfea 
+Importing 'GUID: e83707caf42c6426ebb8e584516b8896 - Path: Assets/Materials/MedievalCharactersPack/Materials/URP/Mat_Trim.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e83707caf42c6426ebb8e584516b8896' -> (Import Result ID: '4ce0f325d9a4765fca029941895809fb') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=587cf7eaac6488696a66a2ffbc9164cc DependenciesID=c9bdad2d125a928c796d9a46ce8ef274 StaticDependenciesID=52bd209dbb91f49fc8ff1d4acc61df77 
+Importing 'GUID: 1beb35a25bfe44a66a9364a96e2ede3f - Path: Assets/Materials/MedievalCharactersPack/Materials/URP/Mat_Gem.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1beb35a25bfe44a66a9364a96e2ede3f' -> (Import Result ID: 'f03afb7d848afa278747eb302f27f5c3') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=6438d07563a97711f01d097720b754dc DependenciesID=1228a1bed7c20d3b60de73e1c78e9ffc StaticDependenciesID=7ba112738e0592fd049978d402558010 
+Importing 'GUID: 0eb0a2ee8e03543db84ee92cca617c67 - Path: Assets/Materials/MedievalCharactersPack/Materials/URP/Mat_WizardRobe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0eb0a2ee8e03543db84ee92cca617c67' -> (Import Result ID: '94b546b70ad39b7232221cbef3d0645a') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=1f6549d21c4e72e90f45da061cbcf538 DependenciesID=699f8f0b33d0d974f193c6cd66ca8619 StaticDependenciesID=7989f59eaf224fe97ecade88fbebc41d 
+Asset Pipeline Refresh (id=7c33c369c4bb15f479aa465af49c0ede): Total: 0.073 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity' with importer (DefaultImporter)
+Imported 'GUID: 73f629ec952d890449d459e383315bf3' -> (Import Result ID: '1056b4f99dfaa8bc5070bce6cdceeda7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9205015ca2ea9cc5bc1c4de31a824ea2 DependenciesID=da61df051f1f79f22991e396fb1bb3c4 StaticDependenciesID=e29cb24ac2f93174fe4fc87544eadefe 
+Asset Pipeline Refresh (id=a0d84aa7feb9de945bbbe3894ef2c4bf): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker1] Imported GUID: e83707caf42c6426ebb8e584516b8896 - Path: Assets/Materials/MedievalCharactersPack/Materials/URP/Mat_Trim.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '33b559936bbb58f141a75de8f82f0131') in 0.0299117 seconds
+[Worker2] Imported GUID: 0eb0a2ee8e03543db84ee92cca617c67 - Path: Assets/Materials/MedievalCharactersPack/Materials/URP/Mat_WizardRobe.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c87f66c3a545d7d8dffe0dc725d2bbd5') in 0.0308836 seconds
+[Worker2] Imported GUID: 1beb35a25bfe44a66a9364a96e2ede3f - Path: Assets/Materials/MedievalCharactersPack/Materials/URP/Mat_Gem.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9dc10ed476891ef7a16e6225f75d6e9c') in 0.0143907 seconds
+[Worker1] Imported GUID: 73f629ec952d890449d459e383315bf3 - Path: Assets/Scenes/Castle.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '97e3a61a787792091d95436a8c9099c4') in 0.016744 seconds
+Asset Pipeline Refresh (id=cd80583a58b476448bc5110ab216c10f): Total: 0.048 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Scanning for USB devices : 11.015ms
+Scanning for USB devices : 9.675ms
+Scanning for USB devices : 9.309ms
+Scanning for USB devices : 11.346ms
+Scanning for USB devices : 8.200ms
+Scanning for USB devices : 8.960ms
+Scanning for USB devices : 10.207ms
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=14ed3a9e652fbc042bee266c6a4def87): Total: 0.030 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+MonoPathRemapper: Attempts to remap: 40323; Successful remaps: 19308
 Serialized file version minimum: 22, current 23
 [LAYOUT] About to save layout C:\Users\anima\OneDrive\Desktop\Unity-Projects\Second-Half\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/anima/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
 Input System module state changed to: ShutdownInProgress.
 Input Polling Thread exited.
 Input System module state changed to: Shutdown.
-[main 2026-12-16T15:17:27.133Z] Extension host with pid 37960 exited with code: 0, signal: unknown.
 [Physics::Module] Cleanup current backend.
 [Physics::Module] Id: 0xf2b8ea05
 [Licensing::IpcConnector] LicenseClient-anima-notifications channel disconnected successfully.
@@ -1473,16 +989,12 @@ Shut down UDS service system complete
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
 CodeReloadManager destroyed
-abort_threads: Failed aborting id: 00000000000073F0, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 0000000000008E84, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 0000000000008AB8, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 0000000000008E84, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 00000000000073F0, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000008AB8, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 4368
+debugger-agent: Unable to listen on 4404
 Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797434249310,"processId":40588,"allocatedMemory":16827316,"memoryLabels":[{"Default":209774},{"Permanent":15516},{"NewDelete":83969},{"Thread":4197984},{"Manager":824125},{"VertexData":8},{"Geometry":816},{"Shader":863995},{"Material":68},{"TextureCache":152},{"GfxDevice":55968},{"Animation":26496},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":34936},{"Input":45280},{"JobScheduler":256},{"TextLib":30493},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1401112},{"BaseObject":49360},{"Resource":1252},{"Renderer":2376},{"Transform":4685},{"File":16296},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":655894},{"StaticString":3808},{"Utility":2675821},{"PoolAlloc":2312},{"AI":80},{"TypeTree":195780},{"ScriptManager":18984},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7728},{"WebRequest":5910},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":1872},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":434},{"EditorUtility":226235},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4670855},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36965},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12842},{"AssetReference":32},{"IPCStream":32}]}
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797714969950,"processId":120260,"allocatedMemory":16791990,"memoryLabels":[{"Default":222361},{"Permanent":15516},{"NewDelete":85585},{"Thread":4197984},{"Manager":824029},{"VertexData":8},{"Geometry":816},{"Shader":863995},{"Material":68},{"TextureCache":18088},{"GfxDevice":55968},{"Animation":6904},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":17176},{"Input":45280},{"JobScheduler":256},{"TextLib":32299},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1353424},{"BaseObject":50512},{"Resource":1252},{"Renderer":2376},{"Transform":4685},{"File":132299},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":341049},{"StaticString":3808},{"Utility":2675834},{"PoolAlloc":2312},{"AI":80},{"TypeTree":17269},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":2344},{"CloudService":7584},{"WebRequest":5910},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":936},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":375},{"EditorUtility":329627},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4965767},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36965},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12842},{"AssetReference":32},{"IPCStream":32}]}

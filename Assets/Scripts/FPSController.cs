@@ -17,18 +17,23 @@ public class FPSController : MonoBehaviour
     public float dashSpeed = 20f;
     public float dashDuration = 0.2f;
 
-    float dashTimeRemaining;
-    Vector3 dashDirection;
+    [SerializeField, Min(0f)] private float shieldKnockbackForce = 8f;
+    [SerializeField, Min(0f)] private float shieldStunDuration = 1.5f;
 
-    Vector3 moveDirection = Vector3.zero;
-    float rotationX = 0;
+    private float dashTimeRemaining;
+    private Vector3 dashDirection;
+    private bool shieldDashActive;
+    private readonly HashSet<EnemyHealth> enemiesHitThisDash = new HashSet<EnemyHealth>();
+
+    private Vector3 moveDirection = Vector3.zero;
+    private float rotationX;
 
     public bool canMove = true;
 
     
-    CharacterController characterController;
-    BarsFunctionality barsFunctionality;
-    int jumpsRemaining;
+    private CharacterController characterController;
+    private BarsFunctionality barsFunctionality;
+    private int jumpsRemaining;
 
     void Start()
     {
@@ -62,13 +67,18 @@ public class FPSController : MonoBehaviour
         {
             dashDirection = horizontalMove.normalized;
             dashTimeRemaining = dashDuration;
+            shieldDashActive = barsFunctionality != null &&
+                barsFunctionality.HasShieldInRightHand;
+            enemiesHitThisDash.Clear();
         }
 
+        bool dashingThisFrame = false;
         if (dashTimeRemaining > 0f)
         {
+            dashingThisFrame = true;
             moveDirection.x = dashDirection.x * dashSpeed;
             moveDirection.z = dashDirection.z * dashSpeed;
-            dashTimeRemaining -= Time.deltaTime;
+            dashTimeRemaining = Mathf.Max(0f, dashTimeRemaining - Time.deltaTime);
         }
 
         #endregion
@@ -106,6 +116,15 @@ public class FPSController : MonoBehaviour
         #region Handles Rotation
         characterController.Move(moveDirection * Time.deltaTime);
 
+        if (dashingThisFrame && shieldDashActive)
+        {
+            CheckShieldDashHits();
+        }
+        else if (!dashingThisFrame)
+        {
+            shieldDashActive = false;
+        }
+
         if (canMove)
         {
             rotationX += -Input.GetAxis("Mouse Y") * lookSpeed;
@@ -115,5 +134,45 @@ public class FPSController : MonoBehaviour
         }
 
         #endregion
+    }
+
+    private void CheckShieldDashHits()
+    {
+        Vector3 hitCheckPosition = characterController.bounds.center +
+            dashDirection * (characterController.radius + 0.2f);
+        Collider[] nearbyColliders = Physics.OverlapSphere(
+            hitCheckPosition,
+            characterController.radius + 0.3f,
+            Physics.DefaultRaycastLayers,
+            QueryTriggerInteraction.Collide);
+
+        foreach (Collider nearbyCollider in nearbyColliders)
+        {
+            EnemyHealth enemyHealth = nearbyCollider.GetComponentInParent<EnemyHealth>();
+            if (enemyHealth == null || !enemiesHitThisDash.Add(enemyHealth))
+            {
+                continue;
+            }
+
+            EnemyMovement enemyMovement = enemyHealth.GetComponentInParent<EnemyMovement>();
+            if (enemyMovement != null)
+            {
+                Vector3 knockbackDirection =
+                    enemyHealth.transform.position - transform.position;
+                knockbackDirection.y = 0f;
+
+                if (knockbackDirection.sqrMagnitude < 0.001f)
+                {
+                    knockbackDirection = dashDirection;
+                }
+
+                enemyMovement.KnockBack(
+                    knockbackDirection.normalized,
+                    shieldKnockbackForce,
+                    shieldStunDuration);
+            }
+
+            enemyHealth.TakeDamage(20);
+        }
     }
 }

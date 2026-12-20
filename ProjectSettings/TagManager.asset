@@ -11,6 +11,8 @@ TagManager:
   - Lore-Dump
   - Door-1
   - Animal
+  - Door-2
+  - BossKey
   layers:
   - Default
   - TransparentFX

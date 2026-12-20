@@ -14,6 +14,7 @@ int health = 100;
 int blood = 0;
 
 public bool HasBloodForDoubleJump => blood >= 25;
+public bool HasShieldInRightHand => FindShieldInRightHand() != null;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
