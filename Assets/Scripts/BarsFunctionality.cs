@@ -10,8 +10,9 @@ public ProgressBar healthBar;
 public ProgressBar bloodBar;
 //to check its on the right hand to prevent spell from breaking
 [SerializeField] private Transform rightHand;
-int health = 100;
-int blood = 0;
+[SerializeField, Min(0f)] private float conversionRate = 10f;
+private float health = 100f;
+private float blood = 0f;
 
 public bool HasBloodForDoubleJump => blood >= 25;
 public bool HasShieldInRightHand => FindShieldInRightHand() != null;
@@ -19,12 +20,46 @@ public bool HasShieldInRightHand => FindShieldInRightHand() != null;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        bloodBar.SetProgress(0f);
+        UpdateBars();
     }
     // Update is called once per frame
     void Update()
     {
-        
+        float amount = conversionRate * Time.deltaTime;
+
+        if (Input.GetKey(KeyCode.R))
+        {
+            TransferHealthToBlood(amount);
+        }
+        else if (Input.GetKey(KeyCode.T))
+        {
+            TransferBloodToHealth(amount);
+        }
+    }
+
+    private void TransferHealthToBlood(float requestedAmount)
+    {
+        float healthAvailable = Mathf.Max(0f, health - 1f);
+        float amount = Mathf.Min(requestedAmount, Mathf.Min(healthAvailable, 100f - blood));
+
+        health -= amount;
+        blood += amount;
+        UpdateBars();
+    }
+
+    private void TransferBloodToHealth(float requestedAmount)
+    {
+        float amount = Mathf.Min(requestedAmount, Mathf.Min(blood, 100f - health));
+
+        blood -= amount;
+        health += amount;
+        UpdateBars();
+    }
+
+    private void UpdateBars()
+    {
+        healthBar.SetProgress(health / 100f);
+        bloodBar.SetProgress(blood / 100f);
     }
 //to use when spell is being cast 
 public bool TrySpendBlood(int cost)
@@ -36,7 +71,7 @@ public bool TrySpendBlood(int cost)
     }
 
     blood -= cost;
-    bloodBar.SetProgress(blood / 100f);
+    UpdateBars();
     return true;
 }
 void OnTriggerEnter(Collider other){ // 
@@ -49,7 +84,7 @@ void OnTriggerEnter(Collider other){ //
                     return; // Attack was blocked, exit the method
                 }
                 health = Mathf.Max(0, health - 20); //prevent it from going negative
-                healthBar.SetProgress(health /100f);
+                UpdateBars();
                 if (health==0){
                     Destroy(gameObject); //destroy player when health is 0
                     SceneManager.LoadScene(SceneManager.GetActiveScene().name); //reload scene when player dies
@@ -57,7 +92,7 @@ void OnTriggerEnter(Collider other){ //
             }
             if(other.gameObject.CompareTag("Blood")){ //when in contact with blood increase blood bar
                 blood = Mathf.Min(100, blood + 20);
-                bloodBar.SetProgress(blood/100f);
+                UpdateBars();
                 Destroy(other.gameObject); //destroy blood when touched
             }
 

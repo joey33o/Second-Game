@@ -73,3 +73,12 @@ params: {}
 params: {}
 [2026-12-20T20:14:02.847Z][INFO] config:project:get-registries --> 200 (12 ms)
 [2026-12-20T20:14:02.878Z][INFO] project:list-packages --> 200 (211 ms)
+[2026-12-20T20:25:23.629Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T20:25:23.894Z][INFO] project:list-packages --> 200 (266 ms)
+[2026-12-20T20:25:24.202Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-20T20:25:24.350Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-20T20:25:24.360Z][INFO] config:project:get-registries --> 200 (10 ms)
+[2026-12-20T20:25:24.390Z][INFO] project:list-packages --> 200 (188 ms)
