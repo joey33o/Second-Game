@@ -19,6 +19,7 @@ public class FPSController : MonoBehaviour
 
     [SerializeField, Min(0f)] private float shieldKnockbackForce = 8f;
     [SerializeField, Min(0f)] private float shieldStunDuration = 1.5f;
+    [SerializeField, Min(0f)] private float rubblePushForce = 5f;
 
     private float dashTimeRemaining;
     private Vector3 dashDirection;
@@ -134,6 +135,23 @@ public class FPSController : MonoBehaviour
         }
 
         #endregion
+    }
+
+    private void OnControllerColliderHit(ControllerColliderHit hit)
+    {
+        Rigidbody body = hit.collider.attachedRigidbody;
+        if (body == null || body.isKinematic)
+        {
+            return;
+        }
+
+        Vector3 pushDirection = hit.moveDirection;
+        pushDirection.y = 0f;
+
+        if (pushDirection.sqrMagnitude > 0.001f)
+        {
+            body.AddForce(pushDirection.normalized * rubblePushForce, ForceMode.Impulse);
+        }
     }
 
     private void CheckShieldDashHits()

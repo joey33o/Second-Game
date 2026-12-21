@@ -25679,3 +25679,851 @@ Memory consumption went from 1.06 GB to 1.06 GB.
 Total: 28.940400 ms (FindLiveObjects: 1.670200 ms CreateObjectMapping: 0.360500 ms MarkObjects: 25.814400 ms  DeleteObjects: 0.341400 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=71dac7ed0f7135e428f170f5f4a7956d): Total: 0.026 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=003b1ef04dd11c543af6bc686197ed54): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '33d4f5127a4f17e6ac103137871fdcca') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=a161196aedd25ef57e4060a3751e7b73 StaticDependenciesID=e6bb32d0ed55966f2b3b13343dff5355 
+Asset Pipeline Refresh (id=78e18e78929836d468f01badeddd07a2): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:69)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:101)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 69)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:103)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 103)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.995 ms
+	Integration:            33.602 ms
+	Integration of assets:  0.012 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   41.621 ms
+Unloading 193 unused Assets / (5.1 MB). Loaded Objects now: 13524.
+Memory consumption went from 1.07 GB to 1.06 GB.
+Total: 26.600200 ms (FindLiveObjects: 1.672200 ms CreateObjectMapping: 0.303200 ms MarkObjects: 23.680900 ms  DeleteObjects: 0.329000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=d0ed283cf0af3e140a4d1f4df1ff85d1): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'c9f5fb45528dcad951854e663819be0f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=919508f65593edef5a03d666ae8f5258 StaticDependenciesID=ffd73215ad47a4c21d32430dc2cb72f3 
+Asset Pipeline Refresh (id=7ed3cbe56fb824543b91c500f90a8a78): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5.318 ms
+	Integration:            30.759 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.034 ms
+	Total Operation Time:   36.118 ms
+Unloading 176 unused Assets / (3.8 MB). Loaded Objects now: 13524.
+Memory consumption went from 1.07 GB to 1.06 GB.
+Total: 26.034100 ms (FindLiveObjects: 1.482100 ms CreateObjectMapping: 0.305900 ms MarkObjects: 23.292100 ms  DeleteObjects: 0.272600 ms)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=d10a9e78c4c1994439c9fc39a5d68771): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'f751662f699840dc0cb6b1f18886e1f2') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=6fd43d022b678cfe1e710b7260d02b31 StaticDependenciesID=b14f92dac6953187939698346e84299d 
+Refreshing native plugins compatible for Editor in 2.08 ms, found 4 plugins.
+Asset Pipeline Refresh (id=ad66e64c1a3b548459920374a358fb92): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:69)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:101)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 69)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:103)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 103)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            7.647 ms
+	Integration:            30.371 ms
+	Integration of assets:  0.008 ms
+	Thread Wait Time:       0.004 ms
+	Total Operation Time:   38.030 ms
+Unloading 194 unused Assets / (4.5 MB). Loaded Objects now: 13512.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 27.596000 ms (FindLiveObjects: 1.701600 ms CreateObjectMapping: 0.306600 ms MarkObjects: 24.536000 ms  DeleteObjects: 0.317800 ms)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Asset Pipeline Refresh (id=678bb9c1ad26bdd44aa3b7a736ac87e4): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'f50f1ac697db79ba3571eb4e91c9921a') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=1ba7aa03d195b34334c8227ce7053841 StaticDependenciesID=7b36bb58761410e8c38e933f84556184 
+Refreshing native plugins compatible for Editor in 2.09 ms, found 4 plugins.
+Asset Pipeline Refresh (id=79664bf15119e054bafd5dd712e4481e): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            8.862 ms
+	Integration:            46.667 ms
+	Integration of assets:  0.014 ms
+	Thread Wait Time:       0.015 ms
+	Total Operation Time:   55.558 ms
+Unloading 176 unused Assets / (4.4 MB). Loaded Objects now: 13512.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 46.108200 ms (FindLiveObjects: 2.001900 ms CreateObjectMapping: 0.455800 ms MarkObjects: 41.803600 ms  DeleteObjects: 0.508100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=9190023a04d0f1b488aef77d006c700a): Total: 0.051 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=bd620cd4af967544ab4dc76631d9e5ce): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=3a564e18bd8a2c04ebcb41063e7ec994): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Importing 'GUID: 7f10ad889217e7344a9ef22a4902c9ea - Path: Assets/StylizedDarkCastle/Materials/tex_wood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7f10ad889217e7344a9ef22a4902c9ea' -> (Import Result ID: 'e705524c80dec0d43705c501d4f28236') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=197e7c3f6a1bff54c6767f42d5add41e DependenciesID=32bc6756446382f965a0f014417dec2a StaticDependenciesID=5e3f8fb7ea02c186568831e6c93e5d17 
+Refreshing native plugins compatible for Editor in 3.32 ms, found 4 plugins.
+Asset Pipeline Refresh (id=65dc44add8718654989eeda7beebfba9): Total: 0.135 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker5] Imported GUID: a0639df2a2f53ce46ad9eafa160422ed - Path: Assets/Prefabs/Rubble.prefab - Importer: PreviewImporter -> (ImportResultId: '9b91c03bd41d8158c39f6590c00eb4d0') in 0.245185 seconds
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            18.416 ms
+	Integration:            74.529 ms
+	Integration of assets:  0.027 ms
+	Thread Wait Time:       0.013 ms
+	Total Operation Time:   92.985 ms
+Unloading 23 unused Assets / (325.9 KB). Loaded Objects now: 13515.
+Memory consumption went from 1.05 GB to 1.05 GB.
+Total: 62.063900 ms (FindLiveObjects: 2.595500 ms CreateObjectMapping: 0.418300 ms MarkObjects: 57.135400 ms  DeleteObjects: 0.181200 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 3.39 ms, found 4 plugins.
+Asset Pipeline Refresh (id=535163bc4897df4479cb919d90ad6929): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '9b19ad477f0ab9a38e23bc49f234cc47') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=f0e2a7267c9865aff4e2b00efc21d622 StaticDependenciesID=f4617b6a85cff4f67067c0b40ef86802 
+Refreshing native plugins compatible for Editor in 2.92 ms, found 4 plugins.
+Asset Pipeline Refresh (id=5a0e7c7360ff0d34d8bc0a41492701bd): Total: 0.075 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            13.403 ms
+	Integration:            63.833 ms
+	Integration of assets:  0.021 ms
+	Thread Wait Time:       0.110 ms
+	Total Operation Time:   77.366 ms
+Unloading 176 unused Assets / (5.4 MB). Loaded Objects now: 13538.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 57.458500 ms (FindLiveObjects: 3.171600 ms CreateObjectMapping: 0.566000 ms MarkObjects: 51.371100 ms  DeleteObjects: 0.851400 ms)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 3.00 ms, found 4 plugins.
+Asset Pipeline Refresh (id=10b3dde86b7687f41b6526cd03c877f1): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'f9c94fa42ec4bb9c0ceae0265f41437d') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=1be94628744d7220d9a41e8acafa510c StaticDependenciesID=0aaf964624d030668b2a254d31f12609 
+Refreshing native plugins compatible for Editor in 3.27 ms, found 4 plugins.
+Asset Pipeline Refresh (id=81a7f90f80213af48a8cc1ea041edd99): Total: 0.073 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            13.465 ms
+	Integration:            64.900 ms
+	Integration of assets:  0.020 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   78.399 ms
+Unloading 176 unused Assets / (5.9 MB). Loaded Objects now: 13538.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 47.418700 ms (FindLiveObjects: 2.571300 ms CreateObjectMapping: 0.738600 ms MarkObjects: 42.129200 ms  DeleteObjects: 0.494100 ms)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 3.54 ms, found 4 plugins.
+Asset Pipeline Refresh (id=fc0ea097abf4d15418bf7701e38d7acb): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '55adb3e891881dc55bcc2a270986731d') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=5ae698dee34d157f0e191173083b932a StaticDependenciesID=71d15cf2d4d7f282af9481b98ee3d15d 
+Refreshing native plugins compatible for Editor in 2.94 ms, found 4 plugins.
+Asset Pipeline Refresh (id=db29b26b99168704bbde1aac0dd28b07): Total: 0.078 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            13.427 ms
+	Integration:            67.305 ms
+	Integration of assets:  0.051 ms
+	Thread Wait Time:       0.001 ms
+	Total Operation Time:   80.784 ms
+Unloading 176 unused Assets / (6.0 MB). Loaded Objects now: 13538.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 48.298100 ms (FindLiveObjects: 2.614500 ms CreateObjectMapping: 0.424000 ms MarkObjects: 43.187600 ms  DeleteObjects: 0.497100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+AssetDatabase: script compilation time: 0.016155s
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.2f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/2000b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/anima/OneDrive/Desktop/Unity-Projects/Second-Half
+ExitCode: 0 Duration: 5s203ms
+[755/971    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[963/971    4s] Csc Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\EnemyHealth.cs(64,41): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+
+Assets\Scripts\SpellFunctionality.cs(23,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Scripts\SpellFunctionality.cs(155,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+
+Assets\Scripts\MarkSpellBehavior.cs(13,18): warning CS0414: The field 'MarkSpellBehavior.launched' is assigned but its value is never used
+
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+[965/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp.dll, with 127 defines and 347 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[966/971    0s] ILPostProcess Library/Bee/artifacts/2000b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/2000b0aE.dag/Assembly-CSharp-Editor.dll, with 125 defines and 375 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[968/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[970/971    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (5.11 seconds), 6 items updated, 971 evaluated
+Assets\Scripts\EnemyHealth.cs(64,41): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+Assets\Scripts\SpellFunctionality.cs(23,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Scripts\SpellFunctionality.cs(155,27): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Scripts\CreateObj.cs(14,11): warning CS0414: The field 'CreateObj.posZ' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(12,11): warning CS0414: The field 'CreateObj.posX' is assigned but its value is never used
+Assets\Scripts\MarkSpellBehavior.cs(13,18): warning CS0414: The field 'MarkSpellBehavior.launched' is assigned but its value is never used
+Assets\Scripts\CreateObj.cs(13,11): warning CS0414: The field 'CreateObj.posY' is assigned but its value is never used
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 268411597
+Total cache size after purge 268411597, took 00:00:01.1137901
+Refreshing native plugins compatible for Editor in 7.89 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+NullReferenceException: Object reference not set to an instance of an object
+  at UnityEditor.Graphs.Edge.WakeUp () [0x00066] in <1017d47f7fd34d4aa6220b240a29179f>:0 
+  at UnityEditor.Graphs.Graph.DoWakeUpEdges (System.Collections.Generic.List`1[T] inEdges, System.Collections.Generic.List`1[T] ok, System.Collections.Generic.List`1[T] error, System.Boolean inEdgesUsedToBeValid) [0x00028] in <1017d47f7fd34d4aa6220b240a29179f>:0 
+  at UnityEditor.Graphs.Graph.WakeUpEdges (System.Boolean clearSlotEdges) [0x0006f] in <1017d47f7fd34d4aa6220b240a29179f>:0 
+  at UnityEditor.Graphs.Graph.WakeUp (System.Boolean force) [0x000b6] in <1017d47f7fd34d4aa6220b240a29179f>:0 
+  at UnityEditor.Graphs.Graph.WakeUp () [0x00001] in <1017d47f7fd34d4aa6220b240a29179f>:0 
+  at UnityEditor.Graphs.Graph.OnEnable () [0x00001] in <1017d47f7fd34d4aa6220b240a29179f>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.189 seconds
+Domain Reload Profiling: 10108ms
+	BeginReloadAssembly (3462ms)
+		ExecutionOrderSort (3ms)
+		DisableScriptedObjects (647ms)
+		CreateAndSetChildDomain (1757ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (234ms)
+	LoadAllAssembliesAndSetupDomain (1153ms)
+		LoadAssemblies (652ms)
+		TypeCache.Refresh (38ms)
+			TypeCache.ScanAssembly (3ms)
+		AnalyzeDomain (518ms)
+			BuildScriptInfoCaches (459ms)
+			ResolveRequiredComponents (51ms)
+	FinalizeReload (5192ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (8ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			BeforeProcessingInitializeOnLoad (839ms)
+			ProcessInitializeOnLoadAttributes (955ms)
+			ProcessInitializeOnLoadMethodAttributes (165ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (1873ms)
+Importing 'GUID: 4d8e5d8325a076d42980fdba9d5fda5c - Path: Assets/Prefabs/Player.prefab' with importer (PrefabImporter)
+Imported 'GUID: 4d8e5d8325a076d42980fdba9d5fda5c' -> (Import Result ID: '31cb80f158f6615e5e5321a229fdc11e') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d73950e41c790d76eb7460e6a5cacd9 DependenciesID=3d1077928092324d79c077cbadc171a7 StaticDependenciesID=203f2405ac268fd4cd85332d66ac2b97 
+Refreshing native plugins compatible for Editor in 3.66 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=78d3212ff36d66f4483d8a71df53ffdc): Total: 17.813 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=5667 ms
+		Asset DB Callback time: managed=139 ms, native=32 ms
+		Scripting: domain reloads=1, domain reload time=5098 ms, compile time=6869 ms, other=0 ms
+		Project Asset Count: scripts=1494, non-scripts=2883
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 11.860ms
+	ApplyChangesToAssetFolders: 0.817ms
+	Scan: 33.184ms
+	Collect global state as custom dependencies: 16.927ms
+	OnSourceAssetsModified: 0.176ms
+	CategorizeScriptCompilationAssets: 1.181ms
+	ProcessAssetsWithTransientArtifactChanges: 12.074ms
+	CategorizeAssets: 129.536ms
+	CompileScripts: 6869.083ms
+	ImportOutOfDateAssets: 5311.694ms (5213.607ms without children)
+		ImportManagerImport: 86.969ms (6.614ms without children)
+			UpdateCategorizedAssets: 0.108ms
+		CollectScriptTypesHashes: 13.292ms
+		ReloadNativeAssets: 2.536ms
+		UnloadImportedAssets: 4.482ms
+		ReloadImportedAssets: 12.354ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.320ms
+		ImportSchedulerStart: 2.712ms
+	PostProcessAllAssets: 145.877ms
+		PostProcessCallbackCreateDeferredMaterials 1.811ms
+		XRBuildSystem.XRAssetImported 1.105ms
+		RaytracingShaderImportPostprocess 0.256ms
+		VCAutoAddAssetPostprocess 0.186ms
+		PostprocessAssetsUpdateCachedIcon 0.069ms
+		MonoPostProcessAllAssets: 139.402ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 26.863ms
+			SyncVS.PostprocessSyncProject 19.735ms
+			AssetChangedListener.OnPostprocessAllAssets 14.201ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 13.582ms
+			AssetPostprocessor.OnPostprocessAllAssets 10.727ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 5.177ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.513ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.165ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.591ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 2.106ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.065ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.699ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.570ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.143ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.097ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.039ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.015ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.740ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.730ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.708ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.707ms
+			PostProcessor.OnPostprocessAllAssets 0.475ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.467ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.439ms
+			AssetEvents.OnPostprocessAllAssets 0.412ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.396ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.373ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.327ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.317ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.311ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.288ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.288ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.261ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.164ms
+	PostAssetChangesProfiler: 22.182ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.777ms
+	UnloadStreamsBegin: 0.919ms
+	PersistCurrentRevisions: 0.335ms
+	GenerateScriptTypeHashes: 6.613ms
+	GenerateScriptTypeSerializationHashes: 12.675ms
+	Untracked: 5195.812ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker5] Imported GUID: 4d8e5d8325a076d42980fdba9d5fda5c - Path: Assets/Prefabs/Player.prefab - Importer: PreviewImporter -> (ImportResultId: 'fd0eeed3a0b99c8ee713f2efcd90fa33') in 1.439217 seconds
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:69)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:101)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 69)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:103)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 103)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            25.640 ms
+	Integration:            72.896 ms
+	Integration of assets:  0.029 ms
+	Thread Wait Time:       0.013 ms
+	Total Operation Time:   98.579 ms
+Unloading 26 unused Assets / (139.8 KB). Loaded Objects now: 13511.
+Memory consumption went from 1.04 GB to 1.04 GB.
+Total: 50.425800 ms (FindLiveObjects: 2.337400 ms CreateObjectMapping: 0.665200 ms MarkObjects: 45.770300 ms  DeleteObjects: 0.247100 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 3.25 ms, found 4 plugins.
+Asset Pipeline Refresh (id=322f0e6b83c68aa4e8d487fed6a1374f): Total: 0.104 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'aa40b64495acf0b16329026bbc66551d') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=7ca33860291295bc104b446a954a98b3 StaticDependenciesID=f4a1cc85791337ed147f9b1f720838ef 
+Refreshing native plugins compatible for Editor in 3.15 ms, found 4 plugins.
+Asset Pipeline Refresh (id=368dbd7c3d030e147a6921cd645f01b8): Total: 0.090 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            14.618 ms
+	Integration:            104.031 ms
+	Integration of assets:  0.017 ms
+	Thread Wait Time:       0.146 ms
+	Total Operation Time:   118.811 ms
+Unloading 176 unused Assets / (4.0 MB). Loaded Objects now: 13509.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 52.393900 ms (FindLiveObjects: 3.750400 ms CreateObjectMapping: 1.141800 ms MarkObjects: 45.114500 ms  DeleteObjects: 1.034300 ms)
+
+Importing 'GUID: a0639df2a2f53ce46ad9eafa160422ed - Path: Assets/Prefabs/Rubble.prefab' with importer (PrefabImporter)
+Imported 'GUID: a0639df2a2f53ce46ad9eafa160422ed' -> (Import Result ID: 'd241cf97b73cae50a4f5e38413c52528') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=f98f52229d704de2aa94521322dd5613 DependenciesID=6289a55d93b5d5c7d17bb18c3f36f1cf StaticDependenciesID=8eb9426cc53fe3f7246976a62d28094c 
+Refreshing native plugins compatible for Editor in 3.49 ms, found 4 plugins.
+Asset Pipeline Refresh (id=1e7a5babb07eff1459dc6fefd01e95fc): Total: 0.170 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker4] Imported GUID: a0639df2a2f53ce46ad9eafa160422ed - Path: Assets/Prefabs/Rubble.prefab - Importer: PreviewImporter -> (ImportResultId: '42bb1e1329e08487c3f5236131b97172') in 1.35465 seconds
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 4.17 ms, found 4 plugins.
+Asset Pipeline Refresh (id=33f3f2564eddc6e429623e75e40d714b): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            13.492 ms
+	Integration:            59.502 ms
+	Integration of assets:  0.017 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   73.024 ms
+Unloading 20 unused Assets / (269.4 KB). Loaded Objects now: 13488.
+Memory consumption went from 1.05 GB to 1.05 GB.
+Total: 46.518900 ms (FindLiveObjects: 2.736200 ms CreateObjectMapping: 0.416900 ms MarkObjects: 41.783900 ms  DeleteObjects: 0.126200 ms)
+
+Importing 'GUID: a0639df2a2f53ce46ad9eafa160422ed - Path: Assets/Prefabs/Rubble.prefab' with importer (PrefabImporter)
+Imported 'GUID: a0639df2a2f53ce46ad9eafa160422ed' -> (Import Result ID: '274741602b25fc6d8b1fe0027b260599') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=80f018f29bc02262e4b0f607945e4465 DependenciesID=527da46e40461d7f539f8a8414597280 StaticDependenciesID=2cc8742ccfe57533c7826956a2c5e02e 
+Refreshing native plugins compatible for Editor in 3.72 ms, found 4 plugins.
+Asset Pipeline Refresh (id=2172d3fdb9ac8a3428db4d750753d257): Total: 0.132 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker4] Imported GUID: a0639df2a2f53ce46ad9eafa160422ed - Path: Assets/Prefabs/Rubble.prefab - Importer: PreviewImporter -> (ImportResultId: '9ad95c0d360ef5318c669316a05409e7') in 0.0458349 seconds
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            11.440 ms
+	Integration:            54.814 ms
+	Integration of assets:  0.013 ms
+	Thread Wait Time:       0.015 ms
+	Total Operation Time:   66.281 ms
+Unloading 20 unused Assets / (125.4 KB). Loaded Objects now: 13490.
+Memory consumption went from 1.05 GB to 1.05 GB.
+Total: 52.068800 ms (FindLiveObjects: 2.822300 ms CreateObjectMapping: 0.542700 ms MarkObjects: 47.011000 ms  DeleteObjects: 0.142000 ms)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 4.77 ms, found 4 plugins.
+Asset Pipeline Refresh (id=12ac67582b589da4a93ef7b1c45d8233): Total: 0.062 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'c5792e5dbe60e4ef627181ab35cac831') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=a12d659e2e8665b995d17e79debabc1f StaticDependenciesID=bed38182d34d7aa0d51f79d8128c5706 
+Refreshing native plugins compatible for Editor in 3.56 ms, found 4 plugins.
+Asset Pipeline Refresh (id=ce5013966a7b0a542b4feaeca183f4ec): Total: 0.086 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+SK_Sheep_cream took 5 damage. Health: 15/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream took 5 damage. Health: 10/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream took 5 damage. Health: 5/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream took 5 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 15/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 10/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 5/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            10.503 ms
+	Integration:            63.389 ms
+	Integration of assets:  0.031 ms
+	Thread Wait Time:       0.029 ms
+	Total Operation Time:   73.951 ms
+Unloading 175 unused Assets / (3.2 MB). Loaded Objects now: 13495.
+Memory consumption went from 1.07 GB to 1.07 GB.
+Total: 51.016800 ms (FindLiveObjects: 2.835600 ms CreateObjectMapping: 0.680700 ms MarkObjects: 45.401300 ms  DeleteObjects: 0.705500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '8151b601d05d3e12de314c2aa1f82962') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=6180c49ef29638684367d2893c04e070 StaticDependenciesID=5b19720d9149525484b40148944c8e26 
+Refreshing native plugins compatible for Editor in 3.91 ms, found 4 plugins.
+Asset Pipeline Refresh (id=f75b88448ee418b43b0eba10d56b9349): Total: 0.049 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '73181b9c1eac850d9a9380b5fbb8d6d9') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=b57f66776173ef8e3d3536b38c5210a3 StaticDependenciesID=eff6ed08b362b9c6b3fcd454955b1030 
+Refreshing native plugins compatible for Editor in 3.12 ms, found 4 plugins.
+Asset Pipeline Refresh (id=bb37d2969e5142440bc2042c01b67bcd): Total: 0.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Entering Playmode with Reload Scene disabled. If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+BarsFunctionality:TrySpendBlood (int) (at Assets/Scripts/BarsFunctionality.cs:69)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:101)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/BarsFunctionality.cs Line: 69)
+
+Not enough blood to cast the spell.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+SpellFunctionality:CastSelectedSpell () (at Assets/Scripts/SpellFunctionality.cs:103)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:72)
+
+(Filename: Assets/Scripts/SpellFunctionality.cs Line: 103)
+
+SK_Sheep_cream took 5 damage. Health: 15/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream took 5 damage. Health: 10/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream took 5 damage. Health: 5/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream took 5 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 15/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 10/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 5/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SK_Sheep_cream1 took 5 damage. Health: 0/20
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+SpellFunctionality:Punch () (at Assets/Scripts/SpellFunctionality.cs:93)
+SpellFunctionality:Update () (at Assets/Scripts/SpellFunctionality.cs:54)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SpearGuard took 20 damage. Health: 80/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SpearGuard took 20 damage. Health: 60/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SpearGuard took 20 damage. Health: 40/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+SpearGuard took 20 damage. Health: 20/100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnemyHealth:TakeDamage (int) (at Assets/Scripts/EnemyHealth.cs:39)
+AxeBehavior:OnTriggerStay (UnityEngine.Collider) (at Assets/Scripts/AxeBehavior.cs:98)
+
+(Filename: Assets/Scripts/EnemyHealth.cs Line: 39)
+
+Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 11.622500 ms
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            30.769 ms
+	Integration:            82.887 ms
+	Integration of assets:  0.241 ms
+	Thread Wait Time:       -0.005 ms
+	Total Operation Time:   113.891 ms
+Unloading 1605 unused Assets / (6.8 MB). Loaded Objects now: 12226.
+Memory consumption went from 1.07 GB to 1.07 GB.
+Total: 59.431100 ms (FindLiveObjects: 2.587500 ms CreateObjectMapping: 0.625800 ms MarkObjects: 47.761500 ms  DeleteObjects: 6.809500 ms)
+
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            13.332 ms
+	Integration:            70.572 ms
+	Integration of assets:  0.015 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   83.933 ms
+Unloading 9 unused Assets / (189.2 KB). Loaded Objects now: 13178.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 48.545500 ms (FindLiveObjects: 2.554400 ms CreateObjectMapping: 0.556300 ms MarkObjects: 43.701200 ms  DeleteObjects: 0.127500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=9c18653815afea743b175d0a056edbe3): Total: 0.051 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
