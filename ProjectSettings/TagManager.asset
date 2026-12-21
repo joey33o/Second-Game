@@ -13,6 +13,9 @@ TagManager:
   - Animal
   - Door-2
   - BossKey
+  - Teleport
+  - Crate
+  - Summon
   layers:
   - Default
   - TransparentFX
