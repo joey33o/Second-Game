@@ -128,15 +128,20 @@ public class LoreGiver : MonoBehaviour
 
             if (ActiveLine == ScribeYap && SceneManager.GetActiveScene().name == "Castle")
             {
-                GameObject door = GameObject.FindWithTag("Crate");
-                if (door != null)
+                
+                GameObject[] crates = GameObject.FindGameObjectsWithTag("Crate");
+
+                if (crates.Length == 0)
                 {
-                    door.SetActive(false);
+                    Debug.LogWarning("No active objects tagged Crate were found.", this);
                 }
                 else
                 {
-                    Debug.LogWarning("No object tagged Crate was found in the Castle scene.", this);
-                }
+                    foreach (GameObject crate in crates)
+                    {
+                        crate.SetActive(false);
+                    }
+}
             }
 
             ActiveLine = null;

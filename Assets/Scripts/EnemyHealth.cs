@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnemyHealth : MonoBehaviour
 {
@@ -39,6 +40,11 @@ public class EnemyHealth : MonoBehaviour
 
         if (currentHealth == 0)
         {
+            if (IsCastleSoldier())
+            {
+                OpenDoor2IfLastSoldier();
+            }
+
             GameObject door = GameObject.FindWithTag("Door-1");
             if (door != null)
             {
@@ -51,6 +57,34 @@ public class EnemyHealth : MonoBehaviour
             }
             Destroy(gameObject);
         }
+    }
+
+    private void OpenDoor2IfLastSoldier()
+    {
+        foreach (EnemyHealth soldier in FindObjectsOfType<EnemyHealth>())
+        {
+            if (soldier != this && soldier.IsCastleSoldier() && soldier.currentHealth > 0)
+            {
+                return;
+            }
+        }
+
+        GameObject door = GameObject.FindWithTag("Door-2");
+        if (door != null)
+        {
+            door.SetActive(false);
+        }
+        else
+        {
+            Debug.LogWarning("No object tagged Door-2 was found.", this);
+        }
+    }
+
+    private bool IsCastleSoldier()
+    {
+        return SceneManager.GetActiveScene().name == "Castle" &&
+               GetComponent<EnemyMovement>() != null &&
+               GetComponent<BossFight>() == null;
     }
 
 }

@@ -1512,3 +1512,361 @@ Total: 10.156100 ms (FindLiveObjects: 0.900300 ms CreateObjectMapping: 0.186200 
 Prepare: number of updated asset objects reloaded= 0
 EnvironmentDependencyValues requested are different than current active one (requested -> active):
   graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.81 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.947 seconds
+Domain Reload Profiling: 3637ms
+	BeginReloadAssembly (1301ms)
+		ExecutionOrderSort (10ms)
+		DisableScriptedObjects (330ms)
+		ReleaseScriptingObjects (3ms)
+		CreateAndSetChildDomain (250ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (195ms)
+	LoadAllAssembliesAndSetupDomain (1147ms)
+		LoadAssemblies (952ms)
+		TypeCache.Refresh (33ms)
+		AnalyzeDomain (267ms)
+			BuildScriptInfoCaches (256ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (949ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (129ms)
+			ProcessInitializeOnLoadAttributes (368ms)
+			ProcessInitializeOnLoadMethodAttributes (77ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (60ms)
+Refreshing native plugins compatible for Editor in 5.00 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6600 unused Assets / (8.7 MB). Loaded Objects now: 7668.
+Memory consumption went from 429.7 MB to 421.0 MB.
+Total: 13.274600 ms (FindLiveObjects: 1.015400 ms CreateObjectMapping: 0.433600 ms MarkObjects: 8.235800 ms  DeleteObjects: 3.047400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7668.
+Memory consumption went from 430.8 MB to 427.8 MB.
+Total: 8.083400 ms (FindLiveObjects: 0.661600 ms CreateObjectMapping: 0.189700 ms MarkObjects: 6.368600 ms  DeleteObjects: 0.559500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.58 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 7668.
+Memory consumption went from 436.5 MB to 433.4 MB.
+Total: 9.233700 ms (FindLiveObjects: 0.600600 ms CreateObjectMapping: 0.210100 ms MarkObjects: 7.582700 ms  DeleteObjects: 0.518200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.66 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7668.
+Memory consumption went from 442.2 MB to 439.2 MB.
+Total: 6.772300 ms (FindLiveObjects: 0.529000 ms CreateObjectMapping: 0.162900 ms MarkObjects: 5.300000 ms  DeleteObjects: 0.450900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.66 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7668.
+Memory consumption went from 447.9 MB to 444.9 MB.
+Total: 7.900900 ms (FindLiveObjects: 0.505500 ms CreateObjectMapping: 0.153700 ms MarkObjects: 6.454400 ms  DeleteObjects: 0.440500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.98 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7668.
+Memory consumption went from 453.6 MB to 450.6 MB.
+Total: 8.038600 ms (FindLiveObjects: 0.965500 ms CreateObjectMapping: 0.139400 ms MarkObjects: 6.121100 ms  DeleteObjects: 0.519100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.01 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7668.
+Memory consumption went from 459.3 MB to 456.3 MB.
+Total: 7.342100 ms (FindLiveObjects: 0.613200 ms CreateObjectMapping: 0.155600 ms MarkObjects: 5.806600 ms  DeleteObjects: 0.443600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.54 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 7668.
+Memory consumption went from 465.0 MB to 461.9 MB.
+Total: 8.224300 ms (FindLiveObjects: 0.980900 ms CreateObjectMapping: 0.291000 ms MarkObjects: 5.861700 ms  DeleteObjects: 0.807700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.26 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.803 seconds
+Domain Reload Profiling: 2745ms
+	BeginReloadAssembly (598ms)
+		DisableScriptedObjects (86ms)
+		CreateAndSetChildDomain (156ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (108ms)
+	LoadAllAssembliesAndSetupDomain (1201ms)
+		LoadAssemblies (775ms)
+		TypeCache.Refresh (28ms)
+		AnalyzeDomain (330ms)
+			BuildScriptInfoCaches (314ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (804ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (120ms)
+			ProcessInitializeOnLoadAttributes (289ms)
+			ProcessInitializeOnLoadMethodAttributes (59ms)
+			AfterProcessingInitializeOnLoad (10ms)
+		AwakeInstancesAfterBackupRestoration (46ms)
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6600 unused Assets / (7.0 MB). Loaded Objects now: 7671.
+Memory consumption went from 475.4 MB to 468.3 MB.
+Total: 8.443200 ms (FindLiveObjects: 1.080900 ms CreateObjectMapping: 0.363000 ms MarkObjects: 5.163700 ms  DeleteObjects: 1.537100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.13 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.788 seconds
+Domain Reload Profiling: 2100ms
+	BeginReloadAssembly (349ms)
+		DisableScriptedObjects (42ms)
+		CreateAndSetChildDomain (60ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (80ms)
+	LoadAllAssembliesAndSetupDomain (853ms)
+		LoadAssemblies (501ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (250ms)
+			BuildScriptInfoCaches (240ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (789ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (122ms)
+			ProcessInitializeOnLoadAttributes (290ms)
+			ProcessInitializeOnLoadMethodAttributes (68ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (41ms)
+Refreshing native plugins compatible for Editor in 2.35 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6600 unused Assets / (5.5 MB). Loaded Objects now: 7674.
+Memory consumption went from 482.3 MB to 476.8 MB.
+Total: 7.565800 ms (FindLiveObjects: 0.709400 ms CreateObjectMapping: 0.379700 ms MarkObjects: 4.890100 ms  DeleteObjects: 1.312900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7674.
+Memory consumption went from 483.4 MB to 480.4 MB.
+Total: 6.956400 ms (FindLiveObjects: 0.486400 ms CreateObjectMapping: 0.156800 ms MarkObjects: 5.321600 ms  DeleteObjects: 0.644100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.22 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7674.
+Memory consumption went from 489.1 MB to 486.1 MB.
+Total: 9.824600 ms (FindLiveObjects: 1.039400 ms CreateObjectMapping: 0.206000 ms MarkObjects: 7.847700 ms  DeleteObjects: 0.435600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.04 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 7674.
+Memory consumption went from 494.8 MB to 491.7 MB.
+Total: 8.549400 ms (FindLiveObjects: 0.626400 ms CreateObjectMapping: 0.176600 ms MarkObjects: 6.853500 ms  DeleteObjects: 0.618500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.01 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7674.
+Memory consumption went from 500.5 MB to 497.6 MB.
+Total: 7.084100 ms (FindLiveObjects: 0.941900 ms CreateObjectMapping: 0.178800 ms MarkObjects: 5.267900 ms  DeleteObjects: 0.409200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.03 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 7674.
+Memory consumption went from 506.2 MB to 503.2 MB.
+Total: 6.695200 ms (FindLiveObjects: 0.885700 ms CreateObjectMapping: 0.144500 ms MarkObjects: 4.966900 ms  DeleteObjects: 0.422300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.62 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 7674.
+Memory consumption went from 511.9 MB to 508.9 MB.
+Total: 7.052200 ms (FindLiveObjects: 0.739500 ms CreateObjectMapping: 0.172200 ms MarkObjects: 5.324700 ms  DeleteObjects: 0.420600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.10 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7674.
+Memory consumption went from 0.50 GB to 0.50 GB.
+Total: 11.252800 ms (FindLiveObjects: 0.798000 ms CreateObjectMapping: 0.371700 ms MarkObjects: 9.126800 ms  DeleteObjects: 0.593500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T05:27:47.4219533Z
+  Time since last request: 3875.40826530000004 seconds.
+  importAddress: GUID: cf843f0a9dfdae6469bd5dff2ebd1d0c - Path: Assets/Prefabs/SpearGuard.prefab - Importer: PreviewImporter
+Importing 'GUID: cf843f0a9dfdae6469bd5dff2ebd1d0c - Path: Assets/Prefabs/SpearGuard.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cf843f0a9dfdae6469bd5dff2ebd1d0c' -> (Import Result ID: 'c424d873143a9007e3aee159d680a80d') in 1.977 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c653e500ff084cc3bcde44d9e31d4cc2 DependenciesID=289ef99e9c3515935eb5a52bedb5f9bb StaticDependenciesID=fa6fbfb60463d8c0050976aab53e97c5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 252
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.30 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 7786.
+Memory consumption went from 423.8 MB to 420.8 MB.
+Total: 11.027700 ms (FindLiveObjects: 0.629600 ms CreateObjectMapping: 0.549200 ms MarkObjects: 9.158400 ms  DeleteObjects: 0.419900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-21T05:27:51.7391486Z
+  Time since last request: 2.2462686 seconds.
+  importAddress: GUID: a0639df2a2f53ce46ad9eafa160422ed - Path: Assets/Prefabs/Rubble.prefab - Importer: PreviewImporter
+Importing 'GUID: a0639df2a2f53ce46ad9eafa160422ed - Path: Assets/Prefabs/Rubble.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a0639df2a2f53ce46ad9eafa160422ed' -> (Import Result ID: 'cf46bb6f88e280105c0ce69627a9f5cf') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17c0da0402775375c1661f05df8dbdd0 DependenciesID=5abcc560a852439d24353f11bba11172 StaticDependenciesID=94f3ec41fd5cb0c3ca19c94222c24669 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.52 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.1 MB). Loaded Objects now: 7786.
+Memory consumption went from 423.8 MB to 420.7 MB.
+Total: 10.979500 ms (FindLiveObjects: 0.645000 ms CreateObjectMapping: 0.180600 ms MarkObjects: 9.182800 ms  DeleteObjects: 0.572500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+EnvironmentDependencyValues requested are different than current active one (requested -> active):
+  graphicsApiMask: 2048 -> 264192

@@ -5783,7 +5783,7 @@ GameObject:
   m_Component:
   - component: {fileID: 915031870}
   m_Layer: 0
-  m_Name: Enemnies
+  m_Name: Enemies
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6675,7 +6675,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 79.32523
+      value: 79.319214
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6683,7 +6683,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 189.27095
+      value: 189.52087
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalRotation.w
@@ -7162,15 +7162,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2306953832511864247, guid: 4d8e5d8325a076d42980fdba9d5fda5c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 87.84862
+      value: 69.108765
       objectReference: {fileID: 0}
     - target: {fileID: 2306953832511864247, guid: 4d8e5d8325a076d42980fdba9d5fda5c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 26.07926
+      value: 1.0792599
       objectReference: {fileID: 0}
     - target: {fileID: 2306953832511864247, guid: 4d8e5d8325a076d42980fdba9d5fda5c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 199.03526
+      value: 198.4185
       objectReference: {fileID: 0}
     - target: {fileID: 2306953832511864247, guid: 4d8e5d8325a076d42980fdba9d5fda5c, type: 3}
       propertyPath: m_LocalRotation.w
@@ -8456,6 +8456,18 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 1164597923}
+    - target: {fileID: 5956325203705299214, guid: 4a63aeaddf297164f89b4817f0648669, type: 3}
+      propertyPath: hoverHeight
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5956325203705299214, guid: 4a63aeaddf297164f89b4817f0648669, type: 3}
+      propertyPath: followOffset.y
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5956325203705299214, guid: 4a63aeaddf297164f89b4817f0648669, type: 3}
+      propertyPath: bloodDropDistance
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7454041119840608880, guid: 4a63aeaddf297164f89b4817f0648669, type: 3}
       propertyPath: m_LocalPosition.x
       value: 68.00552
@@ -8983,6 +8995,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8849560621964299685, guid: 596aa4c8ab8b04e6eba41c628e3de62f, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 69d5d13cff89346d8b2a398bd74a6268, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
