@@ -3296,6 +3296,14 @@ PrefabInstance:
       propertyPath: Player
       value: 
       objectReference: {fileID: 1164597923}
+    - target: {fileID: 5474453971899404892, guid: cf843f0a9dfdae6469bd5dff2ebd1d0c, type: 3}
+      propertyPath: chaseRange
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5474453971899404892, guid: cf843f0a9dfdae6469bd5dff2ebd1d0c, type: 3}
+      propertyPath: sightRange
+      value: 10
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6675,7 +6683,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 79.319214
+      value: 80.33096
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6683,7 +6691,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 189.52087
+      value: 189.04509
       objectReference: {fileID: 0}
     - target: {fileID: 6151232802448532165, guid: ca22afa6681c67b41a83ba17ea999b28, type: 3}
       propertyPath: m_LocalRotation.w
@@ -6786,6 +6794,14 @@ PrefabInstance:
       propertyPath: Player
       value: 
       objectReference: {fileID: 1164597923}
+    - target: {fileID: 5474453971899404892, guid: cf843f0a9dfdae6469bd5dff2ebd1d0c, type: 3}
+      propertyPath: chaseRange
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5474453971899404892, guid: cf843f0a9dfdae6469bd5dff2ebd1d0c, type: 3}
+      propertyPath: sightRange
+      value: 10
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8763,6 +8779,14 @@ PrefabInstance:
       propertyPath: Player
       value: 
       objectReference: {fileID: 1164597923}
+    - target: {fileID: 5474453971899404892, guid: cf843f0a9dfdae6469bd5dff2ebd1d0c, type: 3}
+      propertyPath: chaseRange
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5474453971899404892, guid: cf843f0a9dfdae6469bd5dff2ebd1d0c, type: 3}
+      propertyPath: sightRange
+      value: 10
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

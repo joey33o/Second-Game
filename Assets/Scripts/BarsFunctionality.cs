@@ -11,8 +11,9 @@ public ProgressBar bloodBar;
 //to check its on the right hand to prevent spell from breaking
 [SerializeField] private Transform rightHand;
 [SerializeField, Min(0f)] private float conversionRate = 10f;
-private float health = 100f;
-private float blood = 0f;
+//So stats are carried over from scene til their death
+private static float health = 100f;
+private static float blood = 0f;
 
 public bool HasBloodForDoubleJump => blood >= 25;
 public bool HasShieldInRightHand => FindShieldInRightHand() != null;
@@ -86,6 +87,8 @@ void OnTriggerEnter(Collider other){ //
                 health = Mathf.Max(0, health - 20); //prevent it from going negative
                 UpdateBars();
                 if (health==0){
+                    health = 100f;
+                    blood = 0f;
                     Destroy(gameObject); //destroy player when health is 0
                     SceneManager.LoadScene(SceneManager.GetActiveScene().name); //reload scene when player dies
                 }
