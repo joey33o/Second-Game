@@ -5,6 +5,11 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private int maxHealth = 100;
     [SerializeField] private GameObject bloodPrefab;
     private int currentHealth;
+
+    public float HealthPercent => maxHealth > 0
+        ? (float)currentHealth / maxHealth
+        : 0f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
