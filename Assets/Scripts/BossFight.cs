@@ -5,73 +5,133 @@ using UnityEngine.AI;
 public class BossFight : MonoBehaviour
 {
     [SerializeField] private Transform player;
-    [SerializeField] private GameObject dashHitbox;
-    [SerializeField] private float dashSpeed = 12f;
-    [SerializeField] private float dashTime = 0.5f;
-    [SerializeField] private float stopShortDistance = 1.5f;
-    [SerializeField] private float retreatDistance = 3f;
-    [SerializeField] private float retreatTime = 0.35f;
-    [SerializeField] private float waitBeforeNextDash = 1.5f;
+    [SerializeField, Min(0.1f)] private float dashSpeed = 12f;
+    [SerializeField, Min(0f)] private float attackStopDistance = 1.5f;
+    [SerializeField, Min(0.1f)] private float waitBeforeNextDash = 1.5f;
+    [SerializeField, Min(0f)] private float turnSpeed = 5f;
 
-    private NavMeshAgent agent;
+    private NavMeshAgent navMeshAgent;
+    private GameObject weaponObject;
+    private Collider weaponCollider;
+    private Vector3 startingPosition;
     private float normalSpeed;
 
     private void Start()
     {
-        agent = GetComponent<NavMeshAgent>();
+        navMeshAgent = GetComponent<NavMeshAgent>();
 
-        if (agent == null || player == null)
+        if (navMeshAgent == null || player == null)
         {
-            Debug.LogError("Assign the player and make sure the boss has a NavMeshAgent.", this);
+            Debug.LogError("BossFight needs a NavMeshAgent and an assigned player.", this);
             enabled = false;
             return;
         }
 
-        normalSpeed = agent.speed;
+        EnemyMovement regularMovement = GetComponent<EnemyMovement>();
+        if (regularMovement != null)
+        {
+            regularMovement.enabled = false;
+        }
 
-        if (dashHitbox != null)
-            dashHitbox.SetActive(false);
+        startingPosition = transform.position;
+        normalSpeed = navMeshAgent.speed;
+        navMeshAgent.updateRotation = false;
 
-        StartCoroutine(PhaseOne());
+        foreach (Transform child in GetComponentsInChildren<Transform>(true))
+        {
+            if (child.CompareTag("Weapon"))
+            {
+                weaponObject = child.gameObject;
+                weaponCollider = child.GetComponent<Collider>();
+                if (weaponCollider == null)
+                {
+                    weaponCollider = child.GetComponentInChildren<Collider>(true);
+                }
+
+                SetWeaponColliderEnabled(false);
+                break;
+            }
+        }
+
+        if (weaponObject == null || weaponCollider == null)
+        {
+            Debug.LogWarning("Boss needs a child tagged Weapon with a collider to damage the player.", this);
+        }
+        else if (!weaponCollider.isTrigger)
+        {
+            Debug.LogWarning("Set the boss Weapon collider to Is Trigger to damage the player.", this);
+        }
+
+        StartCoroutine(DashLoop());
     }
 
-    private IEnumerator PhaseOne()
+    private void Update()
     {
-        while (true)
+        if (player == null)
         {
-            Vector3 toPlayer = player.position - transform.position;
-            toPlayer.y = 0f;
+            return;
+        }
 
-            Vector3 attackPoint =
-                player.position - toPlayer.normalized * stopShortDistance;
+        Vector3 direction = player.position - transform.position;
+        direction.y = 0f;
 
-            agent.isStopped = false;
-            agent.speed = dashSpeed;
-            agent.SetDestination(attackPoint);
+        if (direction.sqrMagnitude > 0.001f)
+        {
+            Quaternion lookRotation = Quaternion.LookRotation(direction);
+            transform.rotation = Quaternion.Slerp(
+                transform.rotation,
+                lookRotation,
+                turnSpeed * Time.deltaTime);
+        }
+    }
 
-            if (dashHitbox != null)
-                dashHitbox.SetActive(true);
+    private IEnumerator DashLoop()
+    {
+        while (player != null)
+        {
+            navMeshAgent.isStopped = false;
+            navMeshAgent.speed = dashSpeed;
 
-            yield return new WaitForSeconds(dashTime);
+            Vector3 directionToPlayer = player.position - transform.position;
+            directionToPlayer.y = 0f;
+            Vector3 attackPosition = player.position -
+                directionToPlayer.normalized * attackStopDistance;
 
-            if (dashHitbox != null)
-                dashHitbox.SetActive(false);
+            SetWeaponColliderEnabled(true);
 
-            Vector3 awayFromPlayer = transform.position - player.position;
-            awayFromPlayer.y = 0f;
+            yield return MoveTo(attackPosition);
 
-            if (awayFromPlayer.sqrMagnitude < 0.001f)
-                awayFromPlayer = -transform.forward;
+            SetWeaponColliderEnabled(false);
 
-            agent.SetDestination(
-                transform.position + awayFromPlayer.normalized * retreatDistance);
+            yield return MoveTo(startingPosition);
 
-            yield return new WaitForSeconds(retreatTime);
-
-            agent.isStopped = true;
-            agent.speed = normalSpeed;
-
+            navMeshAgent.speed = normalSpeed;
+            navMeshAgent.isStopped = true;
             yield return new WaitForSeconds(waitBeforeNextDash);
+        }
+    }
+
+    private IEnumerator MoveTo(Vector3 destination)
+    {
+        if (!navMeshAgent.SetDestination(destination))
+        {
+            Debug.LogWarning("Boss could not find a path to its dash destination.", this);
+            yield break;
+        }
+
+        while (navMeshAgent.pathPending ||
+               (navMeshAgent.hasPath &&
+                navMeshAgent.remainingDistance > navMeshAgent.stoppingDistance))
+        {
+            yield return null;
+        }
+    }
+
+    private void SetWeaponColliderEnabled(bool isEnabled)
+    {
+        if (weaponCollider != null)
+        {
+            weaponCollider.enabled = isEnabled;
         }
     }
 }

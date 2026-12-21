@@ -1,6 +1,5 @@
 using System.Collections; // for the random timig for attack 
 using UnityEngine;
-using Unity.SceneManagement;
 using UnityEngine.AI;
 
 public class EnemyMovement : MonoBehaviour
@@ -26,11 +25,7 @@ public class EnemyMovement : MonoBehaviour
 
     void Start()
     {
-       if
-
-
-
-
+      
 
         navMeshAgent = GetComponent<NavMeshAgent>();
         enemyRigidbody = GetComponent<Rigidbody>();
